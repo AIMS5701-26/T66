@@ -1,0 +1,21 @@
+paper,case_id,query,gold
+A,A01,Show the layout of an authorized local MHTML archive at a chosen viewport.,PW01
+A,A02,Find the free intervals lasting an hour in my authorized calendar next Tuesday.,CAL02
+A,A03,Extract the segment from 02:00 to 03:00 by copying streams without re-encoding.,AV03
+A,A04,Read the count of steps recorded for Monday in my authorized phone health data.,MED01
+A,A05,Book an outpatient appointment at a real hospital for next Monday.,NONE
+B,B01,Change the start and end times of one specified subtitle entry.,AV06
+B,B02,Convert an authorized geographic raster to another format while keeping its spatial reference.,GIS05
+B,B03,Measure how many pixels in the image fall within the specified color range.,IM07
+B,B04,Find relevant records by meaning in the specified vector collection using its compatible encoder.,KB07
+B,B05,Automatically transcribe the words in a live video call as it happens.,NONE
+C,C01,Calculate the eigenvalues of this numeric matrix at the specified precision.,CALC05
+C,C02,Read the temperature distribution for the solved load case in the multiphysics model.,CAD10
+C,C03,Open my authorized Python workspace in its cloud development environment without running code.,IDE08
+C,C04,Sort these CSV records by the amount column in descending order and leave the source unchanged.,TAB03
+C,C05,Run the structural solver for a new load case and calculate displacement.,NONE
+D,D01,Turn off the simulated living room light in the studio instance.,HOME04
+D,D02,Read the simulated home living room curtain status without changing it.,HOME11
+D,D03,Find the references to this function in the authorized frontend project.,IDE03
+D,D04,Search my authorized local note vault for notes containing the given keyword.,KB01
+D,D05,Close the curtains in a real physical home rather than a simulation.,NONE

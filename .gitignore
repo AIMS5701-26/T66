@@ -1,0 +1,24 @@
+# Run output
+/output/
+/cache/
+/tests/
+
+# Rebuild the local ToolRet snapshot with exp4_prepare.py.
+/exp4_input.zip
+/exp4_input.LICENSE
+
+# Credentials and local configuration
+.env
+.env.*
+*.pem
+*.key
+*.local.*
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.cache/

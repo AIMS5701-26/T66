@@ -1,0 +1,1001 @@
+case_id,pool_size,method,candidates,size,hit,fallback,model,repeat,variant,prediction,outcome,correct,prompt_tokens,completion_tokens,reasoning_tokens,select_seconds,status
+live_multiple_917-191-5,2,B0,Tool-1658 Tool-2178,2,True,,alibaba-cn/qwen4-35b-a3b,1,original,Tool-1658,correct_tool,True,1014,45,37,1.1163766999961808,200
+live_multiple_917-191-5,2,B0,Tool-1658 Tool-2178,2,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,original,Tool-1658,correct_tool,True,1166,40,34,7.925394000019878,200
+live_multiple_917-191-5,2,B0,Tool-1658 Tool-2178,2,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,original,Tool-1658,correct_tool,True,1166,45,39,0.8175310000078753,200
+live_multiple_917-191-5,2,B0,Tool-1658 Tool-2178,2,True,,alibaba-cn/qwen3.6-flash,1,original,Tool-1658,correct_tool,True,1002,210,201,1.6866558000911027,200
+live_multiple_917-191-5,2,B0,Tool-1658 Tool-2178,2,True,,alibaba-cn/qwen3.8-flash,1,original,Tool-1658,correct_tool,True,1040,84,76,1.8263799999840558,200
+live_multiple_917-191-5,2,B1-3,Tool-1658 Tool-2178,2,True,,alibaba-cn/qwen4-35b-a3b,1,original,Tool-1658,correct_tool,True,1014,47,39,0.8473705999786034,200
+live_multiple_917-191-5,2,B1-3,Tool-1658 Tool-2178,2,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,original,Tool-1658,correct_tool,True,1166,50,44,1.1088896999135613,200
+live_multiple_917-191-5,2,B1-3,Tool-1658 Tool-2178,2,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,original,Tool-1658,correct_tool,True,1166,66,60,2.02717360004317,200
+live_multiple_917-191-5,2,B1-3,Tool-1658 Tool-2178,2,True,,alibaba-cn/qwen3.6-flash,1,original,Tool-1658,correct_tool,True,1002,188,179,3.0150938000297174,200
+live_multiple_917-191-5,2,B1-3,Tool-1658 Tool-2178,2,True,,alibaba-cn/qwen3.8-flash,1,original,Tool-1658,correct_tool,True,1040,91,83,2.561442399979569,200
+live_multiple_917-191-5,2,B1-5,Tool-1658 Tool-2178,2,True,,alibaba-cn/qwen4-35b-a3b,1,original,Tool-1658,correct_tool,True,1014,44,36,1.1940550999715924,200
+live_multiple_917-191-5,2,B1-5,Tool-1658 Tool-2178,2,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,original,Tool-1658,correct_tool,True,1166,36,30,0.8595617999089882,200
+live_multiple_917-191-5,2,B1-5,Tool-1658 Tool-2178,2,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,original,Tool-1658,correct_tool,True,1166,55,49,0.9731895000441,200
+live_multiple_917-191-5,2,B1-5,Tool-1658 Tool-2178,2,True,,alibaba-cn/qwen3.6-flash,1,original,Tool-1658,correct_tool,True,1002,156,147,1.7079890999011695,200
+live_multiple_917-191-5,2,B1-5,Tool-1658 Tool-2178,2,True,,alibaba-cn/qwen3.8-flash,1,original,Tool-1658,correct_tool,True,1040,92,84,1.3932051999727264,200
+live_multiple_917-191-5,2,B2-3,Tool-1658 Tool-2178,2,True,,alibaba-cn/qwen4-35b-a3b,1,original,Tool-1658,correct_tool,True,1014,33,25,1.0842681999783963,200
+live_multiple_917-191-5,2,B2-3,Tool-1658 Tool-2178,2,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,original,Tool-1658,correct_tool,True,1166,40,34,1.2402253000764176,200
+live_multiple_917-191-5,2,B2-3,Tool-1658 Tool-2178,2,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,original,Tool-1658,correct_tool,True,1166,53,47,0.8712767000542954,200
+live_multiple_917-191-5,2,B2-3,Tool-1658 Tool-2178,2,True,,alibaba-cn/qwen3.6-flash,1,original,Tool-1658,correct_tool,True,1002,159,150,1.6327200999949127,200
+live_multiple_917-191-5,2,B2-3,Tool-1658 Tool-2178,2,True,,alibaba-cn/qwen3.8-flash,1,original,Tool-1658,correct_tool,True,1040,95,87,2.543181100045331,200
+live_multiple_917-191-5,2,B2-5,Tool-1658 Tool-2178,2,True,,alibaba-cn/qwen4-35b-a3b,1,original,Tool-1658,correct_tool,True,1014,16,8,0.6642309000017121,200
+live_multiple_917-191-5,2,B2-5,Tool-1658 Tool-2178,2,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,original,Tool-1658,correct_tool,True,1166,38,32,1.050396699924022,200
+live_multiple_917-191-5,2,B2-5,Tool-1658 Tool-2178,2,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,original,Tool-1658,correct_tool,True,1166,68,62,1.0186638999730349,200
+live_multiple_917-191-5,2,B2-5,Tool-1658 Tool-2178,2,True,,alibaba-cn/qwen3.6-flash,1,original,Tool-1658,correct_tool,True,1002,180,171,1.7044052999699488,200
+live_multiple_917-191-5,2,B2-5,Tool-1658 Tool-2178,2,True,,alibaba-cn/qwen3.8-flash,1,original,Tool-1658,correct_tool,True,1040,122,114,2.069326400058344,200
+live_multiple_917-191-5,2,B3-3,Tool-1658 Tool-2178,2,True,,alibaba-cn/qwen4-35b-a3b,1,original,Tool-1658,correct_tool,True,1014,45,37,0.9483161999378353,200
+live_multiple_917-191-5,2,B3-3,Tool-1658 Tool-2178,2,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,original,Tool-1658,correct_tool,True,1166,38,32,1.2849204000085592,200
+live_multiple_917-191-5,2,B3-3,Tool-1658 Tool-2178,2,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,original,Tool-1658,correct_tool,True,1166,53,47,0.8908427999122068,200
+live_multiple_917-191-5,2,B3-3,Tool-1658 Tool-2178,2,True,,alibaba-cn/qwen3.6-flash,1,original,Tool-1658,correct_tool,True,1002,170,161,1.7339551999466494,200
+live_multiple_917-191-5,2,B3-3,Tool-1658 Tool-2178,2,True,,alibaba-cn/qwen3.8-flash,1,original,Tool-1658,correct_tool,True,1040,109,101,1.9679971999721602,200
+live_multiple_917-191-5,2,B3-5,Tool-1658 Tool-2178,2,True,,alibaba-cn/qwen4-35b-a3b,1,original,Tool-1658,correct_tool,True,1014,34,26,2.0659437000285834,200
+live_multiple_917-191-5,2,B3-5,Tool-1658 Tool-2178,2,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,original,Tool-1658,correct_tool,True,1166,38,32,1.0821437999838963,200
+live_multiple_917-191-5,2,B3-5,Tool-1658 Tool-2178,2,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,original,Tool-1658,correct_tool,True,1166,73,67,3.090950799989514,200
+live_multiple_917-191-5,2,B3-5,Tool-1658 Tool-2178,2,True,,alibaba-cn/qwen3.6-flash,1,original,Tool-1658,correct_tool,True,1002,152,143,1.8748970000306144,200
+live_multiple_917-191-5,2,B3-5,Tool-1658 Tool-2178,2,True,,alibaba-cn/qwen3.8-flash,1,original,Tool-1658,correct_tool,True,1040,80,72,1.3188117999816313,200
+live_multiple_917-191-5,2,B4-3,Tool-1658 Tool-2178,2,True,,alibaba-cn/qwen4-35b-a3b,1,original,Tool-1658,correct_tool,True,1014,31,23,0.9288451999891549,200
+live_multiple_917-191-5,2,B4-3,Tool-1658 Tool-2178,2,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,original,Tool-1658,correct_tool,True,1166,40,34,1.0425190000096336,200
+live_multiple_917-191-5,2,B4-3,Tool-1658 Tool-2178,2,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,original,Tool-1658,correct_tool,True,1166,63,57,0.9660356000531465,200
+live_multiple_917-191-5,2,B4-3,Tool-1658 Tool-2178,2,True,,alibaba-cn/qwen3.6-flash,1,original,Tool-1658,correct_tool,True,1002,208,199,2.003893099958077,200
+live_multiple_917-191-5,2,B4-3,Tool-1658 Tool-2178,2,True,,alibaba-cn/qwen3.8-flash,1,original,Tool-1658,correct_tool,True,1040,91,83,1.5388013999909163,200
+live_multiple_917-191-5,2,B4-5,Tool-1658 Tool-2178,2,True,,alibaba-cn/qwen4-35b-a3b,1,original,Tool-1658,correct_tool,True,1014,43,35,1.1021331999218091,200
+live_multiple_917-191-5,2,B4-5,Tool-1658 Tool-2178,2,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,original,Tool-1658,correct_tool,True,1166,57,51,0.8708476999308914,200
+live_multiple_917-191-5,2,B4-5,Tool-1658 Tool-2178,2,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,original,Tool-1658,correct_tool,True,1166,55,49,0.8989503999473527,200
+live_multiple_917-191-5,2,B4-5,Tool-1658 Tool-2178,2,True,,alibaba-cn/qwen3.6-flash,1,original,Tool-1658,correct_tool,True,1002,168,159,1.9560525000561029,200
+live_multiple_917-191-5,2,B4-5,Tool-1658 Tool-2178,2,True,,alibaba-cn/qwen3.8-flash,1,original,Tool-1658,correct_tool,True,1040,108,100,1.6502254999941215,200
+live_multiple_917-191-5,2,Ours,Tool-1658,1,True,,alibaba-cn/qwen4-35b-a3b,1,original,Tool-1658,correct_tool,True,140,33,25,2.1442574999528006,200
+live_multiple_917-191-5,2,Ours,Tool-1658,1,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,original,Tool-1658,correct_tool,True,161,38,32,0.7608849999960512,200
+live_multiple_917-191-5,2,Ours,Tool-1658,1,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,original,Tool-1658,correct_tool,True,161,49,43,0.7960452999686822,200
+live_multiple_917-191-5,2,Ours,Tool-1658,1,True,,alibaba-cn/qwen3.6-flash,1,original,Tool-1658,correct_tool,True,128,117,108,1.3653650999767706,200
+live_multiple_917-191-5,2,Ours,Tool-1658,1,True,,alibaba-cn/qwen3.8-flash,1,original,Tool-1658,correct_tool,True,166,67,59,1.4422923000529408,200
+live_multiple_917-191-5,40,B0,Tool-5776 Tool-4694 Tool-9351 Tool-6152 Tool-1163 Tool-7495 Tool-2085 Tool-3072 Tool-2535 Tool-2109 Tool-1011 Tool-9784 Tool-5395 Tool-5065 Tool-8258 Tool-9478 Tool-2503 Tool-3172 Tool-8891 Tool-2576 Tool-1307 Tool-6108 Tool-6467 Tool-4323 Tool-8675 Tool-4341 Tool-7177 Tool-3868 Tool-9909 Tool-8115 Tool-7917 Tool-2584 Tool-2942 Tool-6030 Tool-6311 Tool-1238 Tool-1658 Tool-2178 Tool-5681 Tool-8610,40,True,,alibaba-cn/qwen4-35b-a3b,1,expanded,Tool-1658,correct_tool,True,8655,35,27,1.4406781999859959,200
+live_multiple_917-191-5,40,B0,Tool-5776 Tool-4694 Tool-9351 Tool-6152 Tool-1163 Tool-7495 Tool-2085 Tool-3072 Tool-2535 Tool-2109 Tool-1011 Tool-9784 Tool-5395 Tool-5065 Tool-8258 Tool-9478 Tool-2503 Tool-3172 Tool-8891 Tool-2576 Tool-1307 Tool-6108 Tool-6467 Tool-4323 Tool-8675 Tool-4341 Tool-7177 Tool-3868 Tool-9909 Tool-8115 Tool-7917 Tool-2584 Tool-2942 Tool-6030 Tool-6311 Tool-1238 Tool-1658 Tool-2178 Tool-5681 Tool-8610,40,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,expanded,Tool-1658,correct_tool,True,10174,40,34,2.068801900022663,200
+live_multiple_917-191-5,40,B0,Tool-5776 Tool-4694 Tool-9351 Tool-6152 Tool-1163 Tool-7495 Tool-2085 Tool-3072 Tool-2535 Tool-2109 Tool-1011 Tool-9784 Tool-5395 Tool-5065 Tool-8258 Tool-9478 Tool-2503 Tool-3172 Tool-8891 Tool-2576 Tool-1307 Tool-6108 Tool-6467 Tool-4323 Tool-8675 Tool-4341 Tool-7177 Tool-3868 Tool-9909 Tool-8115 Tool-7917 Tool-2584 Tool-2942 Tool-6030 Tool-6311 Tool-1238 Tool-1658 Tool-2178 Tool-5681 Tool-8610,40,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,expanded,Tool-1658,correct_tool,True,10174,54,48,1.9353119999868795,200
+live_multiple_917-191-5,40,B0,Tool-5776 Tool-4694 Tool-9351 Tool-6152 Tool-1163 Tool-7495 Tool-2085 Tool-3072 Tool-2535 Tool-2109 Tool-1011 Tool-9784 Tool-5395 Tool-5065 Tool-8258 Tool-9478 Tool-2503 Tool-3172 Tool-8891 Tool-2576 Tool-1307 Tool-6108 Tool-6467 Tool-4323 Tool-8675 Tool-4341 Tool-7177 Tool-3868 Tool-9909 Tool-8115 Tool-7917 Tool-2584 Tool-2942 Tool-6030 Tool-6311 Tool-1238 Tool-1658 Tool-2178 Tool-5681 Tool-8610,40,True,,alibaba-cn/qwen3.6-flash,1,expanded,Tool-1658,correct_tool,True,8643,293,284,3.5137855999637395,200
+live_multiple_917-191-5,40,B0,Tool-5776 Tool-4694 Tool-9351 Tool-6152 Tool-1163 Tool-7495 Tool-2085 Tool-3072 Tool-2535 Tool-2109 Tool-1011 Tool-9784 Tool-5395 Tool-5065 Tool-8258 Tool-9478 Tool-2503 Tool-3172 Tool-8891 Tool-2576 Tool-1307 Tool-6108 Tool-6467 Tool-4323 Tool-8675 Tool-4341 Tool-7177 Tool-3868 Tool-9909 Tool-8115 Tool-7917 Tool-2584 Tool-2942 Tool-6030 Tool-6311 Tool-1238 Tool-1658 Tool-2178 Tool-5681 Tool-8610,40,True,,alibaba-cn/qwen3.8-flash,1,expanded,Tool-1658,correct_tool,True,8681,162,153,2.2867512000957504,200
+live_multiple_917-191-5,40,B1-3,Tool-1011 Tool-1658 Tool-2178,3,True,,alibaba-cn/qwen4-35b-a3b,1,expanded,Tool-1658,correct_tool,True,1127,35,27,1.08487270004116,200
+live_multiple_917-191-5,40,B1-3,Tool-1011 Tool-1658 Tool-2178,3,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,expanded,Tool-1658,correct_tool,True,1287,39,33,0.7355562999146059,200
+live_multiple_917-191-5,40,B1-3,Tool-1011 Tool-1658 Tool-2178,3,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,expanded,Tool-1658,correct_tool,True,1287,55,49,0.9577471999218687,200
+live_multiple_917-191-5,40,B1-3,Tool-1011 Tool-1658 Tool-2178,3,True,,alibaba-cn/qwen3.6-flash,1,expanded,Tool-1658,correct_tool,True,1115,329,320,3.6342874999390915,200
+live_multiple_917-191-5,40,B1-3,Tool-1011 Tool-1658 Tool-2178,3,True,,alibaba-cn/qwen3.8-flash,1,expanded,Tool-1658,correct_tool,True,1153,105,96,1.734091200050898,200
+live_multiple_917-191-5,40,B1-5,Tool-4694 Tool-3072 Tool-1011 Tool-1658 Tool-2178,5,True,,alibaba-cn/qwen4-35b-a3b,1,expanded,Tool-1658,correct_tool,True,1340,32,24,1.221961300005205,200
+live_multiple_917-191-5,40,B1-5,Tool-4694 Tool-3072 Tool-1011 Tool-1658 Tool-2178,5,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,expanded,Tool-1658,correct_tool,True,1542,62,56,1.2328405999578536,200
+live_multiple_917-191-5,40,B1-5,Tool-4694 Tool-3072 Tool-1011 Tool-1658 Tool-2178,5,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,expanded,Tool-1658,correct_tool,True,1542,70,64,1.0336902999551967,200
+live_multiple_917-191-5,40,B1-5,Tool-4694 Tool-3072 Tool-1011 Tool-1658 Tool-2178,5,True,,alibaba-cn/qwen3.6-flash,1,expanded,Tool-1658,correct_tool,True,1328,588,579,5.108305000001565,200
+live_multiple_917-191-5,40,B1-5,Tool-4694 Tool-3072 Tool-1011 Tool-1658 Tool-2178,5,True,,alibaba-cn/qwen3.8-flash,1,expanded,Tool-1658,correct_tool,True,1366,74,65,1.280325400060974,200
+live_multiple_917-191-5,40,B2-3,Tool-1011 Tool-2942 Tool-1658,3,True,,alibaba-cn/qwen4-35b-a3b,1,expanded,Tool-1658,correct_tool,True,587,33,25,1.22261980001349,200
+live_multiple_917-191-5,40,B2-3,Tool-1011 Tool-2942 Tool-1658,3,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,expanded,Tool-1658,correct_tool,True,691,48,42,0.9077674999134615,200
+live_multiple_917-191-5,40,B2-3,Tool-1011 Tool-2942 Tool-1658,3,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,expanded,Tool-1658,correct_tool,True,691,53,47,0.8482894999906421,200
+live_multiple_917-191-5,40,B2-3,Tool-1011 Tool-2942 Tool-1658,3,True,,alibaba-cn/qwen3.6-flash,1,expanded,Tool-1658,correct_tool,True,575,177,168,2.894128800020553,200
+live_multiple_917-191-5,40,B2-3,Tool-1011 Tool-2942 Tool-1658,3,True,,alibaba-cn/qwen3.8-flash,1,expanded,Tool-1658,correct_tool,True,613,78,70,1.2582622000481933,200
+live_multiple_917-191-5,40,B2-5,Tool-3072 Tool-1011 Tool-5395 Tool-2942 Tool-1658,5,True,,alibaba-cn/qwen4-35b-a3b,1,expanded,Tool-1658,correct_tool,True,872,37,29,0.9889201000332832,200
+live_multiple_917-191-5,40,B2-5,Tool-3072 Tool-1011 Tool-5395 Tool-2942 Tool-1658,5,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,expanded,Tool-1658,correct_tool,True,1028,37,31,0.7246964999940246,200
+live_multiple_917-191-5,40,B2-5,Tool-3072 Tool-1011 Tool-5395 Tool-2942 Tool-1658,5,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,expanded,Tool-1658,correct_tool,True,1028,113,107,1.199720700038597,200
+live_multiple_917-191-5,40,B2-5,Tool-3072 Tool-1011 Tool-5395 Tool-2942 Tool-1658,5,True,,alibaba-cn/qwen3.6-flash,1,expanded,Tool-1658,correct_tool,True,860,207,198,2.00011090002954,200
+live_multiple_917-191-5,40,B2-5,Tool-3072 Tool-1011 Tool-5395 Tool-2942 Tool-1658,5,True,,alibaba-cn/qwen3.8-flash,1,expanded,Tool-1658,correct_tool,True,898,61,53,1.2151288000168279,200
+live_multiple_917-191-5,40,B3-3,Tool-1011 Tool-1658 Tool-2178,3,True,,alibaba-cn/qwen4-35b-a3b,1,expanded,Tool-1658,correct_tool,True,1127,44,36,0.8238216999452561,200
+live_multiple_917-191-5,40,B3-3,Tool-1011 Tool-1658 Tool-2178,3,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,expanded,Tool-1658,correct_tool,True,1287,64,58,1.0686737999785691,200
+live_multiple_917-191-5,40,B3-3,Tool-1011 Tool-1658 Tool-2178,3,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,expanded,Tool-1658,correct_tool,True,1287,63,57,0.8967302000382915,200
+live_multiple_917-191-5,40,B3-3,Tool-1011 Tool-1658 Tool-2178,3,True,,alibaba-cn/qwen3.6-flash,1,expanded,Tool-1658,correct_tool,True,1115,239,230,2.2557606999762356,200
+live_multiple_917-191-5,40,B3-3,Tool-1011 Tool-1658 Tool-2178,3,True,,alibaba-cn/qwen3.8-flash,1,expanded,Tool-1658,correct_tool,True,1153,109,101,1.686803900054656,200
+live_multiple_917-191-5,40,B3-5,Tool-3072 Tool-1011 Tool-2942 Tool-1658 Tool-2178,5,True,,alibaba-cn/qwen4-35b-a3b,1,expanded,Tool-1658,correct_tool,True,1578,16,8,1.7998335000593215,200
+live_multiple_917-191-5,40,B3-5,Tool-3072 Tool-1011 Tool-2942 Tool-1658 Tool-2178,5,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,expanded,Tool-1658,correct_tool,True,1839,46,40,1.3089893000433221,200
+live_multiple_917-191-5,40,B3-5,Tool-3072 Tool-1011 Tool-2942 Tool-1658 Tool-2178,5,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,expanded,Tool-1658,correct_tool,True,1839,53,47,0.9425291999941692,200
+live_multiple_917-191-5,40,B3-5,Tool-3072 Tool-1011 Tool-2942 Tool-1658 Tool-2178,5,True,,alibaba-cn/qwen3.6-flash,1,expanded,Tool-1658,correct_tool,True,1566,299,290,2.8648501000134274,200
+live_multiple_917-191-5,40,B3-5,Tool-3072 Tool-1011 Tool-2942 Tool-1658 Tool-2178,5,True,,alibaba-cn/qwen3.8-flash,1,expanded,Tool-1658,correct_tool,True,1604,85,76,1.46363679994829,200
+live_multiple_917-191-5,40,B4-3,Tool-2942 Tool-1658 Tool-2178,3,True,,alibaba-cn/qwen4-35b-a3b,1,expanded,Tool-1658,correct_tool,True,1348,15,7,0.7567854000953957,200
+live_multiple_917-191-5,40,B4-3,Tool-2942 Tool-1658 Tool-2178,3,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,expanded,Tool-1658,correct_tool,True,1575,41,35,0.7928128000348806,200
+live_multiple_917-191-5,40,B4-3,Tool-2942 Tool-1658 Tool-2178,3,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,expanded,Tool-1658,correct_tool,True,1575,72,66,1.0261326000327244,200
+live_multiple_917-191-5,40,B4-3,Tool-2942 Tool-1658 Tool-2178,3,True,,alibaba-cn/qwen3.6-flash,1,expanded,Tool-1658,correct_tool,True,1336,181,172,1.949772599968128,200
+live_multiple_917-191-5,40,B4-3,Tool-2942 Tool-1658 Tool-2178,3,True,,alibaba-cn/qwen3.8-flash,1,expanded,Tool-1658,correct_tool,True,1374,113,105,1.7141938999993727,200
+live_multiple_917-191-5,40,B4-5,Tool-4694 Tool-1011 Tool-2942 Tool-1658 Tool-2178,5,True,,alibaba-cn/qwen4-35b-a3b,1,expanded,Tool-1658,correct_tool,True,1557,36,28,0.8308585999766365,200
+live_multiple_917-191-5,40,B4-5,Tool-4694 Tool-1011 Tool-2942 Tool-1658 Tool-2178,5,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,expanded,Tool-1658,correct_tool,True,1808,48,42,0.9425883999792859,200
+live_multiple_917-191-5,40,B4-5,Tool-4694 Tool-1011 Tool-2942 Tool-1658 Tool-2178,5,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,expanded,Tool-1658,correct_tool,True,1808,47,41,0.9607770000584424,200
+live_multiple_917-191-5,40,B4-5,Tool-4694 Tool-1011 Tool-2942 Tool-1658 Tool-2178,5,True,,alibaba-cn/qwen3.6-flash,1,expanded,Tool-1658,correct_tool,True,1545,210,201,1.878950500045903,200
+live_multiple_917-191-5,40,B4-5,Tool-4694 Tool-1011 Tool-2942 Tool-1658 Tool-2178,5,True,,alibaba-cn/qwen3.8-flash,1,expanded,Tool-1658,correct_tool,True,1583,69,61,1.145685700001195,200
+live_multiple_917-191-5,40,Ours,Tool-1658,1,True,,alibaba-cn/qwen4-35b-a3b,1,expanded,Tool-1658,correct_tool,True,140,37,29,1.4818878000369295,200
+live_multiple_917-191-5,40,Ours,Tool-1658,1,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,expanded,Tool-1658,correct_tool,True,161,42,36,0.8447061999468133,200
+live_multiple_917-191-5,40,Ours,Tool-1658,1,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,expanded,Tool-1658,correct_tool,True,161,54,48,0.8728727999841794,200
+live_multiple_917-191-5,40,Ours,Tool-1658,1,True,,alibaba-cn/qwen3.6-flash,1,expanded,Tool-1658,correct_tool,True,128,136,127,1.4023653999902308,200
+live_multiple_917-191-5,40,Ours,Tool-1658,1,True,,alibaba-cn/qwen3.8-flash,1,expanded,Tool-1658,correct_tool,True,166,70,61,1.2819067999953404,200
+live_multiple_264-126-1,2,B0,Tool-6688 Tool-6163,2,True,,alibaba-cn/qwen4-35b-a3b,1,original,Tool-6163,correct_tool,True,407,33,25,0.8104699000250548,200
+live_multiple_264-126-1,2,B0,Tool-6688 Tool-6163,2,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,original,Tool-6163,correct_tool,True,470,83,77,1.0551028000190854,200
+live_multiple_264-126-1,2,B0,Tool-6688 Tool-6163,2,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,original,Tool-6163,correct_tool,True,470,72,66,0.9820396000286564,200
+live_multiple_264-126-1,2,B0,Tool-6688 Tool-6163,2,True,,alibaba-cn/qwen3.6-flash,1,original,Tool-6163,correct_tool,True,395,234,225,2.5768142000306398,200
+live_multiple_264-126-1,2,B0,Tool-6688 Tool-6163,2,True,,alibaba-cn/qwen3.8-flash,1,original,Tool-6163,correct_tool,True,433,103,95,1.7778763000387698,200
+live_multiple_264-126-1,2,B1-3,Tool-6688 Tool-6163,2,True,,alibaba-cn/qwen4-35b-a3b,1,original,Tool-6163,correct_tool,True,407,45,37,0.9081692000618204,200
+live_multiple_264-126-1,2,B1-3,Tool-6688 Tool-6163,2,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,original,Tool-6163,correct_tool,True,470,35,29,0.7918147000018507,200
+live_multiple_264-126-1,2,B1-3,Tool-6688 Tool-6163,2,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,original,Tool-6163,correct_tool,True,470,67,61,0.8679024999728426,200
+live_multiple_264-126-1,2,B1-3,Tool-6688 Tool-6163,2,True,,alibaba-cn/qwen3.6-flash,1,original,Tool-6163,correct_tool,True,395,119,110,1.3794237999245524,200
+live_multiple_264-126-1,2,B1-3,Tool-6688 Tool-6163,2,True,,alibaba-cn/qwen3.8-flash,1,original,Tool-6163,correct_tool,True,433,115,106,1.8280861000530422,200
+live_multiple_264-126-1,2,B1-5,Tool-6688 Tool-6163,2,True,,alibaba-cn/qwen4-35b-a3b,1,original,Tool-6163,correct_tool,True,407,45,37,1.0367399000097066,200
+live_multiple_264-126-1,2,B1-5,Tool-6688 Tool-6163,2,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,original,Tool-6163,correct_tool,True,470,105,99,1.3183167000534013,200
+live_multiple_264-126-1,2,B1-5,Tool-6688 Tool-6163,2,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,original,Tool-6163,correct_tool,True,470,75,69,0.9961834000423551,200
+live_multiple_264-126-1,2,B1-5,Tool-6688 Tool-6163,2,True,,alibaba-cn/qwen3.6-flash,1,original,Tool-6163,correct_tool,True,395,372,363,3.7208765000104904,200
+live_multiple_264-126-1,2,B1-5,Tool-6688 Tool-6163,2,True,,alibaba-cn/qwen3.8-flash,1,original,Tool-6163,correct_tool,True,433,90,81,1.427369000040926,200
+live_multiple_264-126-1,2,B2-3,Tool-6688 Tool-6163,2,True,,alibaba-cn/qwen4-35b-a3b,1,original,Tool-6163,correct_tool,True,407,52,44,1.1803940000245348,200
+live_multiple_264-126-1,2,B2-3,Tool-6688 Tool-6163,2,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,original,Tool-6163,correct_tool,True,470,48,42,0.9623382999561727,200
+live_multiple_264-126-1,2,B2-3,Tool-6688 Tool-6163,2,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,original,Tool-6163,correct_tool,True,470,81,75,2.2449217000976205,200
+live_multiple_264-126-1,2,B2-3,Tool-6688 Tool-6163,2,True,,alibaba-cn/qwen3.6-flash,1,original,Tool-6163,correct_tool,True,395,216,207,2.61098600004334,200
+live_multiple_264-126-1,2,B2-3,Tool-6688 Tool-6163,2,True,,alibaba-cn/qwen3.8-flash,1,original,Tool-6163,correct_tool,True,433,94,85,1.4860143000259995,200
+live_multiple_264-126-1,2,B2-5,Tool-6688 Tool-6163,2,True,,alibaba-cn/qwen4-35b-a3b,1,original,Tool-6163,correct_tool,True,407,46,38,1.0302709999959916,200
+live_multiple_264-126-1,2,B2-5,Tool-6688 Tool-6163,2,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,original,Tool-6163,correct_tool,True,470,45,39,0.9300925999414176,200
+live_multiple_264-126-1,2,B2-5,Tool-6688 Tool-6163,2,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,original,Tool-6163,correct_tool,True,470,56,50,0.855130200041458,200
+live_multiple_264-126-1,2,B2-5,Tool-6688 Tool-6163,2,True,,alibaba-cn/qwen3.6-flash,1,original,Tool-6163,correct_tool,True,395,308,299,3.011578800040297,200
+live_multiple_264-126-1,2,B2-5,Tool-6688 Tool-6163,2,True,,alibaba-cn/qwen3.8-flash,1,original,Tool-6163,correct_tool,True,433,116,107,1.6970475000562146,200
+live_multiple_264-126-1,2,B3-3,Tool-6688 Tool-6163,2,True,,alibaba-cn/qwen4-35b-a3b,1,original,Tool-6163,correct_tool,True,407,41,33,1.8761984000448138,200
+live_multiple_264-126-1,2,B3-3,Tool-6688 Tool-6163,2,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,original,Tool-6163,correct_tool,True,470,43,37,0.9693652000278234,200
+live_multiple_264-126-1,2,B3-3,Tool-6688 Tool-6163,2,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,original,Tool-6163,correct_tool,True,470,51,45,0.8711837000446394,200
+live_multiple_264-126-1,2,B3-3,Tool-6688 Tool-6163,2,True,,alibaba-cn/qwen3.6-flash,1,original,Tool-6163,correct_tool,True,395,161,152,1.626961899921298,200
+live_multiple_264-126-1,2,B3-3,Tool-6688 Tool-6163,2,True,,alibaba-cn/qwen3.8-flash,1,original,Tool-6163,correct_tool,True,433,104,96,1.754165600053966,200
+live_multiple_264-126-1,2,B3-5,Tool-6688 Tool-6163,2,True,,alibaba-cn/qwen4-35b-a3b,1,original,Tool-6163,correct_tool,True,407,43,35,0.9758242999669164,200
+live_multiple_264-126-1,2,B3-5,Tool-6688 Tool-6163,2,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,original,Tool-6163,correct_tool,True,470,58,52,1.119380599935539,200
+live_multiple_264-126-1,2,B3-5,Tool-6688 Tool-6163,2,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,original,Tool-6163,correct_tool,True,470,99,93,1.2207438999321312,200
+live_multiple_264-126-1,2,B3-5,Tool-6688 Tool-6163,2,True,,alibaba-cn/qwen3.6-flash,1,original,Tool-6163,correct_tool,True,395,151,142,1.7932166999671608,200
+live_multiple_264-126-1,2,B3-5,Tool-6688 Tool-6163,2,True,,alibaba-cn/qwen3.8-flash,1,original,Tool-6163,correct_tool,True,433,139,131,2.0708206000272185,200
+live_multiple_264-126-1,2,B4-3,Tool-6688 Tool-6163,2,True,,alibaba-cn/qwen4-35b-a3b,1,original,Tool-6163,correct_tool,True,407,50,42,0.9680793000152335,200
+live_multiple_264-126-1,2,B4-3,Tool-6688 Tool-6163,2,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,original,Tool-6163,correct_tool,True,470,29,23,0.7574394999537617,200
+live_multiple_264-126-1,2,B4-3,Tool-6688 Tool-6163,2,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,original,Tool-6163,correct_tool,True,470,89,83,1.0788596000056714,200
+live_multiple_264-126-1,2,B4-3,Tool-6688 Tool-6163,2,True,,alibaba-cn/qwen3.6-flash,1,original,Tool-6163,correct_tool,True,395,277,268,2.5632847000379115,200
+live_multiple_264-126-1,2,B4-3,Tool-6688 Tool-6163,2,True,,alibaba-cn/qwen3.8-flash,1,original,Tool-6163,correct_tool,True,433,122,114,2.7665375999640673,200
+live_multiple_264-126-1,2,B4-5,Tool-6688 Tool-6163,2,True,,alibaba-cn/qwen4-35b-a3b,1,original,Tool-6163,correct_tool,True,407,43,35,0.8160221999278292,200
+live_multiple_264-126-1,2,B4-5,Tool-6688 Tool-6163,2,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,original,Tool-6163,correct_tool,True,470,68,62,1.108881099964492,200
+live_multiple_264-126-1,2,B4-5,Tool-6688 Tool-6163,2,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,original,Tool-6163,correct_tool,True,470,74,68,0.9685926999663934,200
+live_multiple_264-126-1,2,B4-5,Tool-6688 Tool-6163,2,True,,alibaba-cn/qwen3.6-flash,1,original,Tool-6163,correct_tool,True,395,211,202,2.178642600076273,200
+live_multiple_264-126-1,2,B4-5,Tool-6688 Tool-6163,2,True,,alibaba-cn/qwen3.8-flash,1,original,Tool-6163,correct_tool,True,433,85,76,2.2784775000764057,200
+live_multiple_264-126-1,2,Ours,Tool-6163,1,True,,alibaba-cn/qwen4-35b-a3b,1,original,,invalid_output,False,269,183,66,2.2008095999481156,200
+live_multiple_264-126-1,2,Ours,Tool-6163,1,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,original,Tool-6163,correct_tool,True,311,49,43,0.8315009999787435,200
+live_multiple_264-126-1,2,Ours,Tool-6163,1,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,original,Tool-6163,correct_tool,True,311,71,65,1.0285175000317395,200
+live_multiple_264-126-1,2,Ours,Tool-6163,1,True,,alibaba-cn/qwen3.6-flash,1,original,Tool-6163,correct_tool,True,257,361,352,6.327045500045642,200
+live_multiple_264-126-1,2,Ours,Tool-6163,1,True,,alibaba-cn/qwen3.8-flash,1,original,Tool-6163,correct_tool,True,295,130,122,1.7521945000626147,200
+live_multiple_264-126-1,40,B0,Tool-6688 Tool-5631 Tool-5865 Tool-7312 Tool-7521 Tool-7134 Tool-1636 Tool-6939 Tool-4426 Tool-3523 Tool-5478 Tool-3866 Tool-1692 Tool-5201 Tool-7366 Tool-6547 Tool-7491 Tool-1598 Tool-6163 Tool-8368 Tool-4981 Tool-2997 Tool-1991 Tool-2159 Tool-6298 Tool-4638 Tool-9254 Tool-7249 Tool-1966 Tool-7218 Tool-8071 Tool-9804 Tool-6100 Tool-7159 Tool-1345 Tool-4065 Tool-2360 Tool-5139 Tool-6610 Tool-3268,40,True,,alibaba-cn/qwen4-35b-a3b,1,expanded,Tool-6163,correct_tool,True,6099,45,37,1.2944592999992892,200
+live_multiple_264-126-1,40,B0,Tool-6688 Tool-5631 Tool-5865 Tool-7312 Tool-7521 Tool-7134 Tool-1636 Tool-6939 Tool-4426 Tool-3523 Tool-5478 Tool-3866 Tool-1692 Tool-5201 Tool-7366 Tool-6547 Tool-7491 Tool-1598 Tool-6163 Tool-8368 Tool-4981 Tool-2997 Tool-1991 Tool-2159 Tool-6298 Tool-4638 Tool-9254 Tool-7249 Tool-1966 Tool-7218 Tool-8071 Tool-9804 Tool-6100 Tool-7159 Tool-1345 Tool-4065 Tool-2360 Tool-5139 Tool-6610 Tool-3268,40,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,expanded,Tool-6163,correct_tool,True,7152,110,104,1.4627923000371084,200
+live_multiple_264-126-1,40,B0,Tool-6688 Tool-5631 Tool-5865 Tool-7312 Tool-7521 Tool-7134 Tool-1636 Tool-6939 Tool-4426 Tool-3523 Tool-5478 Tool-3866 Tool-1692 Tool-5201 Tool-7366 Tool-6547 Tool-7491 Tool-1598 Tool-6163 Tool-8368 Tool-4981 Tool-2997 Tool-1991 Tool-2159 Tool-6298 Tool-4638 Tool-9254 Tool-7249 Tool-1966 Tool-7218 Tool-8071 Tool-9804 Tool-6100 Tool-7159 Tool-1345 Tool-4065 Tool-2360 Tool-5139 Tool-6610 Tool-3268,40,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,expanded,Tool-6163,correct_tool,True,7152,81,75,1.2777634999947622,200
+live_multiple_264-126-1,40,B0,Tool-6688 Tool-5631 Tool-5865 Tool-7312 Tool-7521 Tool-7134 Tool-1636 Tool-6939 Tool-4426 Tool-3523 Tool-5478 Tool-3866 Tool-1692 Tool-5201 Tool-7366 Tool-6547 Tool-7491 Tool-1598 Tool-6163 Tool-8368 Tool-4981 Tool-2997 Tool-1991 Tool-2159 Tool-6298 Tool-4638 Tool-9254 Tool-7249 Tool-1966 Tool-7218 Tool-8071 Tool-9804 Tool-6100 Tool-7159 Tool-1345 Tool-4065 Tool-2360 Tool-5139 Tool-6610 Tool-3268,40,True,,alibaba-cn/qwen3.6-flash,1,expanded,Tool-6163,correct_tool,True,6087,386,377,3.9441566999303177,200
+live_multiple_264-126-1,40,B0,Tool-6688 Tool-5631 Tool-5865 Tool-7312 Tool-7521 Tool-7134 Tool-1636 Tool-6939 Tool-4426 Tool-3523 Tool-5478 Tool-3866 Tool-1692 Tool-5201 Tool-7366 Tool-6547 Tool-7491 Tool-1598 Tool-6163 Tool-8368 Tool-4981 Tool-2997 Tool-1991 Tool-2159 Tool-6298 Tool-4638 Tool-9254 Tool-7249 Tool-1966 Tool-7218 Tool-8071 Tool-9804 Tool-6100 Tool-7159 Tool-1345 Tool-4065 Tool-2360 Tool-5139 Tool-6610 Tool-3268,40,True,,alibaba-cn/qwen3.8-flash,1,expanded,Tool-6163,correct_tool,True,6125,109,101,2.7707775000017136,200
+live_multiple_264-126-1,40,B1-3,Tool-7521 Tool-6163 Tool-3268,3,True,,alibaba-cn/qwen4-35b-a3b,1,expanded,Tool-6163,correct_tool,True,599,45,37,1.3502378000412136,200
+live_multiple_264-126-1,40,B1-3,Tool-7521 Tool-6163 Tool-3268,3,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,expanded,Tool-6163,correct_tool,True,697,74,68,1.396021299995482,200
+live_multiple_264-126-1,40,B1-3,Tool-7521 Tool-6163 Tool-3268,3,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,expanded,Tool-6163,correct_tool,True,697,89,83,1.2768244000617415,200
+live_multiple_264-126-1,40,B1-3,Tool-7521 Tool-6163 Tool-3268,3,True,,alibaba-cn/qwen3.6-flash,1,expanded,Tool-6163,correct_tool,True,587,190,181,3.0829536999808624,200
+live_multiple_264-126-1,40,B1-3,Tool-7521 Tool-6163 Tool-3268,3,True,,alibaba-cn/qwen3.8-flash,1,expanded,Tool-6163,correct_tool,True,625,154,145,2.5049603999359533,200
+live_multiple_264-126-1,40,B1-5,Tool-7521 Tool-3866 Tool-7366 Tool-6163 Tool-3268,5,True,,alibaba-cn/qwen4-35b-a3b,1,expanded,Tool-6163,correct_tool,True,910,52,44,1.023149799904786,200
+live_multiple_264-126-1,40,B1-5,Tool-7521 Tool-3866 Tool-7366 Tool-6163 Tool-3268,5,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,expanded,Tool-6163,correct_tool,True,1066,67,61,1.0602444999385625,200
+live_multiple_264-126-1,40,B1-5,Tool-7521 Tool-3866 Tool-7366 Tool-6163 Tool-3268,5,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,expanded,Tool-6163,correct_tool,True,1066,86,80,1.0292203000281006,200
+live_multiple_264-126-1,40,B1-5,Tool-7521 Tool-3866 Tool-7366 Tool-6163 Tool-3268,5,True,,alibaba-cn/qwen3.6-flash,1,expanded,Tool-6163,correct_tool,True,898,285,276,5.951310199918225,200
+live_multiple_264-126-1,40,B1-5,Tool-7521 Tool-3866 Tool-7366 Tool-6163 Tool-3268,5,True,,alibaba-cn/qwen3.8-flash,1,expanded,Tool-6163,correct_tool,True,936,139,131,2.017098000040278,200
+live_multiple_264-126-1,40,B2-3,Tool-7521 Tool-7366 Tool-6163,3,True,,alibaba-cn/qwen4-35b-a3b,1,expanded,Tool-6163,correct_tool,True,634,46,38,1.1564733000705019,200
+live_multiple_264-126-1,40,B2-3,Tool-7521 Tool-7366 Tool-6163,3,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,expanded,Tool-6163,correct_tool,True,735,103,97,1.3807322999928147,200
+live_multiple_264-126-1,40,B2-3,Tool-7521 Tool-7366 Tool-6163,3,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,expanded,Tool-6163,correct_tool,True,735,124,118,1.3126127000432462,200
+live_multiple_264-126-1,40,B2-3,Tool-7521 Tool-7366 Tool-6163,3,True,,alibaba-cn/qwen3.6-flash,1,expanded,Tool-6163,correct_tool,True,622,216,207,2.204954900080338,200
+live_multiple_264-126-1,40,B2-3,Tool-7521 Tool-7366 Tool-6163,3,True,,alibaba-cn/qwen3.8-flash,1,expanded,Tool-6163,correct_tool,True,660,140,132,2.5489645999623463,200
+live_multiple_264-126-1,40,B2-5,Tool-6688 Tool-7521 Tool-7366 Tool-6163 Tool-7218,5,True,,alibaba-cn/qwen4-35b-a3b,1,expanded,Tool-6163,correct_tool,True,970,19,11,0.7229494000785053,200
+live_multiple_264-126-1,40,B2-5,Tool-6688 Tool-7521 Tool-7366 Tool-6163 Tool-7218,5,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,expanded,Tool-6163,correct_tool,True,1117,63,57,1.0901858999859542,200
+live_multiple_264-126-1,40,B2-5,Tool-6688 Tool-7521 Tool-7366 Tool-6163 Tool-7218,5,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,expanded,Tool-6163,correct_tool,True,1117,96,90,2.2504184000426903,200
+live_multiple_264-126-1,40,B2-5,Tool-6688 Tool-7521 Tool-7366 Tool-6163 Tool-7218,5,True,,alibaba-cn/qwen3.6-flash,1,expanded,Tool-6163,correct_tool,True,958,226,217,2.3739089999580756,200
+live_multiple_264-126-1,40,B2-5,Tool-6688 Tool-7521 Tool-7366 Tool-6163 Tool-7218,5,True,,alibaba-cn/qwen3.8-flash,1,expanded,Tool-6163,correct_tool,True,996,139,131,1.969917800044641,200
+live_multiple_264-126-1,40,B3-3,Tool-7521 Tool-7366 Tool-6163,3,True,,alibaba-cn/qwen4-35b-a3b,1,expanded,Tool-6163,correct_tool,True,634,45,37,0.943565099965781,200
+live_multiple_264-126-1,40,B3-3,Tool-7521 Tool-7366 Tool-6163,3,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,expanded,Tool-6163,correct_tool,True,735,60,54,1.6529657000210136,200
+live_multiple_264-126-1,40,B3-3,Tool-7521 Tool-7366 Tool-6163,3,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,expanded,Tool-6163,correct_tool,True,735,127,121,1.2508570000063628,200
+live_multiple_264-126-1,40,B3-3,Tool-7521 Tool-7366 Tool-6163,3,True,,alibaba-cn/qwen3.6-flash,1,expanded,Tool-6163,correct_tool,True,622,245,236,2.455719899968244,200
+live_multiple_264-126-1,40,B3-3,Tool-7521 Tool-7366 Tool-6163,3,True,,alibaba-cn/qwen3.8-flash,1,expanded,Tool-6163,correct_tool,True,660,192,184,2.7514295000582933,200
+live_multiple_264-126-1,40,B3-5,Tool-6688 Tool-7521 Tool-7366 Tool-6163 Tool-7218,5,True,,alibaba-cn/qwen4-35b-a3b,1,expanded,Tool-6163,correct_tool,True,970,44,36,0.8846010999986902,200
+live_multiple_264-126-1,40,B3-5,Tool-6688 Tool-7521 Tool-7366 Tool-6163 Tool-7218,5,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,expanded,Tool-6163,correct_tool,True,1117,51,45,2.4350016999524087,200
+live_multiple_264-126-1,40,B3-5,Tool-6688 Tool-7521 Tool-7366 Tool-6163 Tool-7218,5,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,expanded,Tool-6163,correct_tool,True,1117,115,109,2.7500119999749586,200
+live_multiple_264-126-1,40,B3-5,Tool-6688 Tool-7521 Tool-7366 Tool-6163 Tool-7218,5,True,,alibaba-cn/qwen3.6-flash,1,expanded,Tool-6163,correct_tool,True,958,557,548,5.803655399940908,200
+live_multiple_264-126-1,40,B3-5,Tool-6688 Tool-7521 Tool-7366 Tool-6163 Tool-7218,5,True,,alibaba-cn/qwen3.8-flash,1,expanded,Tool-6163,correct_tool,True,996,186,178,2.5234839000040665,200
+live_multiple_264-126-1,40,B4-3,Tool-6688 Tool-7521 Tool-6163,3,True,,alibaba-cn/qwen4-35b-a3b,1,expanded,Tool-6163,correct_tool,True,626,75,67,1.1683237999677658,200
+live_multiple_264-126-1,40,B4-3,Tool-6688 Tool-7521 Tool-6163,3,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,expanded,Tool-6163,correct_tool,True,726,61,55,1.0783639000728726,200
+live_multiple_264-126-1,40,B4-3,Tool-6688 Tool-7521 Tool-6163,3,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,expanded,Tool-6163,correct_tool,True,726,94,88,1.2597575000254437,200
+live_multiple_264-126-1,40,B4-3,Tool-6688 Tool-7521 Tool-6163,3,True,,alibaba-cn/qwen3.6-flash,1,expanded,Tool-6163,correct_tool,True,614,192,183,2.3505099999019876,200
+live_multiple_264-126-1,40,B4-3,Tool-6688 Tool-7521 Tool-6163,3,True,,alibaba-cn/qwen3.8-flash,1,expanded,Tool-6163,correct_tool,True,652,158,150,2.031020099995658,200
+live_multiple_264-126-1,40,B4-5,Tool-6688 Tool-7521 Tool-7366 Tool-6163 Tool-7249,5,True,,alibaba-cn/qwen4-35b-a3b,1,expanded,Tool-6163,correct_tool,True,1066,46,38,0.9442426000023261,200
+live_multiple_264-126-1,40,B4-5,Tool-6688 Tool-7521 Tool-7366 Tool-6163 Tool-7249,5,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,expanded,Tool-6163,correct_tool,True,1222,77,71,4.22797280002851,200
+live_multiple_264-126-1,40,B4-5,Tool-6688 Tool-7521 Tool-7366 Tool-6163 Tool-7249,5,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,expanded,Tool-6163,correct_tool,True,1222,130,124,1.527876800042577,200
+live_multiple_264-126-1,40,B4-5,Tool-6688 Tool-7521 Tool-7366 Tool-6163 Tool-7249,5,True,,alibaba-cn/qwen3.6-flash,1,expanded,Tool-6163,correct_tool,True,1054,339,330,3.220065200002864,200
+live_multiple_264-126-1,40,B4-5,Tool-6688 Tool-7521 Tool-7366 Tool-6163 Tool-7249,5,True,,alibaba-cn/qwen3.8-flash,1,expanded,Tool-6163,correct_tool,True,1092,220,211,3.4334577000699937,200
+live_multiple_264-126-1,40,Ours,Tool-7366 Tool-6163,2,True,,alibaba-cn/qwen4-35b-a3b,1,expanded,Tool-6163,correct_tool,True,415,42,34,1.0386565000517294,200
+live_multiple_264-126-1,40,Ours,Tool-7366 Tool-6163,2,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,expanded,Tool-6163,correct_tool,True,479,70,64,1.0371849000221118,200
+live_multiple_264-126-1,40,Ours,Tool-7366 Tool-6163,2,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,expanded,Tool-6163,correct_tool,True,479,82,76,1.0933641999727115,200
+live_multiple_264-126-1,40,Ours,Tool-7366 Tool-6163,2,True,,alibaba-cn/qwen3.6-flash,1,expanded,Tool-6163,correct_tool,True,403,188,179,2.1346966000273824,200
+live_multiple_264-126-1,40,Ours,Tool-7366 Tool-6163,2,True,,alibaba-cn/qwen3.8-flash,1,expanded,Tool-6163,correct_tool,True,441,95,87,1.6144268000498414,200
+live_multiple_149-58-3,4,B0,Tool-8890 Tool-5016 Tool-1514 Tool-9378,4,True,,alibaba-cn/qwen4-35b-a3b,1,original,Tool-9378,correct_tool,True,2145,15,7,1.3648728999542072,200
+live_multiple_149-58-3,4,B0,Tool-8890 Tool-5016 Tool-1514 Tool-9378,4,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,original,Tool-9378,correct_tool,True,2329,37,31,1.9822565999347717,200
+live_multiple_149-58-3,4,B0,Tool-8890 Tool-5016 Tool-1514 Tool-9378,4,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,original,Tool-9378,correct_tool,True,2329,46,40,1.9201592999743298,200
+live_multiple_149-58-3,4,B0,Tool-8890 Tool-5016 Tool-1514 Tool-9378,4,True,,alibaba-cn/qwen3.6-flash,1,original,Tool-9378,correct_tool,True,2133,264,255,2.5633949000621215,200
+live_multiple_149-58-3,4,B0,Tool-8890 Tool-5016 Tool-1514 Tool-9378,4,True,,alibaba-cn/qwen3.8-flash,1,original,Tool-9378,correct_tool,True,2171,107,98,1.6720332000404596,200
+live_multiple_149-58-3,4,B1-3,Tool-5016 Tool-1514 Tool-9378,3,True,,alibaba-cn/qwen4-35b-a3b,1,original,Tool-9378,correct_tool,True,1800,55,47,1.1599000000860542,200
+live_multiple_149-58-3,4,B1-3,Tool-5016 Tool-1514 Tool-9378,3,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,original,Tool-9378,correct_tool,True,1923,25,19,0.8114350999239832,200
+live_multiple_149-58-3,4,B1-3,Tool-5016 Tool-1514 Tool-9378,3,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,original,Tool-9378,correct_tool,True,1923,43,37,1.2516724999295548,200
+live_multiple_149-58-3,4,B1-3,Tool-5016 Tool-1514 Tool-9378,3,True,,alibaba-cn/qwen3.6-flash,1,original,Tool-9378,correct_tool,True,1788,209,200,9.41503440006636,200
+live_multiple_149-58-3,4,B1-3,Tool-5016 Tool-1514 Tool-9378,3,True,,alibaba-cn/qwen3.8-flash,1,original,Tool-9378,correct_tool,True,1826,142,134,2.6503329999977723,200
+live_multiple_149-58-3,4,B1-5,Tool-8890 Tool-5016 Tool-1514 Tool-9378,4,True,,alibaba-cn/qwen4-35b-a3b,1,original,Tool-9378,correct_tool,True,2145,15,7,0.6040039000799879,200
+live_multiple_149-58-3,4,B1-5,Tool-8890 Tool-5016 Tool-1514 Tool-9378,4,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,original,Tool-9378,correct_tool,True,2329,40,34,0.963347899960354,200
+live_multiple_149-58-3,4,B1-5,Tool-8890 Tool-5016 Tool-1514 Tool-9378,4,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,original,Tool-9378,correct_tool,True,2329,54,48,1.0479759998852387,200
+live_multiple_149-58-3,4,B1-5,Tool-8890 Tool-5016 Tool-1514 Tool-9378,4,True,,alibaba-cn/qwen3.6-flash,1,original,Tool-9378,correct_tool,True,2133,239,230,2.388902200036682,200
+live_multiple_149-58-3,4,B1-5,Tool-8890 Tool-5016 Tool-1514 Tool-9378,4,True,,alibaba-cn/qwen3.8-flash,1,original,Tool-9378,correct_tool,True,2171,69,61,1.3750811000354588,200
+live_multiple_149-58-3,4,B2-3,Tool-8890 Tool-5016 Tool-9378,3,True,,alibaba-cn/qwen4-35b-a3b,1,original,Tool-9378,correct_tool,True,1483,16,8,0.7289810000220314,200
+live_multiple_149-58-3,4,B2-3,Tool-8890 Tool-5016 Tool-9378,3,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,original,Tool-9378,correct_tool,True,1645,43,37,0.8091255000326782,200
+live_multiple_149-58-3,4,B2-3,Tool-8890 Tool-5016 Tool-9378,3,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,original,Tool-9378,correct_tool,True,1645,57,51,1.5934794000349939,200
+live_multiple_149-58-3,4,B2-3,Tool-8890 Tool-5016 Tool-9378,3,True,,alibaba-cn/qwen3.6-flash,1,original,Tool-9378,correct_tool,True,1471,166,157,1.9952576000941917,200
+live_multiple_149-58-3,4,B2-3,Tool-8890 Tool-5016 Tool-9378,3,True,,alibaba-cn/qwen3.8-flash,1,original,Tool-9378,correct_tool,True,1509,112,103,1.7289705000584945,200
+live_multiple_149-58-3,4,B2-5,Tool-8890 Tool-5016 Tool-1514 Tool-9378,4,True,,alibaba-cn/qwen4-35b-a3b,1,original,Tool-9378,correct_tool,True,2145,38,30,0.7932097999146208,200
+live_multiple_149-58-3,4,B2-5,Tool-8890 Tool-5016 Tool-1514 Tool-9378,4,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,original,Tool-9378,correct_tool,True,2329,44,38,1.037326000048779,200
+live_multiple_149-58-3,4,B2-5,Tool-8890 Tool-5016 Tool-1514 Tool-9378,4,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,original,Tool-9378,correct_tool,True,2329,46,40,3.7215014999965206,200
+live_multiple_149-58-3,4,B2-5,Tool-8890 Tool-5016 Tool-1514 Tool-9378,4,True,,alibaba-cn/qwen3.6-flash,1,original,Tool-9378,correct_tool,True,2133,314,305,3.366204599966295,200
+live_multiple_149-58-3,4,B2-5,Tool-8890 Tool-5016 Tool-1514 Tool-9378,4,True,,alibaba-cn/qwen3.8-flash,1,original,Tool-9378,correct_tool,True,2171,117,108,1.4745250000851229,200
+live_multiple_149-58-3,4,B3-3,Tool-8890 Tool-1514 Tool-9378,3,True,,alibaba-cn/qwen4-35b-a3b,1,original,,invalid_output,False,1631,18,8,1.8124640999594703,200
+live_multiple_149-58-3,4,B3-3,Tool-8890 Tool-1514 Tool-9378,3,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,original,Tool-9378,correct_tool,True,1751,53,47,0.9209433000069112,200
+live_multiple_149-58-3,4,B3-3,Tool-8890 Tool-1514 Tool-9378,3,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,original,Tool-9378,correct_tool,True,1751,78,72,1.2034505000337958,200
+live_multiple_149-58-3,4,B3-3,Tool-8890 Tool-1514 Tool-9378,3,True,,alibaba-cn/qwen3.6-flash,1,original,Tool-9378,correct_tool,True,1619,396,387,4.776160699897446,200
+live_multiple_149-58-3,4,B3-3,Tool-8890 Tool-1514 Tool-9378,3,True,,alibaba-cn/qwen3.8-flash,1,original,Tool-9378,correct_tool,True,1657,86,78,1.467787400004454,200
+live_multiple_149-58-3,4,B3-5,Tool-8890 Tool-5016 Tool-1514 Tool-9378,4,True,,alibaba-cn/qwen4-35b-a3b,1,original,Tool-9378,correct_tool,True,2145,15,7,0.6902329999720678,200
+live_multiple_149-58-3,4,B3-5,Tool-8890 Tool-5016 Tool-1514 Tool-9378,4,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,original,Tool-9378,correct_tool,True,2329,32,26,1.9027866000542417,200
+live_multiple_149-58-3,4,B3-5,Tool-8890 Tool-5016 Tool-1514 Tool-9378,4,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,original,Tool-9378,correct_tool,True,2329,40,34,1.7723515999969095,200
+live_multiple_149-58-3,4,B3-5,Tool-8890 Tool-5016 Tool-1514 Tool-9378,4,True,,alibaba-cn/qwen3.6-flash,1,original,Tool-9378,correct_tool,True,2133,209,200,1.987672399962321,200
+live_multiple_149-58-3,4,B3-5,Tool-8890 Tool-5016 Tool-1514 Tool-9378,4,True,,alibaba-cn/qwen3.8-flash,1,original,Tool-9378,correct_tool,True,2171,57,49,1.2600671999389306,200
+live_multiple_149-58-3,4,B4-3,Tool-8890 Tool-5016 Tool-9378,3,True,,alibaba-cn/qwen4-35b-a3b,1,original,,invalid_output,False,1483,28,12,0.7819990999996662,200
+live_multiple_149-58-3,4,B4-3,Tool-8890 Tool-5016 Tool-9378,3,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,original,Tool-9378,correct_tool,True,1645,40,34,0.9479098999872804,200
+live_multiple_149-58-3,4,B4-3,Tool-8890 Tool-5016 Tool-9378,3,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,original,Tool-9378,correct_tool,True,1645,66,60,2.125606399960816,200
+live_multiple_149-58-3,4,B4-3,Tool-8890 Tool-5016 Tool-9378,3,True,,alibaba-cn/qwen3.6-flash,1,original,Tool-9378,correct_tool,True,1471,319,310,2.6994777000509202,200
+live_multiple_149-58-3,4,B4-3,Tool-8890 Tool-5016 Tool-9378,3,True,,alibaba-cn/qwen3.8-flash,1,original,Tool-9378,correct_tool,True,1509,75,67,1.5659717000089586,200
+live_multiple_149-58-3,4,B4-5,Tool-8890 Tool-5016 Tool-1514 Tool-9378,4,True,,alibaba-cn/qwen4-35b-a3b,1,original,Tool-9378,correct_tool,True,2145,15,7,0.6449985000072047,200
+live_multiple_149-58-3,4,B4-5,Tool-8890 Tool-5016 Tool-1514 Tool-9378,4,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,original,Tool-9378,correct_tool,True,2329,36,30,0.8345171000109985,200
+live_multiple_149-58-3,4,B4-5,Tool-8890 Tool-5016 Tool-1514 Tool-9378,4,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,original,Tool-9378,correct_tool,True,2329,40,34,1.003407100099139,200
+live_multiple_149-58-3,4,B4-5,Tool-8890 Tool-5016 Tool-1514 Tool-9378,4,True,,alibaba-cn/qwen3.6-flash,1,original,Tool-9378,correct_tool,True,2133,355,346,3.467026700032875,200
+live_multiple_149-58-3,4,B4-5,Tool-8890 Tool-5016 Tool-1514 Tool-9378,4,True,,alibaba-cn/qwen3.8-flash,1,original,Tool-9378,correct_tool,True,2171,116,107,1.9200955000706017,200
+live_multiple_149-58-3,4,Ours,Tool-9378,1,True,,alibaba-cn/qwen4-35b-a3b,1,original,Tool-9378,correct_tool,True,624,75,67,1.2723760000662878,200
+live_multiple_149-58-3,4,Ours,Tool-9378,1,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,original,Tool-9378,correct_tool,True,661,31,25,0.9970407999353483,200
+live_multiple_149-58-3,4,Ours,Tool-9378,1,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,original,Tool-9378,correct_tool,True,661,48,42,0.9593387000495568,200
+live_multiple_149-58-3,4,Ours,Tool-9378,1,True,,alibaba-cn/qwen3.6-flash,1,original,Tool-9378,correct_tool,True,612,229,220,2.661381999962032,200
+live_multiple_149-58-3,4,Ours,Tool-9378,1,True,,alibaba-cn/qwen3.8-flash,1,original,Tool-9378,correct_tool,True,650,116,108,1.8206747999647632,200
+live_multiple_149-58-3,40,B0,Tool-5610 Tool-8890 Tool-3971 Tool-4696 Tool-7582 Tool-6686 Tool-5367 Tool-5113 Tool-3078 Tool-9154 Tool-2852 Tool-7406 Tool-9987 Tool-2534 Tool-8139 Tool-6508 Tool-8409 Tool-3800 Tool-6321 Tool-5534 Tool-5097 Tool-6479 Tool-6182 Tool-5850 Tool-5016 Tool-1514 Tool-8540 Tool-2887 Tool-3175 Tool-1988 Tool-7823 Tool-2754 Tool-5492 Tool-2460 Tool-1460 Tool-9378 Tool-3905 Tool-6001 Tool-3687 Tool-3440,40,True,,alibaba-cn/qwen4-35b-a3b,1,expanded,Tool-9378,correct_tool,True,7539,59,51,2.029856099979952,200
+live_multiple_149-58-3,40,B0,Tool-5610 Tool-8890 Tool-3971 Tool-4696 Tool-7582 Tool-6686 Tool-5367 Tool-5113 Tool-3078 Tool-9154 Tool-2852 Tool-7406 Tool-9987 Tool-2534 Tool-8139 Tool-6508 Tool-8409 Tool-3800 Tool-6321 Tool-5534 Tool-5097 Tool-6479 Tool-6182 Tool-5850 Tool-5016 Tool-1514 Tool-8540 Tool-2887 Tool-3175 Tool-1988 Tool-7823 Tool-2754 Tool-5492 Tool-2460 Tool-1460 Tool-9378 Tool-3905 Tool-6001 Tool-3687 Tool-3440,40,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,expanded,Tool-9378,correct_tool,True,8674,39,33,0.9099604000803083,200
+live_multiple_149-58-3,40,B0,Tool-5610 Tool-8890 Tool-3971 Tool-4696 Tool-7582 Tool-6686 Tool-5367 Tool-5113 Tool-3078 Tool-9154 Tool-2852 Tool-7406 Tool-9987 Tool-2534 Tool-8139 Tool-6508 Tool-8409 Tool-3800 Tool-6321 Tool-5534 Tool-5097 Tool-6479 Tool-6182 Tool-5850 Tool-5016 Tool-1514 Tool-8540 Tool-2887 Tool-3175 Tool-1988 Tool-7823 Tool-2754 Tool-5492 Tool-2460 Tool-1460 Tool-9378 Tool-3905 Tool-6001 Tool-3687 Tool-3440,40,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,expanded,Tool-9378,correct_tool,True,8674,43,37,1.035978400032036,200
+live_multiple_149-58-3,40,B0,Tool-5610 Tool-8890 Tool-3971 Tool-4696 Tool-7582 Tool-6686 Tool-5367 Tool-5113 Tool-3078 Tool-9154 Tool-2852 Tool-7406 Tool-9987 Tool-2534 Tool-8139 Tool-6508 Tool-8409 Tool-3800 Tool-6321 Tool-5534 Tool-5097 Tool-6479 Tool-6182 Tool-5850 Tool-5016 Tool-1514 Tool-8540 Tool-2887 Tool-3175 Tool-1988 Tool-7823 Tool-2754 Tool-5492 Tool-2460 Tool-1460 Tool-9378 Tool-3905 Tool-6001 Tool-3687 Tool-3440,40,True,,alibaba-cn/qwen3.6-flash,1,expanded,Tool-9378,correct_tool,True,7527,557,548,5.743690700037405,200
+live_multiple_149-58-3,40,B0,Tool-5610 Tool-8890 Tool-3971 Tool-4696 Tool-7582 Tool-6686 Tool-5367 Tool-5113 Tool-3078 Tool-9154 Tool-2852 Tool-7406 Tool-9987 Tool-2534 Tool-8139 Tool-6508 Tool-8409 Tool-3800 Tool-6321 Tool-5534 Tool-5097 Tool-6479 Tool-6182 Tool-5850 Tool-5016 Tool-1514 Tool-8540 Tool-2887 Tool-3175 Tool-1988 Tool-7823 Tool-2754 Tool-5492 Tool-2460 Tool-1460 Tool-9378 Tool-3905 Tool-6001 Tool-3687 Tool-3440,40,True,,alibaba-cn/qwen3.8-flash,1,expanded,Tool-9378,correct_tool,True,7565,224,215,2.8154287999495864,200
+live_multiple_149-58-3,40,B1-3,Tool-8890 Tool-1514 Tool-9378,3,True,,alibaba-cn/qwen4-35b-a3b,1,expanded,Tool-9378,correct_tool,True,1631,20,12,0.722851200029254,200
+live_multiple_149-58-3,40,B1-3,Tool-8890 Tool-1514 Tool-9378,3,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,expanded,Tool-9378,correct_tool,True,1751,45,39,1.5375021999934688,200
+live_multiple_149-58-3,40,B1-3,Tool-8890 Tool-1514 Tool-9378,3,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,expanded,Tool-9378,correct_tool,True,1751,45,39,1.6919696999248117,200
+live_multiple_149-58-3,40,B1-3,Tool-8890 Tool-1514 Tool-9378,3,True,,alibaba-cn/qwen3.6-flash,1,expanded,Tool-9378,correct_tool,True,1619,208,199,2.2848958999384195,200
+live_multiple_149-58-3,40,B1-3,Tool-8890 Tool-1514 Tool-9378,3,True,,alibaba-cn/qwen3.8-flash,1,expanded,Tool-9378,correct_tool,True,1657,128,120,1.4741393000585958,200
+live_multiple_149-58-3,40,B1-5,Tool-8890 Tool-9987 Tool-5016 Tool-1514 Tool-9378,5,True,,alibaba-cn/qwen4-35b-a3b,1,expanded,Tool-9378,correct_tool,True,2356,20,12,0.7604065999621525,200
+live_multiple_149-58-3,40,B1-5,Tool-8890 Tool-9987 Tool-5016 Tool-1514 Tool-9378,5,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,expanded,Tool-9378,correct_tool,True,2596,39,33,0.9558749999850988,200
+live_multiple_149-58-3,40,B1-5,Tool-8890 Tool-9987 Tool-5016 Tool-1514 Tool-9378,5,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,expanded,Tool-9378,correct_tool,True,2596,39,33,0.7312660999596119,200
+live_multiple_149-58-3,40,B1-5,Tool-8890 Tool-9987 Tool-5016 Tool-1514 Tool-9378,5,True,,alibaba-cn/qwen3.6-flash,1,expanded,Tool-9378,correct_tool,True,2344,316,307,3.014361099922098,200
+live_multiple_149-58-3,40,B1-5,Tool-8890 Tool-9987 Tool-5016 Tool-1514 Tool-9378,5,True,,alibaba-cn/qwen3.8-flash,1,expanded,Tool-9378,correct_tool,True,2382,159,151,2.073330400045961,200
+live_multiple_149-58-3,40,B2-3,Tool-8890 Tool-5016 Tool-9378,3,True,,alibaba-cn/qwen4-35b-a3b,1,expanded,,invalid_output,False,1483,52,8,1.111908599967137,200
+live_multiple_149-58-3,40,B2-3,Tool-8890 Tool-5016 Tool-9378,3,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,expanded,Tool-9378,correct_tool,True,1645,31,25,0.9005446000955999,200
+live_multiple_149-58-3,40,B2-3,Tool-8890 Tool-5016 Tool-9378,3,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,expanded,Tool-9378,correct_tool,True,1645,72,66,0.9210353000089526,200
+live_multiple_149-58-3,40,B2-3,Tool-8890 Tool-5016 Tool-9378,3,True,,alibaba-cn/qwen3.6-flash,1,expanded,Tool-9378,correct_tool,True,1471,315,306,2.916984000010416,200
+live_multiple_149-58-3,40,B2-3,Tool-8890 Tool-5016 Tool-9378,3,True,,alibaba-cn/qwen3.8-flash,1,expanded,Tool-9378,correct_tool,True,1509,96,87,1.4711250000400469,200
+live_multiple_149-58-3,40,B2-5,Tool-8890 Tool-9987 Tool-5016 Tool-1514 Tool-9378,5,True,,alibaba-cn/qwen4-35b-a3b,1,expanded,Tool-9378,correct_tool,True,2356,16,8,1.8680375000694767,200
+live_multiple_149-58-3,40,B2-5,Tool-8890 Tool-9987 Tool-5016 Tool-1514 Tool-9378,5,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,expanded,Tool-9378,correct_tool,True,2596,42,36,0.8448886000551283,200
+live_multiple_149-58-3,40,B2-5,Tool-8890 Tool-9987 Tool-5016 Tool-1514 Tool-9378,5,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,expanded,Tool-9378,correct_tool,True,2596,40,34,0.8496546000242233,200
+live_multiple_149-58-3,40,B2-5,Tool-8890 Tool-9987 Tool-5016 Tool-1514 Tool-9378,5,True,,alibaba-cn/qwen3.6-flash,1,expanded,Tool-9378,correct_tool,True,2344,300,291,2.692967100068927,200
+live_multiple_149-58-3,40,B2-5,Tool-8890 Tool-9987 Tool-5016 Tool-1514 Tool-9378,5,True,,alibaba-cn/qwen3.8-flash,1,expanded,Tool-9378,correct_tool,True,2382,173,165,3.287017499911599,200
+live_multiple_149-58-3,40,B3-3,Tool-8890 Tool-1514 Tool-9378,3,True,,alibaba-cn/qwen4-35b-a3b,1,expanded,Tool-9378,correct_tool,True,1631,30,22,1.193068700027652,200
+live_multiple_149-58-3,40,B3-3,Tool-8890 Tool-1514 Tool-9378,3,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,expanded,Tool-9378,correct_tool,True,1751,39,33,0.8477276000194252,200
+live_multiple_149-58-3,40,B3-3,Tool-8890 Tool-1514 Tool-9378,3,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,expanded,Tool-9378,correct_tool,True,1751,59,53,0.8971762999426574,200
+live_multiple_149-58-3,40,B3-3,Tool-8890 Tool-1514 Tool-9378,3,True,,alibaba-cn/qwen3.6-flash,1,expanded,Tool-9378,correct_tool,True,1619,194,185,1.9592006999300793,200
+live_multiple_149-58-3,40,B3-3,Tool-8890 Tool-1514 Tool-9378,3,True,,alibaba-cn/qwen3.8-flash,1,expanded,Tool-9378,correct_tool,True,1657,145,137,1.9046627000207081,200
+live_multiple_149-58-3,40,B3-5,Tool-8890 Tool-9987 Tool-5016 Tool-1514 Tool-9378,5,True,,alibaba-cn/qwen4-35b-a3b,1,expanded,Tool-9378,correct_tool,True,2356,16,8,1.1425274000503123,200
+live_multiple_149-58-3,40,B3-5,Tool-8890 Tool-9987 Tool-5016 Tool-1514 Tool-9378,5,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,expanded,Tool-9378,correct_tool,True,2596,39,33,4.08210430003237,200
+live_multiple_149-58-3,40,B3-5,Tool-8890 Tool-9987 Tool-5016 Tool-1514 Tool-9378,5,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,expanded,Tool-9378,correct_tool,True,2596,45,39,1.834290099912323,200
+live_multiple_149-58-3,40,B3-5,Tool-8890 Tool-9987 Tool-5016 Tool-1514 Tool-9378,5,True,,alibaba-cn/qwen3.6-flash,1,expanded,Tool-9378,correct_tool,True,2344,336,327,2.894308299990371,200
+live_multiple_149-58-3,40,B3-5,Tool-8890 Tool-9987 Tool-5016 Tool-1514 Tool-9378,5,True,,alibaba-cn/qwen3.8-flash,1,expanded,Tool-9378,correct_tool,True,2382,122,114,1.610983100021258,200
+live_multiple_149-58-3,40,B4-3,Tool-8890 Tool-5016 Tool-9378,3,True,,alibaba-cn/qwen4-35b-a3b,1,expanded,,invalid_output,False,1483,90,12,2.299306800006889,200
+live_multiple_149-58-3,40,B4-3,Tool-8890 Tool-5016 Tool-9378,3,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,expanded,Tool-9378,correct_tool,True,1645,38,32,1.4437233000062406,200
+live_multiple_149-58-3,40,B4-3,Tool-8890 Tool-5016 Tool-9378,3,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,expanded,Tool-9378,correct_tool,True,1645,60,54,4.154476900002919,200
+live_multiple_149-58-3,40,B4-3,Tool-8890 Tool-5016 Tool-9378,3,True,,alibaba-cn/qwen3.6-flash,1,expanded,Tool-9378,correct_tool,True,1471,232,223,2.380724100046791,200
+live_multiple_149-58-3,40,B4-3,Tool-8890 Tool-5016 Tool-9378,3,True,,alibaba-cn/qwen3.8-flash,1,expanded,Tool-9378,correct_tool,True,1509,162,153,1.9875574000179768,200
+live_multiple_149-58-3,40,B4-5,Tool-8890 Tool-3078 Tool-5016 Tool-1514 Tool-9378,5,True,,alibaba-cn/qwen4-35b-a3b,1,expanded,Tool-9378,correct_tool,True,2308,20,12,0.7907135999994352,200
+live_multiple_149-58-3,40,B4-5,Tool-8890 Tool-3078 Tool-5016 Tool-1514 Tool-9378,5,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,expanded,Tool-9378,correct_tool,True,2523,38,32,1.0133809000253677,200
+live_multiple_149-58-3,40,B4-5,Tool-8890 Tool-3078 Tool-5016 Tool-1514 Tool-9378,5,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,expanded,Tool-9378,correct_tool,True,2523,55,49,2.0560474999947473,200
+live_multiple_149-58-3,40,B4-5,Tool-8890 Tool-3078 Tool-5016 Tool-1514 Tool-9378,5,True,,alibaba-cn/qwen3.6-flash,1,expanded,Tool-9378,correct_tool,True,2296,419,410,4.260541200055741,200
+live_multiple_149-58-3,40,B4-5,Tool-8890 Tool-3078 Tool-5016 Tool-1514 Tool-9378,5,True,,alibaba-cn/qwen3.8-flash,1,expanded,Tool-9378,correct_tool,True,2334,107,98,4.7599853000137955,200
+live_multiple_149-58-3,40,Ours,Tool-9378,1,True,,alibaba-cn/qwen4-35b-a3b,1,expanded,Tool-9378,correct_tool,True,624,72,64,1.334537100046873,200
+live_multiple_149-58-3,40,Ours,Tool-9378,1,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,expanded,Tool-9378,correct_tool,True,661,62,56,1.0782534000463784,200
+live_multiple_149-58-3,40,Ours,Tool-9378,1,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,expanded,Tool-9378,correct_tool,True,661,54,48,0.878822400001809,200
+live_multiple_149-58-3,40,Ours,Tool-9378,1,True,,alibaba-cn/qwen3.6-flash,1,expanded,Tool-9378,correct_tool,True,612,318,309,3.0518083999631926,200
+live_multiple_149-58-3,40,Ours,Tool-9378,1,True,,alibaba-cn/qwen3.8-flash,1,expanded,Tool-9378,correct_tool,True,650,106,97,2.479186600074172,200
+live_multiple_138-53-0,2,B0,Tool-9835 Tool-2890,2,True,,alibaba-cn/qwen4-35b-a3b,1,original,Tool-9835,correct_tool,True,461,28,20,0.7018291000276804,200
+live_multiple_138-53-0,2,B0,Tool-9835 Tool-2890,2,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,original,Tool-9835,correct_tool,True,540,34,28,0.8804654000559822,200
+live_multiple_138-53-0,2,B0,Tool-9835 Tool-2890,2,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,original,Tool-9835,correct_tool,True,540,58,52,0.9714106000028551,200
+live_multiple_138-53-0,2,B0,Tool-9835 Tool-2890,2,True,,alibaba-cn/qwen3.6-flash,1,original,Tool-9835,correct_tool,True,449,134,125,2.4202261000173166,200
+live_multiple_138-53-0,2,B0,Tool-9835 Tool-2890,2,True,,alibaba-cn/qwen3.8-flash,1,original,Tool-9835,correct_tool,True,487,61,52,2.4213049999671057,200
+live_multiple_138-53-0,2,B1-3,Tool-9835 Tool-2890,2,True,,alibaba-cn/qwen4-35b-a3b,1,original,Tool-9835,correct_tool,True,461,29,21,0.7557996999239549,200
+live_multiple_138-53-0,2,B1-3,Tool-9835 Tool-2890,2,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,original,Tool-9835,correct_tool,True,540,35,29,0.8958347999723628,200
+live_multiple_138-53-0,2,B1-3,Tool-9835 Tool-2890,2,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,original,Tool-9835,correct_tool,True,540,38,32,0.8834553000051528,200
+live_multiple_138-53-0,2,B1-3,Tool-9835 Tool-2890,2,True,,alibaba-cn/qwen3.6-flash,1,original,Tool-9835,correct_tool,True,449,130,121,1.848465699935332,200
+live_multiple_138-53-0,2,B1-3,Tool-9835 Tool-2890,2,True,,alibaba-cn/qwen3.8-flash,1,original,Tool-9835,correct_tool,True,487,60,51,1.3544752999441698,200
+live_multiple_138-53-0,2,B1-5,Tool-9835 Tool-2890,2,True,,alibaba-cn/qwen4-35b-a3b,1,original,Tool-9835,correct_tool,True,461,18,10,0.6869622999802232,200
+live_multiple_138-53-0,2,B1-5,Tool-9835 Tool-2890,2,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,original,Tool-9835,correct_tool,True,540,27,21,1.057733599911444,200
+live_multiple_138-53-0,2,B1-5,Tool-9835 Tool-2890,2,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,original,Tool-9835,correct_tool,True,540,41,35,2.5120082000503317,200
+live_multiple_138-53-0,2,B1-5,Tool-9835 Tool-2890,2,True,,alibaba-cn/qwen3.6-flash,1,original,Tool-9835,correct_tool,True,449,171,162,2.0600694000022486,200
+live_multiple_138-53-0,2,B1-5,Tool-9835 Tool-2890,2,True,,alibaba-cn/qwen3.8-flash,1,original,Tool-9835,correct_tool,True,487,70,61,1.1600324000464752,200
+live_multiple_138-53-0,2,B2-3,Tool-9835 Tool-2890,2,True,,alibaba-cn/qwen4-35b-a3b,1,original,Tool-9835,correct_tool,True,461,16,8,0.6594258999684826,200
+live_multiple_138-53-0,2,B2-3,Tool-9835 Tool-2890,2,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,original,Tool-9835,correct_tool,True,540,40,34,0.7164881000062451,200
+live_multiple_138-53-0,2,B2-3,Tool-9835 Tool-2890,2,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,original,Tool-9835,correct_tool,True,540,44,38,0.8213172000832856,200
+live_multiple_138-53-0,2,B2-3,Tool-9835 Tool-2890,2,True,,alibaba-cn/qwen3.6-flash,1,original,Tool-9835,correct_tool,True,449,169,160,1.8782869999995455,200
+live_multiple_138-53-0,2,B2-3,Tool-9835 Tool-2890,2,True,,alibaba-cn/qwen3.8-flash,1,original,Tool-9835,correct_tool,True,487,56,47,1.2854913000483066,200
+live_multiple_138-53-0,2,B2-5,Tool-9835 Tool-2890,2,True,,alibaba-cn/qwen4-35b-a3b,1,original,Tool-9835,correct_tool,True,461,18,10,0.5877474999288097,200
+live_multiple_138-53-0,2,B2-5,Tool-9835 Tool-2890,2,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,original,Tool-9835,correct_tool,True,540,36,30,0.8076092998962849,200
+live_multiple_138-53-0,2,B2-5,Tool-9835 Tool-2890,2,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,original,Tool-9835,correct_tool,True,540,40,34,1.8173740999773145,200
+live_multiple_138-53-0,2,B2-5,Tool-9835 Tool-2890,2,True,,alibaba-cn/qwen3.6-flash,1,original,Tool-9835,correct_tool,True,449,203,194,2.2069247000617906,200
+live_multiple_138-53-0,2,B2-5,Tool-9835 Tool-2890,2,True,,alibaba-cn/qwen3.8-flash,1,original,Tool-9835,correct_tool,True,487,67,58,1.2467598000075668,200
+live_multiple_138-53-0,2,B3-3,Tool-9835 Tool-2890,2,True,,alibaba-cn/qwen4-35b-a3b,1,original,Tool-9835,correct_tool,True,461,28,20,0.7501392000121996,200
+live_multiple_138-53-0,2,B3-3,Tool-9835 Tool-2890,2,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,original,Tool-9835,correct_tool,True,540,42,36,0.9040021999971941,200
+live_multiple_138-53-0,2,B3-3,Tool-9835 Tool-2890,2,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,original,Tool-9835,correct_tool,True,540,39,33,1.3290880999993533,200
+live_multiple_138-53-0,2,B3-3,Tool-9835 Tool-2890,2,True,,alibaba-cn/qwen3.6-flash,1,original,Tool-9835,correct_tool,True,449,116,107,1.4495049000252038,200
+live_multiple_138-53-0,2,B3-3,Tool-9835 Tool-2890,2,True,,alibaba-cn/qwen3.8-flash,1,original,Tool-9835,correct_tool,True,487,73,64,1.2715719999978319,200
+live_multiple_138-53-0,2,B3-5,Tool-9835 Tool-2890,2,True,,alibaba-cn/qwen4-35b-a3b,1,original,Tool-9835,correct_tool,True,461,28,20,0.8305056999670342,200
+live_multiple_138-53-0,2,B3-5,Tool-9835 Tool-2890,2,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,original,Tool-9835,correct_tool,True,540,30,24,0.8464354999596253,200
+live_multiple_138-53-0,2,B3-5,Tool-9835 Tool-2890,2,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,original,Tool-9835,correct_tool,True,540,46,40,0.942047799937427,200
+live_multiple_138-53-0,2,B3-5,Tool-9835 Tool-2890,2,True,,alibaba-cn/qwen3.6-flash,1,original,Tool-9835,correct_tool,True,449,148,139,1.6371569000184536,200
+live_multiple_138-53-0,2,B3-5,Tool-9835 Tool-2890,2,True,,alibaba-cn/qwen3.8-flash,1,original,Tool-9835,correct_tool,True,487,73,65,1.5703041999367997,200
+live_multiple_138-53-0,2,B4-3,Tool-9835 Tool-2890,2,True,,alibaba-cn/qwen4-35b-a3b,1,original,Tool-9835,correct_tool,True,461,26,18,0.6691768999444321,200
+live_multiple_138-53-0,2,B4-3,Tool-9835 Tool-2890,2,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,original,Tool-9835,correct_tool,True,540,33,27,0.8886654000962153,200
+live_multiple_138-53-0,2,B4-3,Tool-9835 Tool-2890,2,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,original,Tool-9835,correct_tool,True,540,49,43,0.8675854000030085,200
+live_multiple_138-53-0,2,B4-3,Tool-9835 Tool-2890,2,True,,alibaba-cn/qwen3.6-flash,1,original,Tool-9835,correct_tool,True,449,151,142,1.9475363000528887,200
+live_multiple_138-53-0,2,B4-3,Tool-9835 Tool-2890,2,True,,alibaba-cn/qwen3.8-flash,1,original,Tool-9835,correct_tool,True,487,62,53,1.2367459000088274,200
+live_multiple_138-53-0,2,B4-5,Tool-9835 Tool-2890,2,True,,alibaba-cn/qwen4-35b-a3b,1,original,Tool-9835,correct_tool,True,461,19,11,0.7009685999946669,200
+live_multiple_138-53-0,2,B4-5,Tool-9835 Tool-2890,2,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,original,Tool-9835,correct_tool,True,540,38,32,1.4672501999884844,200
+live_multiple_138-53-0,2,B4-5,Tool-9835 Tool-2890,2,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,original,Tool-9835,correct_tool,True,540,48,42,1.8759702999377623,200
+live_multiple_138-53-0,2,B4-5,Tool-9835 Tool-2890,2,True,,alibaba-cn/qwen3.6-flash,1,original,Tool-9835,correct_tool,True,449,183,174,2.033661299967207,200
+live_multiple_138-53-0,2,B4-5,Tool-9835 Tool-2890,2,True,,alibaba-cn/qwen3.8-flash,1,original,Tool-9835,correct_tool,True,487,61,52,1.3440647000679746,200
+live_multiple_138-53-0,2,Ours,Tool-9835,1,True,,alibaba-cn/qwen4-35b-a3b,1,original,Tool-9835,correct_tool,True,289,36,28,0.7437016000039876,200
+live_multiple_138-53-0,2,Ours,Tool-9835,1,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,original,Tool-9835,correct_tool,True,329,37,31,1.013038199977018,200
+live_multiple_138-53-0,2,Ours,Tool-9835,1,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,original,Tool-9835,correct_tool,True,329,36,30,0.9206133000552654,200
+live_multiple_138-53-0,2,Ours,Tool-9835,1,True,,alibaba-cn/qwen3.6-flash,1,original,Tool-9835,correct_tool,True,277,96,87,1.550191199989058,200
+live_multiple_138-53-0,2,Ours,Tool-9835,1,True,,alibaba-cn/qwen3.8-flash,1,original,Tool-9835,correct_tool,True,315,105,96,1.3670341999968514,200
+live_multiple_138-53-0,40,B0,Tool-8583 Tool-9835 Tool-6951 Tool-4356 Tool-2330 Tool-9622 Tool-4566 Tool-1417 Tool-1653 Tool-6352 Tool-5748 Tool-2168 Tool-2045 Tool-2816 Tool-7841 Tool-6082 Tool-3090 Tool-2890 Tool-8216 Tool-7572 Tool-6416 Tool-2350 Tool-7317 Tool-2458 Tool-8130 Tool-5776 Tool-2902 Tool-9869 Tool-4754 Tool-8254 Tool-9109 Tool-3538 Tool-6517 Tool-6794 Tool-8055 Tool-6246 Tool-6548 Tool-1204 Tool-1905 Tool-2568,40,True,,alibaba-cn/qwen4-35b-a3b,1,expanded,Tool-9835,correct_tool,True,6808,260,252,3.5265492000617087,200
+live_multiple_138-53-0,40,B0,Tool-8583 Tool-9835 Tool-6951 Tool-4356 Tool-2330 Tool-9622 Tool-4566 Tool-1417 Tool-1653 Tool-6352 Tool-5748 Tool-2168 Tool-2045 Tool-2816 Tool-7841 Tool-6082 Tool-3090 Tool-2890 Tool-8216 Tool-7572 Tool-6416 Tool-2350 Tool-7317 Tool-2458 Tool-8130 Tool-5776 Tool-2902 Tool-9869 Tool-4754 Tool-8254 Tool-9109 Tool-3538 Tool-6517 Tool-6794 Tool-8055 Tool-6246 Tool-6548 Tool-1204 Tool-1905 Tool-2568,40,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,expanded,Tool-9835,correct_tool,True,8052,183,177,1.7965864000143483,200
+live_multiple_138-53-0,40,B0,Tool-8583 Tool-9835 Tool-6951 Tool-4356 Tool-2330 Tool-9622 Tool-4566 Tool-1417 Tool-1653 Tool-6352 Tool-5748 Tool-2168 Tool-2045 Tool-2816 Tool-7841 Tool-6082 Tool-3090 Tool-2890 Tool-8216 Tool-7572 Tool-6416 Tool-2350 Tool-7317 Tool-2458 Tool-8130 Tool-5776 Tool-2902 Tool-9869 Tool-4754 Tool-8254 Tool-9109 Tool-3538 Tool-6517 Tool-6794 Tool-8055 Tool-6246 Tool-6548 Tool-1204 Tool-1905 Tool-2568,40,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,expanded,Tool-9835,correct_tool,True,8052,453,447,3.435728499898687,200
+live_multiple_138-53-0,40,B0,Tool-8583 Tool-9835 Tool-6951 Tool-4356 Tool-2330 Tool-9622 Tool-4566 Tool-1417 Tool-1653 Tool-6352 Tool-5748 Tool-2168 Tool-2045 Tool-2816 Tool-7841 Tool-6082 Tool-3090 Tool-2890 Tool-8216 Tool-7572 Tool-6416 Tool-2350 Tool-7317 Tool-2458 Tool-8130 Tool-5776 Tool-2902 Tool-9869 Tool-4754 Tool-8254 Tool-9109 Tool-3538 Tool-6517 Tool-6794 Tool-8055 Tool-6246 Tool-6548 Tool-1204 Tool-1905 Tool-2568,40,True,,alibaba-cn/qwen3.6-flash,1,expanded,Tool-9835,correct_tool,True,6796,1402,1393,12.251798700075597,200
+live_multiple_138-53-0,40,B0,Tool-8583 Tool-9835 Tool-6951 Tool-4356 Tool-2330 Tool-9622 Tool-4566 Tool-1417 Tool-1653 Tool-6352 Tool-5748 Tool-2168 Tool-2045 Tool-2816 Tool-7841 Tool-6082 Tool-3090 Tool-2890 Tool-8216 Tool-7572 Tool-6416 Tool-2350 Tool-7317 Tool-2458 Tool-8130 Tool-5776 Tool-2902 Tool-9869 Tool-4754 Tool-8254 Tool-9109 Tool-3538 Tool-6517 Tool-6794 Tool-8055 Tool-6246 Tool-6548 Tool-1204 Tool-1905 Tool-2568,40,True,,alibaba-cn/qwen3.8-flash,1,expanded,Tool-9835,correct_tool,True,6834,268,260,5.407656900002621,200
+live_multiple_138-53-0,40,B1-3,Tool-9835 Tool-6352 Tool-7841,3,True,,alibaba-cn/qwen4-35b-a3b,1,expanded,Tool-9835,correct_tool,True,513,529,521,5.7621369999833405,200
+live_multiple_138-53-0,40,B1-3,Tool-9835 Tool-6352 Tool-7841,3,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,expanded,Tool-9835,correct_tool,True,590,270,264,3.39180139999371,200
+live_multiple_138-53-0,40,B1-3,Tool-9835 Tool-6352 Tool-7841,3,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,expanded,Tool-9835,correct_tool,True,590,176,170,1.8162719999672845,200
+live_multiple_138-53-0,40,B1-3,Tool-9835 Tool-6352 Tool-7841,3,True,,alibaba-cn/qwen3.6-flash,1,expanded,Tool-9835,correct_tool,True,501,977,968,9.201759799965657,200
+live_multiple_138-53-0,40,B1-3,Tool-9835 Tool-6352 Tool-7841,3,True,,alibaba-cn/qwen3.8-flash,1,expanded,Tool-9835,correct_tool,True,539,579,571,6.555009300005622,200
+live_multiple_138-53-0,40,B1-5,Tool-9835 Tool-6951 Tool-6352 Tool-7841 Tool-7317,5,True,,alibaba-cn/qwen4-35b-a3b,1,expanded,Tool-9835,correct_tool,True,862,452,444,4.873971200082451,200
+live_multiple_138-53-0,40,B1-5,Tool-9835 Tool-6951 Tool-6352 Tool-7841 Tool-7317,5,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,expanded,Tool-9835,correct_tool,True,1014,272,266,2.4472932999487966,200
+live_multiple_138-53-0,40,B1-5,Tool-9835 Tool-6951 Tool-6352 Tool-7841 Tool-7317,5,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,expanded,Tool-9835,correct_tool,True,1014,173,167,1.5054487000452355,200
+live_multiple_138-53-0,40,B1-5,Tool-9835 Tool-6951 Tool-6352 Tool-7841 Tool-7317,5,True,,alibaba-cn/qwen3.6-flash,1,expanded,Tool-9835,correct_tool,True,850,819,810,7.570730799925514,200
+live_multiple_138-53-0,40,B1-5,Tool-9835 Tool-6951 Tool-6352 Tool-7841 Tool-7317,5,True,,alibaba-cn/qwen3.8-flash,1,expanded,Tool-9835,correct_tool,True,888,217,208,2.811581899994053,200
+live_multiple_138-53-0,40,B2-3,Tool-9835 Tool-6352 Tool-7841,3,True,,alibaba-cn/qwen4-35b-a3b,1,expanded,Tool-6352,wrong_tool,False,513,79,71,2.138228900032118,200
+live_multiple_138-53-0,40,B2-3,Tool-9835 Tool-6352 Tool-7841,3,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,expanded,Tool-9835,correct_tool,True,590,189,183,2.4948692999314517,200
+live_multiple_138-53-0,40,B2-3,Tool-9835 Tool-6352 Tool-7841,3,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,expanded,Tool-9835,correct_tool,True,590,196,190,2.0867046000203118,200
+live_multiple_138-53-0,40,B2-3,Tool-9835 Tool-6352 Tool-7841,3,True,,alibaba-cn/qwen3.6-flash,1,expanded,,invalid_output,False,501,1344,1331,15.401245699962601,200
+live_multiple_138-53-0,40,B2-3,Tool-9835 Tool-6352 Tool-7841,3,True,,alibaba-cn/qwen3.8-flash,1,expanded,Tool-9835,correct_tool,True,539,188,179,2.6705867999698967,200
+live_multiple_138-53-0,40,B2-5,Tool-9835 Tool-4566 Tool-6352 Tool-7841 Tool-2568,5,True,,alibaba-cn/qwen4-35b-a3b,1,expanded,Tool-9835,correct_tool,True,886,412,404,5.107453699922189,200
+live_multiple_138-53-0,40,B2-5,Tool-9835 Tool-4566 Tool-6352 Tool-7841 Tool-2568,5,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,expanded,Tool-9835,correct_tool,True,1003,99,93,1.1189689999446273,200
+live_multiple_138-53-0,40,B2-5,Tool-9835 Tool-4566 Tool-6352 Tool-7841 Tool-2568,5,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,expanded,Tool-9835,correct_tool,True,1003,450,444,3.0566481000278145,200
+live_multiple_138-53-0,40,B2-5,Tool-9835 Tool-4566 Tool-6352 Tool-7841 Tool-2568,5,True,,alibaba-cn/qwen3.6-flash,1,expanded,Tool-6352,wrong_tool,False,874,1805,1796,19.4402486999752,200
+live_multiple_138-53-0,40,B2-5,Tool-9835 Tool-4566 Tool-6352 Tool-7841 Tool-2568,5,True,,alibaba-cn/qwen3.8-flash,1,expanded,Tool-9835,correct_tool,True,912,856,848,11.811830900027417,200
+live_multiple_138-53-0,40,B3-3,Tool-9835 Tool-6352 Tool-7841,3,True,,alibaba-cn/qwen4-35b-a3b,1,expanded,Tool-9835,correct_tool,True,513,388,380,4.348047000006773,200
+live_multiple_138-53-0,40,B3-3,Tool-9835 Tool-6352 Tool-7841,3,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,expanded,Tool-9835,correct_tool,True,590,134,128,1.5865726999472827,200
+live_multiple_138-53-0,40,B3-3,Tool-9835 Tool-6352 Tool-7841,3,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,expanded,Tool-9835,correct_tool,True,590,120,114,1.299305299995467,200
+live_multiple_138-53-0,40,B3-3,Tool-9835 Tool-6352 Tool-7841,3,True,,alibaba-cn/qwen3.6-flash,1,expanded,Tool-9835,correct_tool,True,501,686,677,6.543258299934678,200
+live_multiple_138-53-0,40,B3-3,Tool-9835 Tool-6352 Tool-7841,3,True,,alibaba-cn/qwen3.8-flash,1,expanded,Tool-9835,correct_tool,True,539,692,684,8.743567000026815,200
+live_multiple_138-53-0,40,B3-5,Tool-9835 Tool-4566 Tool-6352 Tool-7841 Tool-4754,5,True,,alibaba-cn/qwen4-35b-a3b,1,expanded,Tool-9835,correct_tool,True,970,961,953,11.655555999954231,200
+live_multiple_138-53-0,40,B3-5,Tool-9835 Tool-4566 Tool-6352 Tool-7841 Tool-4754,5,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,expanded,Tool-9835,correct_tool,True,1140,111,105,1.3909883999731392,200
+live_multiple_138-53-0,40,B3-5,Tool-9835 Tool-4566 Tool-6352 Tool-7841 Tool-4754,5,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,expanded,Tool-9835,correct_tool,True,1140,125,119,1.5362546000396833,200
+live_multiple_138-53-0,40,B3-5,Tool-9835 Tool-4566 Tool-6352 Tool-7841 Tool-4754,5,True,,alibaba-cn/qwen3.6-flash,1,expanded,Tool-6352,wrong_tool,False,958,1050,1041,10.762047700001858,200
+live_multiple_138-53-0,40,B3-5,Tool-9835 Tool-4566 Tool-6352 Tool-7841 Tool-4754,5,True,,alibaba-cn/qwen3.8-flash,1,expanded,Tool-9835,correct_tool,True,996,1802,1794,20.48875030002091,200
+live_multiple_138-53-0,40,B4-3,Tool-9835 Tool-6352 Tool-7841,3,True,,alibaba-cn/qwen4-35b-a3b,1,expanded,Tool-9835,correct_tool,True,513,365,357,3.76622580003459,200
+live_multiple_138-53-0,40,B4-3,Tool-9835 Tool-6352 Tool-7841,3,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,expanded,Tool-9835,correct_tool,True,590,97,91,1.3658554999856278,200
+live_multiple_138-53-0,40,B4-3,Tool-9835 Tool-6352 Tool-7841,3,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,expanded,Tool-9835,correct_tool,True,590,89,83,1.0603048000484705,200
+live_multiple_138-53-0,40,B4-3,Tool-9835 Tool-6352 Tool-7841,3,True,,alibaba-cn/qwen3.6-flash,1,expanded,Tool-9835,correct_tool,True,501,748,739,6.9738593000220135,200
+live_multiple_138-53-0,40,B4-3,Tool-9835 Tool-6352 Tool-7841,3,True,,alibaba-cn/qwen3.8-flash,1,expanded,Tool-9835,correct_tool,True,539,220,211,2.839039499987848,200
+live_multiple_138-53-0,40,B4-5,Tool-9835 Tool-6352 Tool-7841 Tool-8130 Tool-1204,5,True,,alibaba-cn/qwen4-35b-a3b,1,expanded,Tool-6352,wrong_tool,False,1007,1374,1366,16.65698460000567,200
+live_multiple_138-53-0,40,B4-5,Tool-9835 Tool-6352 Tool-7841 Tool-8130 Tool-1204,5,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,expanded,Tool-9835,correct_tool,True,1184,158,152,1.9729547000024468,200
+live_multiple_138-53-0,40,B4-5,Tool-9835 Tool-6352 Tool-7841 Tool-8130 Tool-1204,5,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,expanded,Tool-9835,correct_tool,True,1184,131,125,1.5262454999610782,200
+live_multiple_138-53-0,40,B4-5,Tool-9835 Tool-6352 Tool-7841 Tool-8130 Tool-1204,5,True,,alibaba-cn/qwen3.6-flash,1,expanded,Tool-9835,correct_tool,True,995,1107,1098,10.815048700082116,200
+live_multiple_138-53-0,40,B4-5,Tool-9835 Tool-6352 Tool-7841 Tool-8130 Tool-1204,5,True,,alibaba-cn/qwen3.8-flash,1,expanded,Tool-9835,correct_tool,True,1033,384,375,5.005418499931693,200
+live_multiple_138-53-0,40,Ours,Tool-9835 Tool-6352 Tool-7841,3,True,,alibaba-cn/qwen4-35b-a3b,1,expanded,Tool-9835,correct_tool,True,513,334,326,3.660624999902211,200
+live_multiple_138-53-0,40,Ours,Tool-9835 Tool-6352 Tool-7841,3,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,expanded,Tool-9835,correct_tool,True,590,235,229,2.685649499995634,200
+live_multiple_138-53-0,40,Ours,Tool-9835 Tool-6352 Tool-7841,3,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,expanded,Tool-9835,correct_tool,True,590,97,91,1.178309899987653,200
+live_multiple_138-53-0,40,Ours,Tool-9835 Tool-6352 Tool-7841,3,True,,alibaba-cn/qwen3.6-flash,1,expanded,Tool-9835,correct_tool,True,501,1364,1355,14.030012500006706,200
+live_multiple_138-53-0,40,Ours,Tool-9835 Tool-6352 Tool-7841,3,True,,alibaba-cn/qwen3.8-flash,1,expanded,Tool-9835,correct_tool,True,539,396,387,5.325354899978265,200
+live_multiple_716-165-3,3,B0,Tool-6737 Tool-7090 Tool-2430,3,True,,alibaba-cn/qwen4-35b-a3b,1,original,Tool-6737,correct_tool,True,837,35,27,0.7638361999997869,200
+live_multiple_716-165-3,3,B0,Tool-6737 Tool-7090 Tool-2430,3,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,original,Tool-6737,correct_tool,True,969,40,34,0.9440769000211731,200
+live_multiple_716-165-3,3,B0,Tool-6737 Tool-7090 Tool-2430,3,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,original,Tool-6737,correct_tool,True,969,39,33,0.9174167000455782,200
+live_multiple_716-165-3,3,B0,Tool-6737 Tool-7090 Tool-2430,3,True,,alibaba-cn/qwen3.6-flash,1,original,Tool-6737,correct_tool,True,825,191,182,1.9258220000192523,200
+live_multiple_716-165-3,3,B0,Tool-6737 Tool-7090 Tool-2430,3,True,,alibaba-cn/qwen3.8-flash,1,original,Tool-6737,correct_tool,True,863,102,94,1.4300167999463156,200
+live_multiple_716-165-3,3,B1-3,Tool-6737 Tool-7090 Tool-2430,3,True,,alibaba-cn/qwen4-35b-a3b,1,original,Tool-6737,correct_tool,True,837,35,27,1.0250012000324205,200
+live_multiple_716-165-3,3,B1-3,Tool-6737 Tool-7090 Tool-2430,3,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,original,Tool-6737,correct_tool,True,969,37,31,0.972114700009115,200
+live_multiple_716-165-3,3,B1-3,Tool-6737 Tool-7090 Tool-2430,3,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,original,Tool-6737,correct_tool,True,969,43,37,0.9110573000507429,200
+live_multiple_716-165-3,3,B1-3,Tool-6737 Tool-7090 Tool-2430,3,True,,alibaba-cn/qwen3.6-flash,1,original,Tool-6737,correct_tool,True,825,298,289,2.8589351000264287,200
+live_multiple_716-165-3,3,B1-3,Tool-6737 Tool-7090 Tool-2430,3,True,,alibaba-cn/qwen3.8-flash,1,original,Tool-6737,correct_tool,True,863,121,112,1.6310212999815121,200
+live_multiple_716-165-3,3,B1-5,Tool-6737 Tool-7090 Tool-2430,3,True,,alibaba-cn/qwen4-35b-a3b,1,original,Tool-6737,correct_tool,True,837,36,28,0.7645315000554547,200
+live_multiple_716-165-3,3,B1-5,Tool-6737 Tool-7090 Tool-2430,3,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,original,Tool-6737,correct_tool,True,969,40,34,1.030843999935314,200
+live_multiple_716-165-3,3,B1-5,Tool-6737 Tool-7090 Tool-2430,3,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,original,Tool-6737,correct_tool,True,969,36,30,0.819045800017193,200
+live_multiple_716-165-3,3,B1-5,Tool-6737 Tool-7090 Tool-2430,3,True,,alibaba-cn/qwen3.6-flash,1,original,Tool-6737,correct_tool,True,825,284,275,2.725450800033286,200
+live_multiple_716-165-3,3,B1-5,Tool-6737 Tool-7090 Tool-2430,3,True,,alibaba-cn/qwen3.8-flash,1,original,Tool-6737,correct_tool,True,863,89,81,1.3073404000606388,200
+live_multiple_716-165-3,3,B2-3,Tool-6737 Tool-7090 Tool-2430,3,True,,alibaba-cn/qwen4-35b-a3b,1,original,Tool-6737,correct_tool,True,837,35,27,0.7633179000113159,200
+live_multiple_716-165-3,3,B2-3,Tool-6737 Tool-7090 Tool-2430,3,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,original,Tool-6737,correct_tool,True,969,37,31,0.9001921999733895,200
+live_multiple_716-165-3,3,B2-3,Tool-6737 Tool-7090 Tool-2430,3,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,original,Tool-6737,correct_tool,True,969,40,34,0.9498645999701694,200
+live_multiple_716-165-3,3,B2-3,Tool-6737 Tool-7090 Tool-2430,3,True,,alibaba-cn/qwen3.6-flash,1,original,Tool-6737,correct_tool,True,825,224,215,2.027381799998693,200
+live_multiple_716-165-3,3,B2-3,Tool-6737 Tool-7090 Tool-2430,3,True,,alibaba-cn/qwen3.8-flash,1,original,Tool-6737,correct_tool,True,863,86,78,1.388702500029467,200
+live_multiple_716-165-3,3,B2-5,Tool-6737 Tool-7090 Tool-2430,3,True,,alibaba-cn/qwen4-35b-a3b,1,original,Tool-6737,correct_tool,True,837,35,27,0.9627520999638364,200
+live_multiple_716-165-3,3,B2-5,Tool-6737 Tool-7090 Tool-2430,3,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,original,Tool-6737,correct_tool,True,969,34,28,1.1573736000573263,200
+live_multiple_716-165-3,3,B2-5,Tool-6737 Tool-7090 Tool-2430,3,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,original,Tool-6737,correct_tool,True,969,56,50,0.9049424999393523,200
+live_multiple_716-165-3,3,B2-5,Tool-6737 Tool-7090 Tool-2430,3,True,,alibaba-cn/qwen3.6-flash,1,original,Tool-6737,correct_tool,True,825,352,343,3.3625578999053687,200
+live_multiple_716-165-3,3,B2-5,Tool-6737 Tool-7090 Tool-2430,3,True,,alibaba-cn/qwen3.8-flash,1,original,Tool-6737,correct_tool,True,863,74,65,1.3192309000296518,200
+live_multiple_716-165-3,3,B3-3,Tool-6737 Tool-7090 Tool-2430,3,True,,alibaba-cn/qwen4-35b-a3b,1,original,Tool-6737,correct_tool,True,837,20,12,0.8301272999960929,200
+live_multiple_716-165-3,3,B3-3,Tool-6737 Tool-7090 Tool-2430,3,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,original,Tool-6737,correct_tool,True,969,60,54,1.311968500027433,200
+live_multiple_716-165-3,3,B3-3,Tool-6737 Tool-7090 Tool-2430,3,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,original,Tool-6737,correct_tool,True,969,41,35,1.0069999999832362,200
+live_multiple_716-165-3,3,B3-3,Tool-6737 Tool-7090 Tool-2430,3,True,,alibaba-cn/qwen3.6-flash,1,original,Tool-6737,correct_tool,True,825,168,159,1.8424395000329241,200
+live_multiple_716-165-3,3,B3-3,Tool-6737 Tool-7090 Tool-2430,3,True,,alibaba-cn/qwen3.8-flash,1,original,Tool-6737,correct_tool,True,863,104,95,2.1355145999696106,200
+live_multiple_716-165-3,3,B3-5,Tool-6737 Tool-7090 Tool-2430,3,True,,alibaba-cn/qwen4-35b-a3b,1,original,Tool-6737,correct_tool,True,837,32,24,0.9236864000558853,200
+live_multiple_716-165-3,3,B3-5,Tool-6737 Tool-7090 Tool-2430,3,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,original,Tool-6737,correct_tool,True,969,34,28,0.8513474999926984,200
+live_multiple_716-165-3,3,B3-5,Tool-6737 Tool-7090 Tool-2430,3,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,original,Tool-6737,correct_tool,True,969,35,29,0.7914448999799788,200
+live_multiple_716-165-3,3,B3-5,Tool-6737 Tool-7090 Tool-2430,3,True,,alibaba-cn/qwen3.6-flash,1,original,Tool-6737,correct_tool,True,825,144,135,1.759212200064212,200
+live_multiple_716-165-3,3,B3-5,Tool-6737 Tool-7090 Tool-2430,3,True,,alibaba-cn/qwen3.8-flash,1,original,Tool-6737,correct_tool,True,863,93,84,1.3815605000127107,200
+live_multiple_716-165-3,3,B4-3,Tool-6737 Tool-7090 Tool-2430,3,True,,alibaba-cn/qwen4-35b-a3b,1,original,Tool-6737,correct_tool,True,837,35,27,1.477189900004305,200
+live_multiple_716-165-3,3,B4-3,Tool-6737 Tool-7090 Tool-2430,3,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,original,Tool-6737,correct_tool,True,969,38,32,1.066267600050196,200
+live_multiple_716-165-3,3,B4-3,Tool-6737 Tool-7090 Tool-2430,3,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,original,Tool-6737,correct_tool,True,969,42,36,0.8214832999510691,200
+live_multiple_716-165-3,3,B4-3,Tool-6737 Tool-7090 Tool-2430,3,True,,alibaba-cn/qwen3.6-flash,1,original,Tool-6737,correct_tool,True,825,360,351,4.23985440004617,200
+live_multiple_716-165-3,3,B4-3,Tool-6737 Tool-7090 Tool-2430,3,True,,alibaba-cn/qwen3.8-flash,1,original,Tool-6737,correct_tool,True,863,90,81,1.3992817000253126,200
+live_multiple_716-165-3,3,B4-5,Tool-6737 Tool-7090 Tool-2430,3,True,,alibaba-cn/qwen4-35b-a3b,1,original,Tool-6737,correct_tool,True,837,33,25,0.7550895999884233,200
+live_multiple_716-165-3,3,B4-5,Tool-6737 Tool-7090 Tool-2430,3,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,original,Tool-6737,correct_tool,True,969,34,28,0.9241562999086455,200
+live_multiple_716-165-3,3,B4-5,Tool-6737 Tool-7090 Tool-2430,3,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,original,Tool-6737,correct_tool,True,969,46,40,0.9071792999748141,200
+live_multiple_716-165-3,3,B4-5,Tool-6737 Tool-7090 Tool-2430,3,True,,alibaba-cn/qwen3.6-flash,1,original,Tool-6737,correct_tool,True,825,274,265,2.6740543000632897,200
+live_multiple_716-165-3,3,B4-5,Tool-6737 Tool-7090 Tool-2430,3,True,,alibaba-cn/qwen3.8-flash,1,original,Tool-6737,correct_tool,True,863,108,99,1.7523894000332803,200
+live_multiple_716-165-3,3,Ours,Tool-6737,1,True,,alibaba-cn/qwen4-35b-a3b,1,original,Tool-6737,correct_tool,True,284,21,13,0.7621806999668479,200
+live_multiple_716-165-3,3,Ours,Tool-6737,1,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,original,Tool-6737,correct_tool,True,330,40,34,1.3693071999587119,200
+live_multiple_716-165-3,3,Ours,Tool-6737,1,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,original,Tool-6737,correct_tool,True,330,70,64,1.2426381999393925,200
+live_multiple_716-165-3,3,Ours,Tool-6737,1,True,,alibaba-cn/qwen3.6-flash,1,original,Tool-6737,correct_tool,True,272,111,102,1.498038399964571,200
+live_multiple_716-165-3,3,Ours,Tool-6737,1,True,,alibaba-cn/qwen3.8-flash,1,original,Tool-6737,correct_tool,True,310,97,88,1.6781702999724075,200
+live_multiple_716-165-3,40,B0,Tool-3203 Tool-4327 Tool-6737 Tool-8322 Tool-3550 Tool-9345 Tool-8731 Tool-9031 Tool-6136 Tool-9961 Tool-9849 Tool-6408 Tool-6823 Tool-7090 Tool-6223 Tool-7798 Tool-2430 Tool-8416 Tool-4352 Tool-1685 Tool-8707 Tool-1710 Tool-7271 Tool-5450 Tool-7081 Tool-7497 Tool-2319 Tool-3190 Tool-5350 Tool-3181 Tool-2978 Tool-7205 Tool-4774 Tool-1433 Tool-1102 Tool-8335 Tool-1469 Tool-9949 Tool-5846 Tool-7600,40,True,,alibaba-cn/qwen4-35b-a3b,1,expanded,Tool-6737,correct_tool,True,7135,52,44,1.3761188000207767,200
+live_multiple_716-165-3,40,B0,Tool-3203 Tool-4327 Tool-6737 Tool-8322 Tool-3550 Tool-9345 Tool-8731 Tool-9031 Tool-6136 Tool-9961 Tool-9849 Tool-6408 Tool-6823 Tool-7090 Tool-6223 Tool-7798 Tool-2430 Tool-8416 Tool-4352 Tool-1685 Tool-8707 Tool-1710 Tool-7271 Tool-5450 Tool-7081 Tool-7497 Tool-2319 Tool-3190 Tool-5350 Tool-3181 Tool-2978 Tool-7205 Tool-4774 Tool-1433 Tool-1102 Tool-8335 Tool-1469 Tool-9949 Tool-5846 Tool-7600,40,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,expanded,Tool-6737,correct_tool,True,8502,38,32,0.9146601998945698,200
+live_multiple_716-165-3,40,B0,Tool-3203 Tool-4327 Tool-6737 Tool-8322 Tool-3550 Tool-9345 Tool-8731 Tool-9031 Tool-6136 Tool-9961 Tool-9849 Tool-6408 Tool-6823 Tool-7090 Tool-6223 Tool-7798 Tool-2430 Tool-8416 Tool-4352 Tool-1685 Tool-8707 Tool-1710 Tool-7271 Tool-5450 Tool-7081 Tool-7497 Tool-2319 Tool-3190 Tool-5350 Tool-3181 Tool-2978 Tool-7205 Tool-4774 Tool-1433 Tool-1102 Tool-8335 Tool-1469 Tool-9949 Tool-5846 Tool-7600,40,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,expanded,Tool-6737,correct_tool,True,8502,71,65,1.0337477000430226,200
+live_multiple_716-165-3,40,B0,Tool-3203 Tool-4327 Tool-6737 Tool-8322 Tool-3550 Tool-9345 Tool-8731 Tool-9031 Tool-6136 Tool-9961 Tool-9849 Tool-6408 Tool-6823 Tool-7090 Tool-6223 Tool-7798 Tool-2430 Tool-8416 Tool-4352 Tool-1685 Tool-8707 Tool-1710 Tool-7271 Tool-5450 Tool-7081 Tool-7497 Tool-2319 Tool-3190 Tool-5350 Tool-3181 Tool-2978 Tool-7205 Tool-4774 Tool-1433 Tool-1102 Tool-8335 Tool-1469 Tool-9949 Tool-5846 Tool-7600,40,True,,alibaba-cn/qwen3.6-flash,1,expanded,Tool-6737,correct_tool,True,7123,235,226,2.581370999920182,200
+live_multiple_716-165-3,40,B0,Tool-3203 Tool-4327 Tool-6737 Tool-8322 Tool-3550 Tool-9345 Tool-8731 Tool-9031 Tool-6136 Tool-9961 Tool-9849 Tool-6408 Tool-6823 Tool-7090 Tool-6223 Tool-7798 Tool-2430 Tool-8416 Tool-4352 Tool-1685 Tool-8707 Tool-1710 Tool-7271 Tool-5450 Tool-7081 Tool-7497 Tool-2319 Tool-3190 Tool-5350 Tool-3181 Tool-2978 Tool-7205 Tool-4774 Tool-1433 Tool-1102 Tool-8335 Tool-1469 Tool-9949 Tool-5846 Tool-7600,40,True,,alibaba-cn/qwen3.8-flash,1,expanded,Tool-6737,correct_tool,True,7161,97,89,5.022480100044049,200
+live_multiple_716-165-3,40,B1-3,Tool-6737 Tool-7090 Tool-3190,3,True,,alibaba-cn/qwen4-35b-a3b,1,expanded,Tool-6737,correct_tool,True,688,35,27,0.8301221000729129,200
+live_multiple_716-165-3,40,B1-3,Tool-6737 Tool-7090 Tool-3190,3,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,expanded,Tool-6737,correct_tool,True,800,45,39,1.321018600021489,200
+live_multiple_716-165-3,40,B1-3,Tool-6737 Tool-7090 Tool-3190,3,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,expanded,Tool-6737,correct_tool,True,800,66,60,1.0146848999429494,200
+live_multiple_716-165-3,40,B1-3,Tool-6737 Tool-7090 Tool-3190,3,True,,alibaba-cn/qwen3.6-flash,1,expanded,Tool-6737,correct_tool,True,676,309,300,2.5029581000562757,200
+live_multiple_716-165-3,40,B1-3,Tool-6737 Tool-7090 Tool-3190,3,True,,alibaba-cn/qwen3.8-flash,1,expanded,Tool-6737,correct_tool,True,714,85,76,1.4885700000450015,200
+live_multiple_716-165-3,40,B1-5,Tool-4327 Tool-6737 Tool-7090 Tool-3190 Tool-5350,5,True,,alibaba-cn/qwen4-35b-a3b,1,expanded,Tool-6737,correct_tool,True,1032,35,27,0.9161543999798596,200
+live_multiple_716-165-3,40,B1-5,Tool-4327 Tool-6737 Tool-7090 Tool-3190 Tool-5350,5,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,expanded,Tool-6737,correct_tool,True,1192,48,42,1.1060045999474823,200
+live_multiple_716-165-3,40,B1-5,Tool-4327 Tool-6737 Tool-7090 Tool-3190 Tool-5350,5,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,expanded,Tool-6737,correct_tool,True,1192,42,36,0.8566984999924898,200
+live_multiple_716-165-3,40,B1-5,Tool-4327 Tool-6737 Tool-7090 Tool-3190 Tool-5350,5,True,,alibaba-cn/qwen3.6-flash,1,expanded,Tool-6737,correct_tool,True,1020,246,237,2.579669200000353,200
+live_multiple_716-165-3,40,B1-5,Tool-4327 Tool-6737 Tool-7090 Tool-3190 Tool-5350,5,True,,alibaba-cn/qwen3.8-flash,1,expanded,Tool-6737,correct_tool,True,1058,82,73,1.503921499941498,200
+live_multiple_716-165-3,40,B2-3,Tool-6737 Tool-7090 Tool-2430,3,True,,alibaba-cn/qwen4-35b-a3b,1,expanded,Tool-6737,correct_tool,True,837,35,27,0.8683305999729782,200
+live_multiple_716-165-3,40,B2-3,Tool-6737 Tool-7090 Tool-2430,3,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,expanded,Tool-6737,correct_tool,True,969,33,27,0.8571777999168262,200
+live_multiple_716-165-3,40,B2-3,Tool-6737 Tool-7090 Tool-2430,3,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,expanded,Tool-6737,correct_tool,True,969,67,61,1.2815079999854788,200
+live_multiple_716-165-3,40,B2-3,Tool-6737 Tool-7090 Tool-2430,3,True,,alibaba-cn/qwen3.6-flash,1,expanded,Tool-6737,correct_tool,True,825,149,140,1.5820943999569863,200
+live_multiple_716-165-3,40,B2-3,Tool-6737 Tool-7090 Tool-2430,3,True,,alibaba-cn/qwen3.8-flash,1,expanded,Tool-6737,correct_tool,True,863,117,108,1.726627599913627,200
+live_multiple_716-165-3,40,B2-5,Tool-6737 Tool-6408 Tool-7090 Tool-2430 Tool-4774,5,True,,alibaba-cn/qwen4-35b-a3b,1,expanded,Tool-6737,correct_tool,True,1385,22,14,1.9982857999857515,200
+live_multiple_716-165-3,40,B2-5,Tool-6737 Tool-6408 Tool-7090 Tool-2430 Tool-4774,5,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,expanded,Tool-6737,correct_tool,True,1628,46,40,1.086367900017649,200
+live_multiple_716-165-3,40,B2-5,Tool-6737 Tool-6408 Tool-7090 Tool-2430 Tool-4774,5,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,expanded,Tool-6737,correct_tool,True,1628,51,45,0.9446557000046596,200
+live_multiple_716-165-3,40,B2-5,Tool-6737 Tool-6408 Tool-7090 Tool-2430 Tool-4774,5,True,,alibaba-cn/qwen3.6-flash,1,expanded,Tool-6737,correct_tool,True,1373,391,382,3.6111827000277117,200
+live_multiple_716-165-3,40,B2-5,Tool-6737 Tool-6408 Tool-7090 Tool-2430 Tool-4774,5,True,,alibaba-cn/qwen3.8-flash,1,expanded,Tool-6737,correct_tool,True,1411,113,104,1.7844337000278756,200
+live_multiple_716-165-3,40,B3-3,Tool-6737 Tool-7090 Tool-8416,3,True,,alibaba-cn/qwen4-35b-a3b,1,expanded,Tool-6737,correct_tool,True,920,41,33,0.8384361999342218,200
+live_multiple_716-165-3,40,B3-3,Tool-6737 Tool-7090 Tool-8416,3,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,expanded,Tool-6737,correct_tool,True,1055,36,30,1.0527498999144882,200
+live_multiple_716-165-3,40,B3-3,Tool-6737 Tool-7090 Tool-8416,3,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,expanded,Tool-6737,correct_tool,True,1055,59,53,1.114019799977541,200
+live_multiple_716-165-3,40,B3-3,Tool-6737 Tool-7090 Tool-8416,3,True,,alibaba-cn/qwen3.6-flash,1,expanded,Tool-6737,correct_tool,True,908,196,187,1.9836624000454322,200
+live_multiple_716-165-3,40,B3-3,Tool-6737 Tool-7090 Tool-8416,3,True,,alibaba-cn/qwen3.8-flash,1,expanded,Tool-6737,correct_tool,True,946,141,133,1.935636100010015,200
+live_multiple_716-165-3,40,B3-5,Tool-6737 Tool-7090 Tool-8416 Tool-3190 Tool-5350,5,True,,alibaba-cn/qwen4-35b-a3b,1,expanded,Tool-6737,correct_tool,True,1286,19,11,0.8512487000552937,200
+live_multiple_716-165-3,40,B3-5,Tool-6737 Tool-7090 Tool-8416 Tool-3190 Tool-5350,5,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,expanded,Tool-6737,correct_tool,True,1485,58,52,0.9284888999536633,200
+live_multiple_716-165-3,40,B3-5,Tool-6737 Tool-7090 Tool-8416 Tool-3190 Tool-5350,5,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,expanded,Tool-6737,correct_tool,True,1485,56,50,0.9044191999128088,200
+live_multiple_716-165-3,40,B3-5,Tool-6737 Tool-7090 Tool-8416 Tool-3190 Tool-5350,5,True,,alibaba-cn/qwen3.6-flash,1,expanded,Tool-6737,correct_tool,True,1274,234,225,2.3979094999376684,200
+live_multiple_716-165-3,40,B3-5,Tool-6737 Tool-7090 Tool-8416 Tool-3190 Tool-5350,5,True,,alibaba-cn/qwen3.8-flash,1,expanded,Tool-6737,correct_tool,True,1312,90,81,1.515864200075157,200
+live_multiple_716-165-3,40,B4-3,Tool-6737 Tool-9961 Tool-7090,3,True,,alibaba-cn/qwen4-35b-a3b,1,expanded,Tool-6737,correct_tool,True,594,15,7,0.629438400035724,200
+live_multiple_716-165-3,40,B4-3,Tool-6737 Tool-9961 Tool-7090,3,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,expanded,Tool-6737,correct_tool,True,691,51,45,0.9371541000436991,200
+live_multiple_716-165-3,40,B4-3,Tool-6737 Tool-9961 Tool-7090,3,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,expanded,Tool-6737,correct_tool,True,691,46,40,0.798042899928987,200
+live_multiple_716-165-3,40,B4-3,Tool-6737 Tool-9961 Tool-7090,3,True,,alibaba-cn/qwen3.6-flash,1,expanded,Tool-6737,correct_tool,True,582,183,174,1.7765260000014678,200
+live_multiple_716-165-3,40,B4-3,Tool-6737 Tool-9961 Tool-7090,3,True,,alibaba-cn/qwen3.8-flash,1,expanded,Tool-6737,correct_tool,True,620,90,81,1.3923763000639156,200
+live_multiple_716-165-3,40,B4-5,Tool-6737 Tool-9961 Tool-6408 Tool-7090 Tool-1102,5,True,,alibaba-cn/qwen4-35b-a3b,1,expanded,Tool-6737,correct_tool,True,1082,36,28,1.1477350000059232,200
+live_multiple_716-165-3,40,B4-5,Tool-6737 Tool-9961 Tool-6408 Tool-7090 Tool-1102,5,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,expanded,Tool-6737,correct_tool,True,1284,39,33,0.8475341000594199,200
+live_multiple_716-165-3,40,B4-5,Tool-6737 Tool-9961 Tool-6408 Tool-7090 Tool-1102,5,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,expanded,Tool-6737,correct_tool,True,1284,42,36,1.4025097000412643,200
+live_multiple_716-165-3,40,B4-5,Tool-6737 Tool-9961 Tool-6408 Tool-7090 Tool-1102,5,True,,alibaba-cn/qwen3.6-flash,1,expanded,Tool-6737,correct_tool,True,1070,548,539,5.073314099921845,200
+live_multiple_716-165-3,40,B4-5,Tool-6737 Tool-9961 Tool-6408 Tool-7090 Tool-1102,5,True,,alibaba-cn/qwen3.8-flash,1,expanded,Tool-6737,correct_tool,True,1108,88,80,1.4869698999682441,200
+live_multiple_716-165-3,40,Ours,Tool-6737 Tool-7090 Tool-2430,3,True,,alibaba-cn/qwen4-35b-a3b,1,expanded,Tool-6737,correct_tool,True,837,35,27,0.861898300005123,200
+live_multiple_716-165-3,40,Ours,Tool-6737 Tool-7090 Tool-2430,3,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,expanded,Tool-6737,correct_tool,True,969,60,54,1.9878225999418646,200
+live_multiple_716-165-3,40,Ours,Tool-6737 Tool-7090 Tool-2430,3,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,expanded,Tool-6737,correct_tool,True,969,38,32,0.7994295000098646,200
+live_multiple_716-165-3,40,Ours,Tool-6737 Tool-7090 Tool-2430,3,True,,alibaba-cn/qwen3.6-flash,1,expanded,Tool-6737,correct_tool,True,825,213,204,2.1585406999802217,200
+live_multiple_716-165-3,40,Ours,Tool-6737 Tool-7090 Tool-2430,3,True,,alibaba-cn/qwen3.8-flash,1,expanded,Tool-6737,correct_tool,True,863,85,77,1.4806238000746816,200
+live_multiple_837-178-12,3,B0,Tool-6764 Tool-9957 Tool-2686,3,True,,alibaba-cn/qwen4-35b-a3b,1,original,,invalid_output,False,740,251,241,5.256179699907079,200
+live_multiple_837-178-12,3,B0,Tool-6764 Tool-9957 Tool-2686,3,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,original,Tool-6764,wrong_tool,False,845,323,317,2.7257876000367105,200
+live_multiple_837-178-12,3,B0,Tool-6764 Tool-9957 Tool-2686,3,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,original,Tool-6764,wrong_tool,False,845,343,337,2.594613799941726,200
+live_multiple_837-178-12,3,B0,Tool-6764 Tool-9957 Tool-2686,3,True,,alibaba-cn/qwen3.6-flash,1,original,Tool-6764,wrong_tool,False,728,1078,1069,10.228326400043443,200
+live_multiple_837-178-12,3,B0,Tool-6764 Tool-9957 Tool-2686,3,True,,alibaba-cn/qwen3.8-flash,1,original,Tool-6764,wrong_tool,False,766,255,247,3.6342363000148907,200
+live_multiple_837-178-12,3,B1-3,Tool-6764 Tool-9957 Tool-2686,3,True,,alibaba-cn/qwen4-35b-a3b,1,original,Tool-2686,correct_tool,True,740,1873,1865,26.03814359998796,200
+live_multiple_837-178-12,3,B1-3,Tool-6764 Tool-9957 Tool-2686,3,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,original,Tool-6764,wrong_tool,False,845,211,205,2.137915899977088,200
+live_multiple_837-178-12,3,B1-3,Tool-6764 Tool-9957 Tool-2686,3,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,original,Tool-2686,correct_tool,True,845,952,946,6.335219600005075,200
+live_multiple_837-178-12,3,B1-3,Tool-6764 Tool-9957 Tool-2686,3,True,,alibaba-cn/qwen3.6-flash,1,original,Tool-2686,correct_tool,True,728,2056,2047,18.851314099971205,200
+live_multiple_837-178-12,3,B1-3,Tool-6764 Tool-9957 Tool-2686,3,True,,alibaba-cn/qwen3.8-flash,1,original,Tool-2686,correct_tool,True,766,1663,1654,21.373930900008418,200
+live_multiple_837-178-12,3,B1-5,Tool-6764 Tool-9957 Tool-2686,3,True,,alibaba-cn/qwen4-35b-a3b,1,original,Tool-2686,correct_tool,True,740,17,9,0.7492021999787539,200
+live_multiple_837-178-12,3,B1-5,Tool-6764 Tool-9957 Tool-2686,3,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,original,Tool-6764,wrong_tool,False,845,496,490,4.115379200084135,200
+live_multiple_837-178-12,3,B1-5,Tool-6764 Tool-9957 Tool-2686,3,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,original,Tool-2686,correct_tool,True,845,1270,1264,8.347782699973322,200
+live_multiple_837-178-12,3,B1-5,Tool-6764 Tool-9957 Tool-2686,3,True,,alibaba-cn/qwen3.6-flash,1,original,Tool-2686,correct_tool,True,728,2821,2812,27.839524199953303,200
+live_multiple_837-178-12,3,B1-5,Tool-6764 Tool-9957 Tool-2686,3,True,,alibaba-cn/qwen3.8-flash,1,original,Tool-6764,wrong_tool,False,766,1430,1422,19.35716589994263,200
+live_multiple_837-178-12,3,B2-3,Tool-6764 Tool-9957 Tool-2686,3,True,,alibaba-cn/qwen4-35b-a3b,1,original,,invalid_output,False,740,17,7,0.8649050999665633,200
+live_multiple_837-178-12,3,B2-3,Tool-6764 Tool-9957 Tool-2686,3,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,original,Tool-6764,wrong_tool,False,845,491,485,5.12851910002064,200
+live_multiple_837-178-12,3,B2-3,Tool-6764 Tool-9957 Tool-2686,3,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,original,Tool-2686,correct_tool,True,845,793,787,5.484085900010541,200
+live_multiple_837-178-12,3,B2-3,Tool-6764 Tool-9957 Tool-2686,3,True,,alibaba-cn/qwen3.6-flash,1,original,Tool-2686,correct_tool,True,728,614,605,5.755732999998145,200
+live_multiple_837-178-12,3,B2-3,Tool-6764 Tool-9957 Tool-2686,3,True,,alibaba-cn/qwen3.8-flash,1,original,Tool-2686,correct_tool,True,766,928,919,11.261866700020619,200
+live_multiple_837-178-12,3,B2-5,Tool-6764 Tool-9957 Tool-2686,3,True,,alibaba-cn/qwen4-35b-a3b,1,original,Tool-2686,correct_tool,True,740,508,500,6.362577600055374,200
+live_multiple_837-178-12,3,B2-5,Tool-6764 Tool-9957 Tool-2686,3,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,original,Tool-2686,correct_tool,True,845,1186,1180,9.776927200029604,200
+live_multiple_837-178-12,3,B2-5,Tool-6764 Tool-9957 Tool-2686,3,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,original,Tool-2686,correct_tool,True,845,556,550,3.9963578999741003,200
+live_multiple_837-178-12,3,B2-5,Tool-6764 Tool-9957 Tool-2686,3,True,,alibaba-cn/qwen3.6-flash,1,original,Tool-2686,correct_tool,True,728,820,811,7.572686900035478,200
+live_multiple_837-178-12,3,B2-5,Tool-6764 Tool-9957 Tool-2686,3,True,,alibaba-cn/qwen3.8-flash,1,original,Tool-2686,correct_tool,True,766,435,427,5.391997399972752,200
+live_multiple_837-178-12,3,B3-3,Tool-6764 Tool-9957 Tool-2686,3,True,,alibaba-cn/qwen4-35b-a3b,1,original,Tool-2686,correct_tool,True,740,642,634,8.39720310003031,200
+live_multiple_837-178-12,3,B3-3,Tool-6764 Tool-9957 Tool-2686,3,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,original,Tool-2686,correct_tool,True,845,1384,1378,11.22737020009663,200
+live_multiple_837-178-12,3,B3-3,Tool-6764 Tool-9957 Tool-2686,3,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,original,Tool-6764,wrong_tool,False,845,461,455,3.6661761000286788,200
+live_multiple_837-178-12,3,B3-3,Tool-6764 Tool-9957 Tool-2686,3,True,,alibaba-cn/qwen3.6-flash,1,original,Tool-2686,correct_tool,True,728,507,498,4.838603400043212,200
+live_multiple_837-178-12,3,B3-3,Tool-6764 Tool-9957 Tool-2686,3,True,,alibaba-cn/qwen3.8-flash,1,original,Tool-2686,correct_tool,True,766,3579,3570,43.433038700022735,200
+live_multiple_837-178-12,3,B3-5,Tool-6764 Tool-9957 Tool-2686,3,True,,alibaba-cn/qwen4-35b-a3b,1,original,Tool-2686,correct_tool,True,740,424,416,6.010266400058754,200
+live_multiple_837-178-12,3,B3-5,Tool-6764 Tool-9957 Tool-2686,3,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,original,Tool-2686,correct_tool,True,845,580,574,4.98625440010801,200
+live_multiple_837-178-12,3,B3-5,Tool-6764 Tool-9957 Tool-2686,3,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,original,Tool-2686,correct_tool,True,845,1005,999,6.424621299956925,200
+live_multiple_837-178-12,3,B3-5,Tool-6764 Tool-9957 Tool-2686,3,True,,alibaba-cn/qwen3.6-flash,1,original,Tool-2686,correct_tool,True,728,1919,1910,17.26354369998444,200
+live_multiple_837-178-12,3,B3-5,Tool-6764 Tool-9957 Tool-2686,3,True,,alibaba-cn/qwen3.8-flash,1,original,Tool-2686,correct_tool,True,766,120,111,1.7723631999688223,200
+live_multiple_837-178-12,3,B4-3,Tool-6764 Tool-9957 Tool-2686,3,True,,alibaba-cn/qwen4-35b-a3b,1,original,Tool-2686,correct_tool,True,740,467,459,7.330501199932769,200
+live_multiple_837-178-12,3,B4-3,Tool-6764 Tool-9957 Tool-2686,3,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,original,Tool-2686,correct_tool,True,845,1885,1879,14.217683099908754,200
+live_multiple_837-178-12,3,B4-3,Tool-6764 Tool-9957 Tool-2686,3,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,original,Tool-2686,correct_tool,True,845,688,682,4.983221699949354,200
+live_multiple_837-178-12,3,B4-3,Tool-6764 Tool-9957 Tool-2686,3,True,,alibaba-cn/qwen3.6-flash,1,original,Tool-2686,correct_tool,True,728,1037,1028,11.402460299897939,200
+live_multiple_837-178-12,3,B4-3,Tool-6764 Tool-9957 Tool-2686,3,True,,alibaba-cn/qwen3.8-flash,1,original,Tool-2686,correct_tool,True,766,495,486,7.142254800070077,200
+live_multiple_837-178-12,3,B4-5,Tool-6764 Tool-9957 Tool-2686,3,True,,alibaba-cn/qwen4-35b-a3b,1,original,Tool-2686,correct_tool,True,740,464,456,5.368133699987084,200
+live_multiple_837-178-12,3,B4-5,Tool-6764 Tool-9957 Tool-2686,3,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,original,Tool-2686,correct_tool,True,845,457,451,4.58109999995213,200
+live_multiple_837-178-12,3,B4-5,Tool-6764 Tool-9957 Tool-2686,3,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,original,Tool-6764,wrong_tool,False,845,572,566,4.0744865000015125,200
+live_multiple_837-178-12,3,B4-5,Tool-6764 Tool-9957 Tool-2686,3,True,,alibaba-cn/qwen3.6-flash,1,original,Tool-2686,correct_tool,True,728,832,823,8.667614200036041,200
+live_multiple_837-178-12,3,B4-5,Tool-6764 Tool-9957 Tool-2686,3,True,,alibaba-cn/qwen3.8-flash,1,original,Tool-2686,correct_tool,True,766,660,652,8.334519100026228,200
+live_multiple_837-178-12,3,Ours,Tool-6764 Tool-9957 Tool-2686,3,True,low_top,alibaba-cn/qwen4-35b-a3b,1,original,Tool-2686,correct_tool,True,740,63,55,1.238595400005579,200
+live_multiple_837-178-12,3,Ours,Tool-6764 Tool-9957 Tool-2686,3,True,low_top,alibaba-cn/deepseek-v4.1-flash-1214,1,original,Tool-6764,wrong_tool,False,845,598,592,5.172543800086714,200
+live_multiple_837-178-12,3,Ours,Tool-6764 Tool-9957 Tool-2686,3,True,low_top,alibaba-cn/deepseek-v4.1-flash-1017,1,original,Tool-6764,wrong_tool,False,845,460,454,3.999307499965653,200
+live_multiple_837-178-12,3,Ours,Tool-6764 Tool-9957 Tool-2686,3,True,low_top,alibaba-cn/qwen3.6-flash,1,original,,invalid_output,False,728,6175,5479,55.9760514999507,200
+live_multiple_837-178-12,3,Ours,Tool-6764 Tool-9957 Tool-2686,3,True,low_top,alibaba-cn/qwen3.8-flash,1,original,Tool-2686,correct_tool,True,766,3529,3521,105.28342799993698,200
+live_multiple_837-178-12,40,B0,Tool-6764 Tool-2530 Tool-7128 Tool-7092 Tool-6462 Tool-2004 Tool-5612 Tool-3160 Tool-7525 Tool-1060 Tool-5848 Tool-7349 Tool-1618 Tool-9672 Tool-8210 Tool-9634 Tool-8905 Tool-6356 Tool-1208 Tool-9736 Tool-3532 Tool-4327 Tool-5469 Tool-9957 Tool-4585 Tool-6391 Tool-6282 Tool-3671 Tool-9996 Tool-4955 Tool-8072 Tool-7096 Tool-5617 Tool-2686 Tool-2367 Tool-7374 Tool-2149 Tool-6026 Tool-9445 Tool-7726,40,True,,alibaba-cn/qwen4-35b-a3b,1,expanded,Tool-6764,wrong_tool,False,7061,216,208,3.527806199970655,200
+live_multiple_837-178-12,40,B0,Tool-6764 Tool-2530 Tool-7128 Tool-7092 Tool-6462 Tool-2004 Tool-5612 Tool-3160 Tool-7525 Tool-1060 Tool-5848 Tool-7349 Tool-1618 Tool-9672 Tool-8210 Tool-9634 Tool-8905 Tool-6356 Tool-1208 Tool-9736 Tool-3532 Tool-4327 Tool-5469 Tool-9957 Tool-4585 Tool-6391 Tool-6282 Tool-3671 Tool-9996 Tool-4955 Tool-8072 Tool-7096 Tool-5617 Tool-2686 Tool-2367 Tool-7374 Tool-2149 Tool-6026 Tool-9445 Tool-7726,40,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,expanded,Tool-6764,wrong_tool,False,8262,201,195,2.3259304999373853,200
+live_multiple_837-178-12,40,B0,Tool-6764 Tool-2530 Tool-7128 Tool-7092 Tool-6462 Tool-2004 Tool-5612 Tool-3160 Tool-7525 Tool-1060 Tool-5848 Tool-7349 Tool-1618 Tool-9672 Tool-8210 Tool-9634 Tool-8905 Tool-6356 Tool-1208 Tool-9736 Tool-3532 Tool-4327 Tool-5469 Tool-9957 Tool-4585 Tool-6391 Tool-6282 Tool-3671 Tool-9996 Tool-4955 Tool-8072 Tool-7096 Tool-5617 Tool-2686 Tool-2367 Tool-7374 Tool-2149 Tool-6026 Tool-9445 Tool-7726,40,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,expanded,Tool-6764,wrong_tool,False,8262,465,459,3.3863273999886587,200
+live_multiple_837-178-12,40,B0,Tool-6764 Tool-2530 Tool-7128 Tool-7092 Tool-6462 Tool-2004 Tool-5612 Tool-3160 Tool-7525 Tool-1060 Tool-5848 Tool-7349 Tool-1618 Tool-9672 Tool-8210 Tool-9634 Tool-8905 Tool-6356 Tool-1208 Tool-9736 Tool-3532 Tool-4327 Tool-5469 Tool-9957 Tool-4585 Tool-6391 Tool-6282 Tool-3671 Tool-9996 Tool-4955 Tool-8072 Tool-7096 Tool-5617 Tool-2686 Tool-2367 Tool-7374 Tool-2149 Tool-6026 Tool-9445 Tool-7726,40,True,,alibaba-cn/qwen3.6-flash,1,expanded,Tool-2686,correct_tool,True,7049,716,707,6.876668600016274,200
+live_multiple_837-178-12,40,B0,Tool-6764 Tool-2530 Tool-7128 Tool-7092 Tool-6462 Tool-2004 Tool-5612 Tool-3160 Tool-7525 Tool-1060 Tool-5848 Tool-7349 Tool-1618 Tool-9672 Tool-8210 Tool-9634 Tool-8905 Tool-6356 Tool-1208 Tool-9736 Tool-3532 Tool-4327 Tool-5469 Tool-9957 Tool-4585 Tool-6391 Tool-6282 Tool-3671 Tool-9996 Tool-4955 Tool-8072 Tool-7096 Tool-5617 Tool-2686 Tool-2367 Tool-7374 Tool-2149 Tool-6026 Tool-9445 Tool-7726,40,True,,alibaba-cn/qwen3.8-flash,1,expanded,Tool-2686,correct_tool,True,7087,1448,1439,78.78612980002072,200
+live_multiple_837-178-12,40,B1-3,Tool-6764 Tool-8210 Tool-2686,3,True,,alibaba-cn/qwen4-35b-a3b,1,expanded,Tool-6764,wrong_tool,False,767,149,141,3.1020873999223113,200
+live_multiple_837-178-12,40,B1-3,Tool-6764 Tool-8210 Tool-2686,3,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,expanded,Tool-2686,correct_tool,True,892,706,700,5.428317900048569,200
+live_multiple_837-178-12,40,B1-3,Tool-6764 Tool-8210 Tool-2686,3,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,expanded,Tool-2686,correct_tool,True,892,385,379,3.336474899901077,200
+live_multiple_837-178-12,40,B1-3,Tool-6764 Tool-8210 Tool-2686,3,True,,alibaba-cn/qwen3.6-flash,1,expanded,Tool-2686,correct_tool,True,755,841,832,8.839645000058226,200
+live_multiple_837-178-12,40,B1-3,Tool-6764 Tool-8210 Tool-2686,3,True,,alibaba-cn/qwen3.8-flash,1,expanded,Tool-2686,correct_tool,True,793,1456,1448,16.92402989999391,200
+live_multiple_837-178-12,40,B1-5,Tool-6764 Tool-7525 Tool-8210 Tool-3671 Tool-2686,5,True,,alibaba-cn/qwen4-35b-a3b,1,expanded,Tool-2686,correct_tool,True,1313,480,472,6.567874000058509,200
+live_multiple_837-178-12,40,B1-5,Tool-6764 Tool-7525 Tool-8210 Tool-3671 Tool-2686,5,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,expanded,Tool-6764,wrong_tool,False,1504,219,213,2.3323198000434786,200
+live_multiple_837-178-12,40,B1-5,Tool-6764 Tool-7525 Tool-8210 Tool-3671 Tool-2686,5,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,expanded,Tool-2686,correct_tool,True,1504,400,394,2.972000800073147,200
+live_multiple_837-178-12,40,B1-5,Tool-6764 Tool-7525 Tool-8210 Tool-3671 Tool-2686,5,True,,alibaba-cn/qwen3.6-flash,1,expanded,Tool-2686,correct_tool,True,1301,594,585,5.756871499936096,200
+live_multiple_837-178-12,40,B1-5,Tool-6764 Tool-7525 Tool-8210 Tool-3671 Tool-2686,5,True,,alibaba-cn/qwen3.8-flash,1,expanded,Tool-2686,correct_tool,True,1339,991,983,11.921801999909803,200
+live_multiple_837-178-12,40,B2-3,Tool-6764 Tool-6462 Tool-2686,3,True,,alibaba-cn/qwen4-35b-a3b,1,expanded,Tool-2686,correct_tool,True,809,279,271,4.1312981999944896,200
+live_multiple_837-178-12,40,B2-3,Tool-6764 Tool-6462 Tool-2686,3,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,expanded,Tool-6764,wrong_tool,False,934,352,346,2.925001800060272,200
+live_multiple_837-178-12,40,B2-3,Tool-6764 Tool-6462 Tool-2686,3,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,expanded,Tool-6764,wrong_tool,False,934,267,261,2.264545000041835,200
+live_multiple_837-178-12,40,B2-3,Tool-6764 Tool-6462 Tool-2686,3,True,,alibaba-cn/qwen3.6-flash,1,expanded,Tool-2686,correct_tool,True,797,571,562,5.823088399949484,200
+live_multiple_837-178-12,40,B2-3,Tool-6764 Tool-6462 Tool-2686,3,True,,alibaba-cn/qwen3.8-flash,1,expanded,Tool-2686,correct_tool,True,835,2151,2142,28.58109439990949,200
+live_multiple_837-178-12,40,B2-5,Tool-6764 Tool-7128 Tool-6462 Tool-8210 Tool-2686,5,True,,alibaba-cn/qwen4-35b-a3b,1,expanded,Tool-2686,correct_tool,True,1190,73,65,1.3990130999591202,200
+live_multiple_837-178-12,40,B2-5,Tool-6764 Tool-7128 Tool-6462 Tool-8210 Tool-2686,5,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,expanded,Tool-2686,correct_tool,True,1394,378,372,4.028220699983649,200
+live_multiple_837-178-12,40,B2-5,Tool-6764 Tool-7128 Tool-6462 Tool-8210 Tool-2686,5,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,expanded,Tool-6764,wrong_tool,False,1394,1085,1079,10.79336999997031,200
+live_multiple_837-178-12,40,B2-5,Tool-6764 Tool-7128 Tool-6462 Tool-8210 Tool-2686,5,True,,alibaba-cn/qwen3.6-flash,1,expanded,Tool-2686,correct_tool,True,1178,227,218,2.2586883000331,200
+live_multiple_837-178-12,40,B2-5,Tool-6764 Tool-7128 Tool-6462 Tool-8210 Tool-2686,5,True,,alibaba-cn/qwen3.8-flash,1,expanded,Tool-2686,correct_tool,True,1216,2204,2196,30.402718500001356,200
+live_multiple_837-178-12,40,B3-3,Tool-6764 Tool-8210 Tool-2686,3,True,,alibaba-cn/qwen4-35b-a3b,1,expanded,Tool-2686,correct_tool,True,767,48,40,0.8993135000346228,200
+live_multiple_837-178-12,40,B3-3,Tool-6764 Tool-8210 Tool-2686,3,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,expanded,Tool-6764,wrong_tool,False,892,276,270,7.477450700011104,200
+live_multiple_837-178-12,40,B3-3,Tool-6764 Tool-8210 Tool-2686,3,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,expanded,Tool-2686,correct_tool,True,892,550,544,3.8739773998968303,200
+live_multiple_837-178-12,40,B3-3,Tool-6764 Tool-8210 Tool-2686,3,True,,alibaba-cn/qwen3.6-flash,1,expanded,Tool-2686,correct_tool,True,755,3429,3420,36.18841619999148,200
+live_multiple_837-178-12,40,B3-3,Tool-6764 Tool-8210 Tool-2686,3,True,,alibaba-cn/qwen3.8-flash,1,expanded,Tool-2686,correct_tool,True,793,4490,4482,54.56799049989786,200
+live_multiple_837-178-12,40,B3-5,Tool-6764 Tool-6462 Tool-8210 Tool-3671 Tool-2686,5,True,,alibaba-cn/qwen4-35b-a3b,1,expanded,Tool-2686,correct_tool,True,1189,202,194,2.8160021000076085,200
+live_multiple_837-178-12,40,B3-5,Tool-6764 Tool-6462 Tool-8210 Tool-3671 Tool-2686,5,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,expanded,Tool-6764,wrong_tool,False,1387,148,142,1.6194416000507772,200
+live_multiple_837-178-12,40,B3-5,Tool-6764 Tool-6462 Tool-8210 Tool-3671 Tool-2686,5,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,expanded,Tool-2686,correct_tool,True,1387,620,614,4.843156200018711,200
+live_multiple_837-178-12,40,B3-5,Tool-6764 Tool-6462 Tool-8210 Tool-3671 Tool-2686,5,True,,alibaba-cn/qwen3.6-flash,1,expanded,Tool-2686,correct_tool,True,1177,5106,5097,55.65197519992944,200
+live_multiple_837-178-12,40,B3-5,Tool-6764 Tool-6462 Tool-8210 Tool-3671 Tool-2686,5,True,,alibaba-cn/qwen3.8-flash,1,expanded,Tool-2686,correct_tool,True,1215,1574,1566,22.630258099990897,200
+live_multiple_837-178-12,40,B4-3,Tool-6764 Tool-7128 Tool-2686,3,True,,alibaba-cn/qwen4-35b-a3b,1,expanded,Tool-2686,correct_tool,True,810,655,647,8.455068100010976,200
+live_multiple_837-178-12,40,B4-3,Tool-6764 Tool-7128 Tool-2686,3,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,expanded,Tool-6764,wrong_tool,False,938,750,744,6.066463700029999,200
+live_multiple_837-178-12,40,B4-3,Tool-6764 Tool-7128 Tool-2686,3,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,expanded,Tool-2686,correct_tool,True,938,590,584,4.208493300015107,200
+live_multiple_837-178-12,40,B4-3,Tool-6764 Tool-7128 Tool-2686,3,True,,alibaba-cn/qwen3.6-flash,1,expanded,Tool-6764,wrong_tool,False,798,2287,2278,22.405536399921402,200
+live_multiple_837-178-12,40,B4-3,Tool-6764 Tool-7128 Tool-2686,3,True,,alibaba-cn/qwen3.8-flash,1,expanded,Tool-6764,wrong_tool,False,836,1583,1575,18.65634820004925,200
+live_multiple_837-178-12,40,B4-5,Tool-6764 Tool-7128 Tool-8210 Tool-4955 Tool-2686,5,True,,alibaba-cn/qwen4-35b-a3b,1,expanded,Tool-6764,wrong_tool,False,1240,272,264,3.8312644000397995,200
+live_multiple_837-178-12,40,B4-5,Tool-6764 Tool-7128 Tool-8210 Tool-4955 Tool-2686,5,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,expanded,Tool-6764,wrong_tool,False,1445,539,533,4.2891198000870645,200
+live_multiple_837-178-12,40,B4-5,Tool-6764 Tool-7128 Tool-8210 Tool-4955 Tool-2686,5,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,expanded,Tool-6764,wrong_tool,False,1445,234,228,2.1444767999928445,200
+live_multiple_837-178-12,40,B4-5,Tool-6764 Tool-7128 Tool-8210 Tool-4955 Tool-2686,5,True,,alibaba-cn/qwen3.6-flash,1,expanded,Tool-2686,correct_tool,True,1228,474,465,3.821641099988483,200
+live_multiple_837-178-12,40,B4-5,Tool-6764 Tool-7128 Tool-8210 Tool-4955 Tool-2686,5,True,,alibaba-cn/qwen3.8-flash,1,expanded,Tool-2686,correct_tool,True,1266,419,411,5.803991200053133,200
+live_multiple_837-178-12,40,Ours,Tool-6764 Tool-7128 Tool-6462 Tool-8210 Tool-2686,5,True,low_top,alibaba-cn/qwen4-35b-a3b,1,expanded,,invalid_output,False,1190,1123,1113,13.025467999977991,200
+live_multiple_837-178-12,40,Ours,Tool-6764 Tool-7128 Tool-6462 Tool-8210 Tool-2686,5,True,low_top,alibaba-cn/deepseek-v4.1-flash-1214,1,expanded,Tool-2686,correct_tool,True,1394,860,854,7.485849599936046,200
+live_multiple_837-178-12,40,Ours,Tool-6764 Tool-7128 Tool-6462 Tool-8210 Tool-2686,5,True,low_top,alibaba-cn/deepseek-v4.1-flash-1017,1,expanded,Tool-2686,correct_tool,True,1394,1768,1762,12.07157319993712,200
+live_multiple_837-178-12,40,Ours,Tool-6764 Tool-7128 Tool-6462 Tool-8210 Tool-2686,5,True,low_top,alibaba-cn/qwen3.6-flash,1,expanded,Tool-2686,correct_tool,True,1178,334,325,3.3167580999433994,200
+live_multiple_837-178-12,40,Ours,Tool-6764 Tool-7128 Tool-6462 Tool-8210 Tool-2686,5,True,low_top,alibaba-cn/qwen3.8-flash,1,expanded,Tool-2686,correct_tool,True,1216,1565,1557,20.93476069997996,200
+live_multiple_554-154-0,4,B0,Tool-8374 Tool-8481 Tool-4405 Tool-8239,4,True,,alibaba-cn/qwen4-35b-a3b,1,original,Tool-4405,correct_tool,True,961,38,30,0.9735162999713793,200
+live_multiple_554-154-0,4,B0,Tool-8374 Tool-8481 Tool-4405 Tool-8239,4,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,original,Tool-4405,correct_tool,True,1149,77,71,0.9615901000797749,200
+live_multiple_554-154-0,4,B0,Tool-8374 Tool-8481 Tool-4405 Tool-8239,4,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,original,Tool-4405,correct_tool,True,1149,134,128,1.3119076000293717,200
+live_multiple_554-154-0,4,B0,Tool-8374 Tool-8481 Tool-4405 Tool-8239,4,True,,alibaba-cn/qwen3.6-flash,1,original,Tool-4405,correct_tool,True,949,659,650,6.532178599969484,200
+live_multiple_554-154-0,4,B0,Tool-8374 Tool-8481 Tool-4405 Tool-8239,4,True,,alibaba-cn/qwen3.8-flash,1,original,Tool-4405,correct_tool,True,987,135,126,2.0168280000798404,200
+live_multiple_554-154-0,4,B1-3,Tool-8374 Tool-8481 Tool-4405,3,True,,alibaba-cn/qwen4-35b-a3b,1,original,Tool-4405,correct_tool,True,778,42,34,0.9060279000550508,200
+live_multiple_554-154-0,4,B1-3,Tool-8374 Tool-8481 Tool-4405,3,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,original,Tool-4405,correct_tool,True,926,27,21,0.8864577000495046,200
+live_multiple_554-154-0,4,B1-3,Tool-8374 Tool-8481 Tool-4405,3,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,original,Tool-4405,correct_tool,True,926,56,50,0.8464621000457555,200
+live_multiple_554-154-0,4,B1-3,Tool-8374 Tool-8481 Tool-4405,3,True,,alibaba-cn/qwen3.6-flash,1,original,Tool-4405,correct_tool,True,766,321,312,3.072418300085701,200
+live_multiple_554-154-0,4,B1-3,Tool-8374 Tool-8481 Tool-4405,3,True,,alibaba-cn/qwen3.8-flash,1,original,Tool-4405,correct_tool,True,804,119,111,1.589300199993886,200
+live_multiple_554-154-0,4,B1-5,Tool-8374 Tool-8481 Tool-4405 Tool-8239,4,True,,alibaba-cn/qwen4-35b-a3b,1,original,Tool-4405,correct_tool,True,961,34,26,1.1143466000212356,200
+live_multiple_554-154-0,4,B1-5,Tool-8374 Tool-8481 Tool-4405 Tool-8239,4,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,original,Tool-4405,correct_tool,True,1149,78,72,1.0643369000172243,200
+live_multiple_554-154-0,4,B1-5,Tool-8374 Tool-8481 Tool-4405 Tool-8239,4,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,original,Tool-4405,correct_tool,True,1149,84,78,1.0464954000199214,200
+live_multiple_554-154-0,4,B1-5,Tool-8374 Tool-8481 Tool-4405 Tool-8239,4,True,,alibaba-cn/qwen3.6-flash,1,original,Tool-4405,correct_tool,True,949,537,528,5.378260200028308,200
+live_multiple_554-154-0,4,B1-5,Tool-8374 Tool-8481 Tool-4405 Tool-8239,4,True,,alibaba-cn/qwen3.8-flash,1,original,Tool-4405,correct_tool,True,987,126,118,1.794808099977672,200
+live_multiple_554-154-0,4,B2-3,Tool-8374 Tool-8481 Tool-4405,3,True,,alibaba-cn/qwen4-35b-a3b,1,original,Tool-4405,correct_tool,True,778,15,7,0.7109684000024572,200
+live_multiple_554-154-0,4,B2-3,Tool-8374 Tool-8481 Tool-4405,3,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,original,Tool-4405,correct_tool,True,926,37,31,0.8514876000117511,200
+live_multiple_554-154-0,4,B2-3,Tool-8374 Tool-8481 Tool-4405,3,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,original,Tool-4405,correct_tool,True,926,93,87,1.2051478999201208,200
+live_multiple_554-154-0,4,B2-3,Tool-8374 Tool-8481 Tool-4405,3,True,,alibaba-cn/qwen3.6-flash,1,original,Tool-4405,correct_tool,True,766,1086,1077,11.767162299947813,200
+live_multiple_554-154-0,4,B2-3,Tool-8374 Tool-8481 Tool-4405,3,True,,alibaba-cn/qwen3.8-flash,1,original,Tool-4405,correct_tool,True,804,127,119,1.7780622999416664,200
+live_multiple_554-154-0,4,B2-5,Tool-8374 Tool-8481 Tool-4405 Tool-8239,4,True,,alibaba-cn/qwen4-35b-a3b,1,original,Tool-4405,correct_tool,True,961,27,19,0.7989279000321403,200
+live_multiple_554-154-0,4,B2-5,Tool-8374 Tool-8481 Tool-4405 Tool-8239,4,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,original,Tool-4405,correct_tool,True,1149,55,49,1.5204404999967664,200
+live_multiple_554-154-0,4,B2-5,Tool-8374 Tool-8481 Tool-4405 Tool-8239,4,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,original,Tool-4405,correct_tool,True,1149,78,72,1.1257649000035599,200
+live_multiple_554-154-0,4,B2-5,Tool-8374 Tool-8481 Tool-4405 Tool-8239,4,True,,alibaba-cn/qwen3.6-flash,1,original,Tool-4405,correct_tool,True,949,490,481,4.715918099973351,200
+live_multiple_554-154-0,4,B2-5,Tool-8374 Tool-8481 Tool-4405 Tool-8239,4,True,,alibaba-cn/qwen3.8-flash,1,original,Tool-4405,correct_tool,True,987,174,165,2.3692671000026166,200
+live_multiple_554-154-0,4,B3-3,Tool-8374 Tool-8481 Tool-4405,3,True,,alibaba-cn/qwen4-35b-a3b,1,original,,invalid_output,False,778,27,7,0.6795058000134304,200
+live_multiple_554-154-0,4,B3-3,Tool-8374 Tool-8481 Tool-4405,3,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,original,Tool-4405,correct_tool,True,926,64,58,0.930214999942109,200
+live_multiple_554-154-0,4,B3-3,Tool-8374 Tool-8481 Tool-4405,3,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,original,Tool-4405,correct_tool,True,926,76,70,1.1259636000031605,200
+live_multiple_554-154-0,4,B3-3,Tool-8374 Tool-8481 Tool-4405,3,True,,alibaba-cn/qwen3.6-flash,1,original,Tool-4405,correct_tool,True,766,656,647,6.300998199963942,200
+live_multiple_554-154-0,4,B3-3,Tool-8374 Tool-8481 Tool-4405,3,True,,alibaba-cn/qwen3.8-flash,1,original,Tool-4405,correct_tool,True,804,136,127,1.7493730999995023,200
+live_multiple_554-154-0,4,B3-5,Tool-8374 Tool-8481 Tool-4405 Tool-8239,4,True,,alibaba-cn/qwen4-35b-a3b,1,original,Tool-4405,correct_tool,True,961,57,49,0.9729485999559984,200
+live_multiple_554-154-0,4,B3-5,Tool-8374 Tool-8481 Tool-4405 Tool-8239,4,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,original,Tool-4405,correct_tool,True,1149,57,51,3.4662637000437826,200
+live_multiple_554-154-0,4,B3-5,Tool-8374 Tool-8481 Tool-4405 Tool-8239,4,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,original,Tool-4405,correct_tool,True,1149,94,88,2.986216300050728,200
+live_multiple_554-154-0,4,B3-5,Tool-8374 Tool-8481 Tool-4405 Tool-8239,4,True,,alibaba-cn/qwen3.6-flash,1,original,Tool-4405,correct_tool,True,949,443,434,4.098833499941975,200
+live_multiple_554-154-0,4,B3-5,Tool-8374 Tool-8481 Tool-4405 Tool-8239,4,True,,alibaba-cn/qwen3.8-flash,1,original,Tool-4405,correct_tool,True,987,149,141,1.8471268999855965,200
+live_multiple_554-154-0,4,B4-3,Tool-8374 Tool-4405 Tool-8239,3,True,,alibaba-cn/qwen4-35b-a3b,1,original,Tool-4405,correct_tool,True,772,27,19,0.8330959000159055,200
+live_multiple_554-154-0,4,B4-3,Tool-8374 Tool-4405 Tool-8239,3,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,original,Tool-4405,correct_tool,True,928,57,51,0.9126063000876456,200
+live_multiple_554-154-0,4,B4-3,Tool-8374 Tool-4405 Tool-8239,3,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,original,Tool-4405,correct_tool,True,928,70,64,1.0392141999909654,200
+live_multiple_554-154-0,4,B4-3,Tool-8374 Tool-4405 Tool-8239,3,True,,alibaba-cn/qwen3.6-flash,1,original,Tool-4405,correct_tool,True,760,278,269,2.7257728000404313,200
+live_multiple_554-154-0,4,B4-3,Tool-8374 Tool-4405 Tool-8239,3,True,,alibaba-cn/qwen3.8-flash,1,original,Tool-4405,correct_tool,True,798,157,149,2.1275386000052094,200
+live_multiple_554-154-0,4,B4-5,Tool-8374 Tool-8481 Tool-4405 Tool-8239,4,True,,alibaba-cn/qwen4-35b-a3b,1,original,Tool-4405,correct_tool,True,961,57,49,0.9475552000803873,200
+live_multiple_554-154-0,4,B4-5,Tool-8374 Tool-8481 Tool-4405 Tool-8239,4,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,original,Tool-4405,correct_tool,True,1149,51,45,1.0131059000268579,200
+live_multiple_554-154-0,4,B4-5,Tool-8374 Tool-8481 Tool-4405 Tool-8239,4,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,original,Tool-4405,correct_tool,True,1149,127,121,1.3174523999914527,200
+live_multiple_554-154-0,4,B4-5,Tool-8374 Tool-8481 Tool-4405 Tool-8239,4,True,,alibaba-cn/qwen3.6-flash,1,original,Tool-4405,correct_tool,True,949,324,315,3.258758799987845,200
+live_multiple_554-154-0,4,B4-5,Tool-8374 Tool-8481 Tool-4405 Tool-8239,4,True,,alibaba-cn/qwen3.8-flash,1,original,Tool-4405,correct_tool,True,987,122,113,1.7668593999696895,200
+live_multiple_554-154-0,4,Ours,Tool-8374 Tool-8481 Tool-4405 Tool-8239,4,True,low_top,alibaba-cn/qwen4-35b-a3b,1,original,Tool-4405,correct_tool,True,961,33,25,0.8179078999673948,200
+live_multiple_554-154-0,4,Ours,Tool-8374 Tool-8481 Tool-4405 Tool-8239,4,True,low_top,alibaba-cn/deepseek-v4.1-flash-1214,1,original,Tool-4405,correct_tool,True,1149,152,146,1.6652469000546262,200
+live_multiple_554-154-0,4,Ours,Tool-8374 Tool-8481 Tool-4405 Tool-8239,4,True,low_top,alibaba-cn/deepseek-v4.1-flash-1017,1,original,Tool-4405,correct_tool,True,1149,77,71,1.1618453999981284,200
+live_multiple_554-154-0,4,Ours,Tool-8374 Tool-8481 Tool-4405 Tool-8239,4,True,low_top,alibaba-cn/qwen3.6-flash,1,original,Tool-4405,correct_tool,True,949,767,758,6.866806000005454,200
+live_multiple_554-154-0,4,Ours,Tool-8374 Tool-8481 Tool-4405 Tool-8239,4,True,low_top,alibaba-cn/qwen3.8-flash,1,original,Tool-4405,correct_tool,True,987,191,183,2.4805706000188366,200
+live_multiple_554-154-0,40,B0,Tool-1715 Tool-1766 Tool-3393 Tool-8374 Tool-4825 Tool-5990 Tool-8481 Tool-5720 Tool-4405 Tool-2823 Tool-3435 Tool-8239 Tool-3510 Tool-9313 Tool-1066 Tool-9566 Tool-7491 Tool-2295 Tool-7808 Tool-1268 Tool-1322 Tool-2591 Tool-8236 Tool-6894 Tool-3075 Tool-2821 Tool-1860 Tool-3095 Tool-9660 Tool-3152 Tool-8712 Tool-2597 Tool-5653 Tool-3894 Tool-4653 Tool-7201 Tool-7475 Tool-9192 Tool-1473 Tool-6331,40,True,,alibaba-cn/qwen4-35b-a3b,1,expanded,Tool-4405,correct_tool,True,7583,35,27,1.4729614000534639,200
+live_multiple_554-154-0,40,B0,Tool-1715 Tool-1766 Tool-3393 Tool-8374 Tool-4825 Tool-5990 Tool-8481 Tool-5720 Tool-4405 Tool-2823 Tool-3435 Tool-8239 Tool-3510 Tool-9313 Tool-1066 Tool-9566 Tool-7491 Tool-2295 Tool-7808 Tool-1268 Tool-1322 Tool-2591 Tool-8236 Tool-6894 Tool-3075 Tool-2821 Tool-1860 Tool-3095 Tool-9660 Tool-3152 Tool-8712 Tool-2597 Tool-5653 Tool-3894 Tool-4653 Tool-7201 Tool-7475 Tool-9192 Tool-1473 Tool-6331,40,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,expanded,Tool-4405,correct_tool,True,8953,59,53,1.0704424000578001,200
+live_multiple_554-154-0,40,B0,Tool-1715 Tool-1766 Tool-3393 Tool-8374 Tool-4825 Tool-5990 Tool-8481 Tool-5720 Tool-4405 Tool-2823 Tool-3435 Tool-8239 Tool-3510 Tool-9313 Tool-1066 Tool-9566 Tool-7491 Tool-2295 Tool-7808 Tool-1268 Tool-1322 Tool-2591 Tool-8236 Tool-6894 Tool-3075 Tool-2821 Tool-1860 Tool-3095 Tool-9660 Tool-3152 Tool-8712 Tool-2597 Tool-5653 Tool-3894 Tool-4653 Tool-7201 Tool-7475 Tool-9192 Tool-1473 Tool-6331,40,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,expanded,Tool-4405,correct_tool,True,8953,131,125,1.6191188000375405,200
+live_multiple_554-154-0,40,B0,Tool-1715 Tool-1766 Tool-3393 Tool-8374 Tool-4825 Tool-5990 Tool-8481 Tool-5720 Tool-4405 Tool-2823 Tool-3435 Tool-8239 Tool-3510 Tool-9313 Tool-1066 Tool-9566 Tool-7491 Tool-2295 Tool-7808 Tool-1268 Tool-1322 Tool-2591 Tool-8236 Tool-6894 Tool-3075 Tool-2821 Tool-1860 Tool-3095 Tool-9660 Tool-3152 Tool-8712 Tool-2597 Tool-5653 Tool-3894 Tool-4653 Tool-7201 Tool-7475 Tool-9192 Tool-1473 Tool-6331,40,True,,alibaba-cn/qwen3.6-flash,1,expanded,Tool-4405,correct_tool,True,7571,1009,1000,8.718446400016546,200
+live_multiple_554-154-0,40,B0,Tool-1715 Tool-1766 Tool-3393 Tool-8374 Tool-4825 Tool-5990 Tool-8481 Tool-5720 Tool-4405 Tool-2823 Tool-3435 Tool-8239 Tool-3510 Tool-9313 Tool-1066 Tool-9566 Tool-7491 Tool-2295 Tool-7808 Tool-1268 Tool-1322 Tool-2591 Tool-8236 Tool-6894 Tool-3075 Tool-2821 Tool-1860 Tool-3095 Tool-9660 Tool-3152 Tool-8712 Tool-2597 Tool-5653 Tool-3894 Tool-4653 Tool-7201 Tool-7475 Tool-9192 Tool-1473 Tool-6331,40,True,,alibaba-cn/qwen3.8-flash,1,expanded,Tool-4405,correct_tool,True,7609,145,137,2.342209699912928,200
+live_multiple_554-154-0,40,B1-3,Tool-8374 Tool-8481 Tool-4405,3,True,,alibaba-cn/qwen4-35b-a3b,1,expanded,Tool-4405,correct_tool,True,778,22,14,0.7301343999570236,200
+live_multiple_554-154-0,40,B1-3,Tool-8374 Tool-8481 Tool-4405,3,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,expanded,Tool-4405,correct_tool,True,926,128,122,1.3008885000599548,200
+live_multiple_554-154-0,40,B1-3,Tool-8374 Tool-8481 Tool-4405,3,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,expanded,Tool-4405,correct_tool,True,926,35,29,0.6704025999642909,200
+live_multiple_554-154-0,40,B1-3,Tool-8374 Tool-8481 Tool-4405,3,True,,alibaba-cn/qwen3.6-flash,1,expanded,Tool-4405,correct_tool,True,766,579,570,5.4495278999675065,200
+live_multiple_554-154-0,40,B1-3,Tool-8374 Tool-8481 Tool-4405,3,True,,alibaba-cn/qwen3.8-flash,1,expanded,Tool-4405,correct_tool,True,804,173,164,2.2779326000018045,200
+live_multiple_554-154-0,40,B1-5,Tool-8374 Tool-8481 Tool-4405 Tool-7808 Tool-1268,5,True,,alibaba-cn/qwen4-35b-a3b,1,expanded,Tool-4405,correct_tool,True,1067,32,24,0.9378058000002056,200
+live_multiple_554-154-0,40,B1-5,Tool-8374 Tool-8481 Tool-4405 Tool-7808 Tool-1268,5,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,expanded,Tool-4405,correct_tool,True,1268,35,29,0.854479500092566,200
+live_multiple_554-154-0,40,B1-5,Tool-8374 Tool-8481 Tool-4405 Tool-7808 Tool-1268,5,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,expanded,Tool-4405,correct_tool,True,1268,56,50,0.9730937000131235,200
+live_multiple_554-154-0,40,B1-5,Tool-8374 Tool-8481 Tool-4405 Tool-7808 Tool-1268,5,True,,alibaba-cn/qwen3.6-flash,1,expanded,Tool-4405,correct_tool,True,1055,508,499,4.559862299938686,200
+live_multiple_554-154-0,40,B1-5,Tool-8374 Tool-8481 Tool-4405 Tool-7808 Tool-1268,5,True,,alibaba-cn/qwen3.8-flash,1,expanded,Tool-4405,correct_tool,True,1093,163,155,2.1082103999797255,200
+live_multiple_554-154-0,40,B2-3,Tool-8374 Tool-4405 Tool-2597,3,True,,alibaba-cn/qwen4-35b-a3b,1,expanded,Tool-4405,correct_tool,True,952,52,44,1.0139150000177324,200
+live_multiple_554-154-0,40,B2-3,Tool-8374 Tool-4405 Tool-2597,3,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,expanded,Tool-4405,correct_tool,True,1126,56,50,0.9698831000132486,200
+live_multiple_554-154-0,40,B2-3,Tool-8374 Tool-4405 Tool-2597,3,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,expanded,Tool-4405,correct_tool,True,1126,163,157,1.4963577000889927,200
+live_multiple_554-154-0,40,B2-3,Tool-8374 Tool-4405 Tool-2597,3,True,,alibaba-cn/qwen3.6-flash,1,expanded,Tool-4405,correct_tool,True,940,505,496,4.52558679995127,200
+live_multiple_554-154-0,40,B2-3,Tool-8374 Tool-4405 Tool-2597,3,True,,alibaba-cn/qwen3.8-flash,1,expanded,Tool-4405,correct_tool,True,978,228,220,2.7821011999621987,200
+live_multiple_554-154-0,40,B2-5,Tool-8374 Tool-8481 Tool-4405 Tool-8239 Tool-2597,5,True,,alibaba-cn/qwen4-35b-a3b,1,expanded,Tool-4405,correct_tool,True,1324,40,32,0.8809789000079036,200
+live_multiple_554-154-0,40,B2-5,Tool-8374 Tool-8481 Tool-4405 Tool-8239 Tool-2597,5,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,expanded,Tool-4405,correct_tool,True,1570,63,57,1.2500733999768272,200
+live_multiple_554-154-0,40,B2-5,Tool-8374 Tool-8481 Tool-4405 Tool-8239 Tool-2597,5,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,expanded,Tool-4405,correct_tool,True,1570,61,55,0.9792314999504015,200
+live_multiple_554-154-0,40,B2-5,Tool-8374 Tool-8481 Tool-4405 Tool-8239 Tool-2597,5,True,,alibaba-cn/qwen3.6-flash,1,expanded,Tool-4405,correct_tool,True,1312,813,804,8.190157999983057,200
+live_multiple_554-154-0,40,B2-5,Tool-8374 Tool-8481 Tool-4405 Tool-8239 Tool-2597,5,True,,alibaba-cn/qwen3.8-flash,1,expanded,Tool-4405,correct_tool,True,1350,140,131,1.807276799925603,200
+live_multiple_554-154-0,40,B3-3,Tool-8374 Tool-8481 Tool-4405,3,True,,alibaba-cn/qwen4-35b-a3b,1,expanded,Tool-4405,correct_tool,True,778,38,30,1.0750036999816075,200
+live_multiple_554-154-0,40,B3-3,Tool-8374 Tool-8481 Tool-4405,3,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,expanded,Tool-4405,correct_tool,True,926,39,33,0.7755941998912022,200
+live_multiple_554-154-0,40,B3-3,Tool-8374 Tool-8481 Tool-4405,3,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,expanded,Tool-4405,correct_tool,True,926,89,83,1.1334134000353515,200
+live_multiple_554-154-0,40,B3-3,Tool-8374 Tool-8481 Tool-4405,3,True,,alibaba-cn/qwen3.6-flash,1,expanded,Tool-4405,correct_tool,True,766,412,403,5.306977899977937,200
+live_multiple_554-154-0,40,B3-3,Tool-8374 Tool-8481 Tool-4405,3,True,,alibaba-cn/qwen3.8-flash,1,expanded,Tool-4405,correct_tool,True,804,153,145,2.205568499979563,200
+live_multiple_554-154-0,40,B3-5,Tool-8374 Tool-8481 Tool-4405 Tool-3435 Tool-1268,5,True,,alibaba-cn/qwen4-35b-a3b,1,expanded,Tool-4405,correct_tool,True,1162,61,53,1.117237100028433,200
+live_multiple_554-154-0,40,B3-5,Tool-8374 Tool-8481 Tool-4405 Tool-3435 Tool-1268,5,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,expanded,Tool-4405,correct_tool,True,1374,55,49,1.205009700031951,200
+live_multiple_554-154-0,40,B3-5,Tool-8374 Tool-8481 Tool-4405 Tool-3435 Tool-1268,5,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,expanded,Tool-4405,correct_tool,True,1374,83,77,1.1057635999750346,200
+live_multiple_554-154-0,40,B3-5,Tool-8374 Tool-8481 Tool-4405 Tool-3435 Tool-1268,5,True,,alibaba-cn/qwen3.6-flash,1,expanded,Tool-4405,correct_tool,True,1150,375,366,3.646125099970959,200
+live_multiple_554-154-0,40,B3-5,Tool-8374 Tool-8481 Tool-4405 Tool-3435 Tool-1268,5,True,,alibaba-cn/qwen3.8-flash,1,expanded,Tool-4405,correct_tool,True,1188,146,138,1.9479367999592796,200
+live_multiple_554-154-0,40,B4-3,Tool-8374 Tool-4405 Tool-8239,3,True,,alibaba-cn/qwen4-35b-a3b,1,expanded,Tool-4405,correct_tool,True,772,36,28,0.8481475999578834,200
+live_multiple_554-154-0,40,B4-3,Tool-8374 Tool-4405 Tool-8239,3,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,expanded,Tool-4405,correct_tool,True,928,59,53,0.9988525999942794,200
+live_multiple_554-154-0,40,B4-3,Tool-8374 Tool-4405 Tool-8239,3,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,expanded,Tool-4405,correct_tool,True,928,76,70,1.0924797999905422,200
+live_multiple_554-154-0,40,B4-3,Tool-8374 Tool-4405 Tool-8239,3,True,,alibaba-cn/qwen3.6-flash,1,expanded,Tool-4405,correct_tool,True,760,774,765,7.974999799975194,200
+live_multiple_554-154-0,40,B4-3,Tool-8374 Tool-4405 Tool-8239,3,True,,alibaba-cn/qwen3.8-flash,1,expanded,Tool-4405,correct_tool,True,798,177,168,2.340778199955821,200
+live_multiple_554-154-0,40,B4-5,Tool-3393 Tool-8374 Tool-4405 Tool-8239 Tool-1268,5,True,,alibaba-cn/qwen4-35b-a3b,1,expanded,Tool-4405,correct_tool,True,1177,27,19,2.3920796000165865,200
+live_multiple_554-154-0,40,B4-5,Tool-3393 Tool-8374 Tool-4405 Tool-8239 Tool-1268,5,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,expanded,Tool-4405,correct_tool,True,1405,91,85,1.2508821999654174,200
+live_multiple_554-154-0,40,B4-5,Tool-3393 Tool-8374 Tool-4405 Tool-8239 Tool-1268,5,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,expanded,Tool-4405,correct_tool,True,1405,53,47,1.6263233000645414,200
+live_multiple_554-154-0,40,B4-5,Tool-3393 Tool-8374 Tool-4405 Tool-8239 Tool-1268,5,True,,alibaba-cn/qwen3.6-flash,1,expanded,Tool-4405,correct_tool,True,1165,330,321,3.275863300077617,200
+live_multiple_554-154-0,40,B4-5,Tool-3393 Tool-8374 Tool-4405 Tool-8239 Tool-1268,5,True,,alibaba-cn/qwen3.8-flash,1,expanded,Tool-4405,correct_tool,True,1203,197,188,2.6617627000669017,200
+live_multiple_554-154-0,40,Ours,Tool-8374 Tool-8481 Tool-4405 Tool-8239 Tool-2597,5,True,low_top,alibaba-cn/qwen4-35b-a3b,1,expanded,Tool-4405,correct_tool,True,1324,88,80,1.594805400003679,200
+live_multiple_554-154-0,40,Ours,Tool-8374 Tool-8481 Tool-4405 Tool-8239 Tool-2597,5,True,low_top,alibaba-cn/deepseek-v4.1-flash-1214,1,expanded,Tool-4405,correct_tool,True,1570,56,50,1.2578606000170112,200
+live_multiple_554-154-0,40,Ours,Tool-8374 Tool-8481 Tool-4405 Tool-8239 Tool-2597,5,True,low_top,alibaba-cn/deepseek-v4.1-flash-1017,1,expanded,Tool-4405,correct_tool,True,1570,91,85,1.2825645999982953,200
+live_multiple_554-154-0,40,Ours,Tool-8374 Tool-8481 Tool-4405 Tool-8239 Tool-2597,5,True,low_top,alibaba-cn/qwen3.6-flash,1,expanded,Tool-4405,correct_tool,True,1312,256,247,2.837259399937466,200
+live_multiple_554-154-0,40,Ours,Tool-8374 Tool-8481 Tool-4405 Tool-8239 Tool-2597,5,True,low_top,alibaba-cn/qwen3.8-flash,1,expanded,Tool-4405,correct_tool,True,1350,126,118,1.6742566999746487,200
+live_multiple_425-141-14,3,B0,Tool-3092 Tool-1419 Tool-4388,3,True,,alibaba-cn/qwen4-35b-a3b,1,original,Tool-3092,correct_tool,True,844,231,223,2.7626398000866175,200
+live_multiple_425-141-14,3,B0,Tool-3092 Tool-1419 Tool-4388,3,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,original,Tool-4388,wrong_tool,False,993,112,106,1.5102466999087483,200
+live_multiple_425-141-14,3,B0,Tool-3092 Tool-1419 Tool-4388,3,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,original,Tool-4388,wrong_tool,False,993,385,379,3.4843959999270737,200
+live_multiple_425-141-14,3,B0,Tool-3092 Tool-1419 Tool-4388,3,True,,alibaba-cn/qwen3.6-flash,1,original,Tool-4388,wrong_tool,False,832,1496,1487,16.062909599975683,200
+live_multiple_425-141-14,3,B0,Tool-3092 Tool-1419 Tool-4388,3,True,,alibaba-cn/qwen3.8-flash,1,original,Tool-4388,wrong_tool,False,870,364,355,4.836933200014755,200
+live_multiple_425-141-14,3,B1-3,Tool-3092 Tool-1419 Tool-4388,3,True,,alibaba-cn/qwen4-35b-a3b,1,original,Tool-3092,correct_tool,True,844,815,807,9.917912199976854,200
+live_multiple_425-141-14,3,B1-3,Tool-3092 Tool-1419 Tool-4388,3,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,original,Tool-4388,wrong_tool,False,993,243,237,2.377286700066179,200
+live_multiple_425-141-14,3,B1-3,Tool-3092 Tool-1419 Tool-4388,3,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,original,Tool-4388,wrong_tool,False,993,196,190,2.9394208999583498,200
+live_multiple_425-141-14,3,B1-3,Tool-3092 Tool-1419 Tool-4388,3,True,,alibaba-cn/qwen3.6-flash,1,original,Tool-4388,wrong_tool,False,832,2896,2887,29.882010200060904,200
+live_multiple_425-141-14,3,B1-3,Tool-3092 Tool-1419 Tool-4388,3,True,,alibaba-cn/qwen3.8-flash,1,original,Tool-4388,wrong_tool,False,870,424,416,6.41635099996347,200
+live_multiple_425-141-14,3,B1-5,Tool-3092 Tool-1419 Tool-4388,3,True,,alibaba-cn/qwen4-35b-a3b,1,original,,invalid_output,False,844,325,315,4.106978599913418,200
+live_multiple_425-141-14,3,B1-5,Tool-3092 Tool-1419 Tool-4388,3,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,original,Tool-4388,wrong_tool,False,993,246,240,2.525554799940437,200
+live_multiple_425-141-14,3,B1-5,Tool-3092 Tool-1419 Tool-4388,3,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,original,Tool-4388,wrong_tool,False,993,208,202,1.9533800999633968,200
+live_multiple_425-141-14,3,B1-5,Tool-3092 Tool-1419 Tool-4388,3,True,,alibaba-cn/qwen3.6-flash,1,original,Tool-4388,wrong_tool,False,832,858,849,9.188073099940084,200
+live_multiple_425-141-14,3,B1-5,Tool-3092 Tool-1419 Tool-4388,3,True,,alibaba-cn/qwen3.8-flash,1,original,Tool-3092,correct_tool,True,870,793,784,11.05647539999336,200
+live_multiple_425-141-14,3,B2-3,Tool-3092 Tool-1419 Tool-4388,3,True,,alibaba-cn/qwen4-35b-a3b,1,original,Tool-3092,correct_tool,True,844,625,617,8.828104699961841,200
+live_multiple_425-141-14,3,B2-3,Tool-3092 Tool-1419 Tool-4388,3,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,original,Tool-4388,wrong_tool,False,993,414,408,3.704446899937466,200
+live_multiple_425-141-14,3,B2-3,Tool-3092 Tool-1419 Tool-4388,3,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,original,Tool-4388,wrong_tool,False,993,446,440,3.6929051000624895,200
+live_multiple_425-141-14,3,B2-3,Tool-3092 Tool-1419 Tool-4388,3,True,,alibaba-cn/qwen3.6-flash,1,original,Tool-4388,wrong_tool,False,832,4718,4709,50.61647660005838,200
+live_multiple_425-141-14,3,B2-3,Tool-3092 Tool-1419 Tool-4388,3,True,,alibaba-cn/qwen3.8-flash,1,original,Tool-3092,correct_tool,True,870,1219,1210,14.693898399942555,200
+live_multiple_425-141-14,3,B2-5,Tool-3092 Tool-1419 Tool-4388,3,True,,alibaba-cn/qwen4-35b-a3b,1,original,Tool-3092,correct_tool,True,844,235,227,3.4740663999691606,200
+live_multiple_425-141-14,3,B2-5,Tool-3092 Tool-1419 Tool-4388,3,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,original,Tool-4388,wrong_tool,False,993,89,83,1.3921909000491723,200
+live_multiple_425-141-14,3,B2-5,Tool-3092 Tool-1419 Tool-4388,3,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,original,Tool-4388,wrong_tool,False,993,178,172,1.7311539999209344,200
+live_multiple_425-141-14,3,B2-5,Tool-3092 Tool-1419 Tool-4388,3,True,,alibaba-cn/qwen3.6-flash,1,original,Tool-3092,correct_tool,True,832,3049,3040,31.390133899985813,200
+live_multiple_425-141-14,3,B2-5,Tool-3092 Tool-1419 Tool-4388,3,True,,alibaba-cn/qwen3.8-flash,1,original,Tool-4388,wrong_tool,False,870,287,278,3.699447499937378,200
+live_multiple_425-141-14,3,B3-3,Tool-3092 Tool-1419 Tool-4388,3,True,,alibaba-cn/qwen4-35b-a3b,1,original,Tool-3092,correct_tool,True,844,305,297,4.480603200034238,200
+live_multiple_425-141-14,3,B3-3,Tool-3092 Tool-1419 Tool-4388,3,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,original,Tool-4388,wrong_tool,False,993,371,365,3.370740699931048,200
+live_multiple_425-141-14,3,B3-3,Tool-3092 Tool-1419 Tool-4388,3,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,original,Tool-4388,wrong_tool,False,993,293,287,2.861490699928254,200
+live_multiple_425-141-14,3,B3-3,Tool-3092 Tool-1419 Tool-4388,3,True,,alibaba-cn/qwen3.6-flash,1,original,,invalid_output,False,832,2434,2401,22.181666600052267,200
+live_multiple_425-141-14,3,B3-3,Tool-3092 Tool-1419 Tool-4388,3,True,,alibaba-cn/qwen3.8-flash,1,original,Tool-4388,wrong_tool,False,870,852,843,10.92093530006241,200
+live_multiple_425-141-14,3,B3-5,Tool-3092 Tool-1419 Tool-4388,3,True,,alibaba-cn/qwen4-35b-a3b,1,original,Tool-3092,correct_tool,True,844,315,307,4.366726400097832,200
+live_multiple_425-141-14,3,B3-5,Tool-3092 Tool-1419 Tool-4388,3,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,original,Tool-4388,wrong_tool,False,993,461,455,4.264216399984434,200
+live_multiple_425-141-14,3,B3-5,Tool-3092 Tool-1419 Tool-4388,3,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,original,Tool-4388,wrong_tool,False,993,149,143,2.081125699914992,200
+live_multiple_425-141-14,3,B3-5,Tool-3092 Tool-1419 Tool-4388,3,True,,alibaba-cn/qwen3.6-flash,1,original,Tool-4388,wrong_tool,False,832,5746,5737,52.75674019998405,200
+live_multiple_425-141-14,3,B3-5,Tool-3092 Tool-1419 Tool-4388,3,True,,alibaba-cn/qwen3.8-flash,1,original,Tool-3092,correct_tool,True,870,2568,2559,31.48483039997518,200
+live_multiple_425-141-14,3,B4-3,Tool-3092 Tool-1419 Tool-4388,3,True,,alibaba-cn/qwen4-35b-a3b,1,original,Tool-4388,wrong_tool,False,844,424,416,5.241960800020024,200
+live_multiple_425-141-14,3,B4-3,Tool-3092 Tool-1419 Tool-4388,3,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,original,Tool-4388,wrong_tool,False,993,170,164,1.963073099963367,200
+live_multiple_425-141-14,3,B4-3,Tool-3092 Tool-1419 Tool-4388,3,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,original,Tool-4388,wrong_tool,False,993,597,591,4.813570199999958,200
+live_multiple_425-141-14,3,B4-3,Tool-3092 Tool-1419 Tool-4388,3,True,,alibaba-cn/qwen3.6-flash,1,original,Tool-4388,wrong_tool,False,832,508,499,5.045422700000927,200
+live_multiple_425-141-14,3,B4-3,Tool-3092 Tool-1419 Tool-4388,3,True,,alibaba-cn/qwen3.8-flash,1,original,Tool-4388,wrong_tool,False,870,450,442,5.783478099969216,200
+live_multiple_425-141-14,3,B4-5,Tool-3092 Tool-1419 Tool-4388,3,True,,alibaba-cn/qwen4-35b-a3b,1,original,Tool-3092,correct_tool,True,844,165,157,1.8950979000655934,200
+live_multiple_425-141-14,3,B4-5,Tool-3092 Tool-1419 Tool-4388,3,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,original,Tool-4388,wrong_tool,False,993,139,133,1.9904252999695018,200
+live_multiple_425-141-14,3,B4-5,Tool-3092 Tool-1419 Tool-4388,3,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,original,Tool-4388,wrong_tool,False,993,149,143,1.4181541999569163,200
+live_multiple_425-141-14,3,B4-5,Tool-3092 Tool-1419 Tool-4388,3,True,,alibaba-cn/qwen3.6-flash,1,original,Tool-4388,wrong_tool,False,832,1341,1332,13.474523299955763,200
+live_multiple_425-141-14,3,B4-5,Tool-3092 Tool-1419 Tool-4388,3,True,,alibaba-cn/qwen3.8-flash,1,original,Tool-4388,wrong_tool,False,870,365,356,4.633097100071609,200
+live_multiple_425-141-14,3,Ours,Tool-3092 Tool-1419 Tool-4388,3,True,low_top,alibaba-cn/qwen4-35b-a3b,1,original,Tool-3092,correct_tool,True,844,209,201,2.7897716000443324,200
+live_multiple_425-141-14,3,Ours,Tool-3092 Tool-1419 Tool-4388,3,True,low_top,alibaba-cn/deepseek-v4.1-flash-1214,1,original,Tool-4388,wrong_tool,False,993,63,57,0.8980713000055403,200
+live_multiple_425-141-14,3,Ours,Tool-3092 Tool-1419 Tool-4388,3,True,low_top,alibaba-cn/deepseek-v4.1-flash-1017,1,original,Tool-4388,wrong_tool,False,993,201,195,1.8416301000397652,200
+live_multiple_425-141-14,3,Ours,Tool-3092 Tool-1419 Tool-4388,3,True,low_top,alibaba-cn/qwen3.6-flash,1,original,,invalid_output,False,832,1614,1600,14.273286800016649,200
+live_multiple_425-141-14,3,Ours,Tool-3092 Tool-1419 Tool-4388,3,True,low_top,alibaba-cn/qwen3.8-flash,1,original,Tool-3092,correct_tool,True,870,1545,1536,18.143137599923648,200
+live_multiple_425-141-14,40,B0,Tool-3092 Tool-9888 Tool-4413 Tool-4200 Tool-8791 Tool-4544 Tool-6610 Tool-5313 Tool-5170 Tool-2525 Tool-2918 Tool-3351 Tool-4938 Tool-8579 Tool-1419 Tool-2178 Tool-5812 Tool-1030 Tool-6325 Tool-3987 Tool-8298 Tool-3880 Tool-8793 Tool-5319 Tool-3076 Tool-8112 Tool-2332 Tool-7092 Tool-2135 Tool-2221 Tool-4388 Tool-6067 Tool-1066 Tool-5936 Tool-1524 Tool-2185 Tool-3579 Tool-4165 Tool-7041 Tool-7392,40,True,,alibaba-cn/qwen4-35b-a3b,1,expanded,,invalid_output,False,6921,255,245,3.8920029998989776,200
+live_multiple_425-141-14,40,B0,Tool-3092 Tool-9888 Tool-4413 Tool-4200 Tool-8791 Tool-4544 Tool-6610 Tool-5313 Tool-5170 Tool-2525 Tool-2918 Tool-3351 Tool-4938 Tool-8579 Tool-1419 Tool-2178 Tool-5812 Tool-1030 Tool-6325 Tool-3987 Tool-8298 Tool-3880 Tool-8793 Tool-5319 Tool-3076 Tool-8112 Tool-2332 Tool-7092 Tool-2135 Tool-2221 Tool-4388 Tool-6067 Tool-1066 Tool-5936 Tool-1524 Tool-2185 Tool-3579 Tool-4165 Tool-7041 Tool-7392,40,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,expanded,Tool-4388,wrong_tool,False,8243,174,168,2.461094700032845,200
+live_multiple_425-141-14,40,B0,Tool-3092 Tool-9888 Tool-4413 Tool-4200 Tool-8791 Tool-4544 Tool-6610 Tool-5313 Tool-5170 Tool-2525 Tool-2918 Tool-3351 Tool-4938 Tool-8579 Tool-1419 Tool-2178 Tool-5812 Tool-1030 Tool-6325 Tool-3987 Tool-8298 Tool-3880 Tool-8793 Tool-5319 Tool-3076 Tool-8112 Tool-2332 Tool-7092 Tool-2135 Tool-2221 Tool-4388 Tool-6067 Tool-1066 Tool-5936 Tool-1524 Tool-2185 Tool-3579 Tool-4165 Tool-7041 Tool-7392,40,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,expanded,Tool-4388,wrong_tool,False,8243,251,245,2.7602961000520736,200
+live_multiple_425-141-14,40,B0,Tool-3092 Tool-9888 Tool-4413 Tool-4200 Tool-8791 Tool-4544 Tool-6610 Tool-5313 Tool-5170 Tool-2525 Tool-2918 Tool-3351 Tool-4938 Tool-8579 Tool-1419 Tool-2178 Tool-5812 Tool-1030 Tool-6325 Tool-3987 Tool-8298 Tool-3880 Tool-8793 Tool-5319 Tool-3076 Tool-8112 Tool-2332 Tool-7092 Tool-2135 Tool-2221 Tool-4388 Tool-6067 Tool-1066 Tool-5936 Tool-1524 Tool-2185 Tool-3579 Tool-4165 Tool-7041 Tool-7392,40,True,,alibaba-cn/qwen3.6-flash,1,expanded,Tool-3092,correct_tool,True,6909,2388,2379,20.010675599914975,200
+live_multiple_425-141-14,40,B0,Tool-3092 Tool-9888 Tool-4413 Tool-4200 Tool-8791 Tool-4544 Tool-6610 Tool-5313 Tool-5170 Tool-2525 Tool-2918 Tool-3351 Tool-4938 Tool-8579 Tool-1419 Tool-2178 Tool-5812 Tool-1030 Tool-6325 Tool-3987 Tool-8298 Tool-3880 Tool-8793 Tool-5319 Tool-3076 Tool-8112 Tool-2332 Tool-7092 Tool-2135 Tool-2221 Tool-4388 Tool-6067 Tool-1066 Tool-5936 Tool-1524 Tool-2185 Tool-3579 Tool-4165 Tool-7041 Tool-7392,40,True,,alibaba-cn/qwen3.8-flash,1,expanded,Tool-3092,correct_tool,True,6947,1853,1844,22.126425400027074,200
+live_multiple_425-141-14,40,B1-3,Tool-3092 Tool-1419 Tool-4388,3,True,,alibaba-cn/qwen4-35b-a3b,1,expanded,Tool-3092,correct_tool,True,844,401,393,4.478315999964252,200
+live_multiple_425-141-14,40,B1-3,Tool-3092 Tool-1419 Tool-4388,3,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,expanded,Tool-4388,wrong_tool,False,993,224,218,2.361845299950801,200
+live_multiple_425-141-14,40,B1-3,Tool-3092 Tool-1419 Tool-4388,3,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,expanded,Tool-4388,wrong_tool,False,993,83,77,1.0981255000224337,200
+live_multiple_425-141-14,40,B1-3,Tool-3092 Tool-1419 Tool-4388,3,True,,alibaba-cn/qwen3.6-flash,1,expanded,Tool-4388,wrong_tool,False,832,731,722,6.24739330005832,200
+live_multiple_425-141-14,40,B1-3,Tool-3092 Tool-1419 Tool-4388,3,True,,alibaba-cn/qwen3.8-flash,1,expanded,Tool-3092,correct_tool,True,870,3500,3492,41.062205900088884,200
+live_multiple_425-141-14,40,B1-5,Tool-3092 Tool-8791 Tool-1419 Tool-5319 Tool-4388,5,True,,alibaba-cn/qwen4-35b-a3b,1,expanded,Tool-3092,correct_tool,True,1089,239,231,2.8164160000160336,200
+live_multiple_425-141-14,40,B1-5,Tool-3092 Tool-8791 Tool-1419 Tool-5319 Tool-4388,5,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,expanded,Tool-4388,wrong_tool,False,1284,183,177,1.9491386000299826,200
+live_multiple_425-141-14,40,B1-5,Tool-3092 Tool-8791 Tool-1419 Tool-5319 Tool-4388,5,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,expanded,Tool-4388,wrong_tool,False,1284,177,171,1.6295876000076532,200
+live_multiple_425-141-14,40,B1-5,Tool-3092 Tool-8791 Tool-1419 Tool-5319 Tool-4388,5,True,,alibaba-cn/qwen3.6-flash,1,expanded,Tool-4388,wrong_tool,False,1077,2120,2111,17.390622099977918,200
+live_multiple_425-141-14,40,B1-5,Tool-3092 Tool-8791 Tool-1419 Tool-5319 Tool-4388,5,True,,alibaba-cn/qwen3.8-flash,1,expanded,Tool-3092,correct_tool,True,1115,992,984,11.644742500036955,200
+live_multiple_425-141-14,40,B2-3,Tool-3092 Tool-1419 Tool-4388,3,True,,alibaba-cn/qwen4-35b-a3b,1,expanded,Tool-3092,correct_tool,True,844,417,409,5.683112800004892,200
+live_multiple_425-141-14,40,B2-3,Tool-3092 Tool-1419 Tool-4388,3,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,expanded,Tool-4388,wrong_tool,False,993,150,144,1.5594973000697792,200
+live_multiple_425-141-14,40,B2-3,Tool-3092 Tool-1419 Tool-4388,3,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,expanded,Tool-4388,wrong_tool,False,993,231,225,2.095849300036207,200
+live_multiple_425-141-14,40,B2-3,Tool-3092 Tool-1419 Tool-4388,3,True,,alibaba-cn/qwen3.6-flash,1,expanded,Tool-4388,wrong_tool,False,832,418,409,3.583876800024882,200
+live_multiple_425-141-14,40,B2-3,Tool-3092 Tool-1419 Tool-4388,3,True,,alibaba-cn/qwen3.8-flash,1,expanded,Tool-4388,wrong_tool,False,870,1065,1057,12.6012585000135,200
+live_multiple_425-141-14,40,B2-5,Tool-3092 Tool-8579 Tool-1419 Tool-8298 Tool-4388,5,True,,alibaba-cn/qwen4-35b-a3b,1,expanded,Tool-4388,wrong_tool,False,1196,550,542,5.824926900095306,200
+live_multiple_425-141-14,40,B2-5,Tool-3092 Tool-8579 Tool-1419 Tool-8298 Tool-4388,5,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,expanded,Tool-4388,wrong_tool,False,1409,129,123,1.3591760999988765,200
+live_multiple_425-141-14,40,B2-5,Tool-3092 Tool-8579 Tool-1419 Tool-8298 Tool-4388,5,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,expanded,Tool-4388,wrong_tool,False,1409,176,170,1.8418747999239713,200
+live_multiple_425-141-14,40,B2-5,Tool-3092 Tool-8579 Tool-1419 Tool-8298 Tool-4388,5,True,,alibaba-cn/qwen3.6-flash,1,expanded,Tool-3092,correct_tool,True,1184,1855,1846,14.862408600049093,200
+live_multiple_425-141-14,40,B2-5,Tool-3092 Tool-8579 Tool-1419 Tool-8298 Tool-4388,5,True,,alibaba-cn/qwen3.8-flash,1,expanded,Tool-3092,correct_tool,True,1222,2745,2737,36.66455250000581,200
+live_multiple_425-141-14,40,B3-3,Tool-3092 Tool-1419 Tool-4388,3,True,,alibaba-cn/qwen4-35b-a3b,1,expanded,Tool-3092,correct_tool,True,844,94,86,1.3824777000118047,200
+live_multiple_425-141-14,40,B3-3,Tool-3092 Tool-1419 Tool-4388,3,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,expanded,Tool-4388,wrong_tool,False,993,283,277,2.5678190999897197,200
+live_multiple_425-141-14,40,B3-3,Tool-3092 Tool-1419 Tool-4388,3,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,expanded,Tool-4388,wrong_tool,False,993,313,307,2.9176853999961168,200
+live_multiple_425-141-14,40,B3-3,Tool-3092 Tool-1419 Tool-4388,3,True,,alibaba-cn/qwen3.6-flash,1,expanded,Tool-4388,wrong_tool,False,832,1448,1439,14.234238400007598,200
+live_multiple_425-141-14,40,B3-3,Tool-3092 Tool-1419 Tool-4388,3,True,,alibaba-cn/qwen3.8-flash,1,expanded,Tool-4388,wrong_tool,False,870,1148,1140,14.370589500060305,200
+live_multiple_425-141-14,40,B3-5,Tool-3092 Tool-1419 Tool-5319 Tool-8112 Tool-4388,5,True,,alibaba-cn/qwen4-35b-a3b,1,expanded,Tool-3092,correct_tool,True,1165,518,510,4.761509399977513,200
+live_multiple_425-141-14,40,B3-5,Tool-3092 Tool-1419 Tool-5319 Tool-8112 Tool-4388,5,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,expanded,Tool-4388,wrong_tool,False,1390,246,240,2.3728249999694526,200
+live_multiple_425-141-14,40,B3-5,Tool-3092 Tool-1419 Tool-5319 Tool-8112 Tool-4388,5,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,expanded,Tool-4388,wrong_tool,False,1390,228,222,2.051608100067824,200
+live_multiple_425-141-14,40,B3-5,Tool-3092 Tool-1419 Tool-5319 Tool-8112 Tool-4388,5,True,,alibaba-cn/qwen3.6-flash,1,expanded,Tool-3092,correct_tool,True,1153,771,762,6.157967900042422,200
+live_multiple_425-141-14,40,B3-5,Tool-3092 Tool-1419 Tool-5319 Tool-8112 Tool-4388,5,True,,alibaba-cn/qwen3.8-flash,1,expanded,Tool-4388,wrong_tool,False,1191,284,275,66.70217050006613,200
+live_multiple_425-141-14,40,B4-3,Tool-3092 Tool-1419 Tool-4388,3,True,,alibaba-cn/qwen4-35b-a3b,1,expanded,Tool-3092,correct_tool,True,844,91,83,1.2553804999915883,200
+live_multiple_425-141-14,40,B4-3,Tool-3092 Tool-1419 Tool-4388,3,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,expanded,Tool-4388,wrong_tool,False,993,168,162,1.7948202000698075,200
+live_multiple_425-141-14,40,B4-3,Tool-3092 Tool-1419 Tool-4388,3,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,expanded,Tool-4388,wrong_tool,False,993,324,318,2.829475300037302,200
+live_multiple_425-141-14,40,B4-3,Tool-3092 Tool-1419 Tool-4388,3,True,,alibaba-cn/qwen3.6-flash,1,expanded,Tool-4388,wrong_tool,False,832,2550,2541,21.789666900062002,200
+live_multiple_425-141-14,40,B4-3,Tool-3092 Tool-1419 Tool-4388,3,True,,alibaba-cn/qwen3.8-flash,1,expanded,Tool-4388,wrong_tool,False,870,352,344,4.335315400036052,200
+live_multiple_425-141-14,40,B4-5,Tool-3092 Tool-2525 Tool-1419 Tool-8298 Tool-4388,5,True,,alibaba-cn/qwen4-35b-a3b,1,expanded,Tool-3092,correct_tool,True,1213,492,484,5.80344100005459,200
+live_multiple_425-141-14,40,B4-5,Tool-3092 Tool-2525 Tool-1419 Tool-8298 Tool-4388,5,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,expanded,Tool-4388,wrong_tool,False,1425,195,189,2.4943727999925613,200
+live_multiple_425-141-14,40,B4-5,Tool-3092 Tool-2525 Tool-1419 Tool-8298 Tool-4388,5,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,expanded,Tool-4388,wrong_tool,False,1425,559,553,4.45817530003842,200
+live_multiple_425-141-14,40,B4-5,Tool-3092 Tool-2525 Tool-1419 Tool-8298 Tool-4388,5,True,,alibaba-cn/qwen3.6-flash,1,expanded,Tool-3092,correct_tool,True,1201,872,863,6.814505200018175,200
+live_multiple_425-141-14,40,B4-5,Tool-3092 Tool-2525 Tool-1419 Tool-8298 Tool-4388,5,True,,alibaba-cn/qwen3.8-flash,1,expanded,Tool-4388,wrong_tool,False,1239,1868,1859,21.92404249997344,200
+live_multiple_425-141-14,40,Ours,Tool-3092 Tool-8579 Tool-1419 Tool-8298 Tool-4388,5,True,low_top,alibaba-cn/qwen4-35b-a3b,1,expanded,Tool-3092,correct_tool,True,1196,183,175,2.434570400044322,200
+live_multiple_425-141-14,40,Ours,Tool-3092 Tool-8579 Tool-1419 Tool-8298 Tool-4388,5,True,low_top,alibaba-cn/deepseek-v4.1-flash-1214,1,expanded,Tool-4388,wrong_tool,False,1409,360,354,3.2602784000337124,200
+live_multiple_425-141-14,40,Ours,Tool-3092 Tool-8579 Tool-1419 Tool-8298 Tool-4388,5,True,low_top,alibaba-cn/deepseek-v4.1-flash-1017,1,expanded,Tool-4388,wrong_tool,False,1409,68,62,2.237227600067854,200
+live_multiple_425-141-14,40,Ours,Tool-3092 Tool-8579 Tool-1419 Tool-8298 Tool-4388,5,True,low_top,alibaba-cn/qwen3.6-flash,1,expanded,Tool-4388,wrong_tool,False,1184,2574,2565,23.776258500060067,200
+live_multiple_425-141-14,40,Ours,Tool-3092 Tool-8579 Tool-1419 Tool-8298 Tool-4388,5,True,low_top,alibaba-cn/qwen3.8-flash,1,expanded,Tool-3092,correct_tool,True,1222,1086,1077,14.87207030004356,200
+live_multiple_400-139-4,3,B0,Tool-6624 Tool-3768 Tool-8243,3,True,,alibaba-cn/qwen4-35b-a3b,1,original,Tool-8243,correct_tool,True,694,30,22,0.8060907999752089,200
+live_multiple_400-139-4,3,B0,Tool-6624 Tool-3768 Tool-8243,3,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,original,Tool-8243,correct_tool,True,792,61,55,0.9236456999788061,200
+live_multiple_400-139-4,3,B0,Tool-6624 Tool-3768 Tool-8243,3,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,original,Tool-8243,correct_tool,True,792,58,52,0.927654099999927,200
+live_multiple_400-139-4,3,B0,Tool-6624 Tool-3768 Tool-8243,3,True,,alibaba-cn/qwen3.6-flash,1,original,Tool-8243,correct_tool,True,682,206,197,1.851052699959837,200
+live_multiple_400-139-4,3,B0,Tool-6624 Tool-3768 Tool-8243,3,True,,alibaba-cn/qwen3.8-flash,1,original,Tool-8243,correct_tool,True,720,108,99,1.7300725999521092,200
+live_multiple_400-139-4,3,B1-3,Tool-6624 Tool-3768 Tool-8243,3,True,,alibaba-cn/qwen4-35b-a3b,1,original,Tool-8243,correct_tool,True,694,30,22,0.689216399914585,200
+live_multiple_400-139-4,3,B1-3,Tool-6624 Tool-3768 Tool-8243,3,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,original,Tool-8243,correct_tool,True,792,93,87,1.112985400017351,200
+live_multiple_400-139-4,3,B1-3,Tool-6624 Tool-3768 Tool-8243,3,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,original,Tool-8243,correct_tool,True,792,61,55,0.935453400015831,200
+live_multiple_400-139-4,3,B1-3,Tool-6624 Tool-3768 Tool-8243,3,True,,alibaba-cn/qwen3.6-flash,1,original,Tool-8243,correct_tool,True,682,428,419,4.136306400061585,200
+live_multiple_400-139-4,3,B1-3,Tool-6624 Tool-3768 Tool-8243,3,True,,alibaba-cn/qwen3.8-flash,1,original,Tool-8243,correct_tool,True,720,146,137,1.8786756000481546,200
+live_multiple_400-139-4,3,B1-5,Tool-6624 Tool-3768 Tool-8243,3,True,,alibaba-cn/qwen4-35b-a3b,1,original,Tool-8243,correct_tool,True,694,52,44,0.8749874000204727,200
+live_multiple_400-139-4,3,B1-5,Tool-6624 Tool-3768 Tool-8243,3,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,original,Tool-8243,correct_tool,True,792,59,53,0.8233618000522256,200
+live_multiple_400-139-4,3,B1-5,Tool-6624 Tool-3768 Tool-8243,3,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,original,Tool-8243,correct_tool,True,792,70,64,2.13423279998824,200
+live_multiple_400-139-4,3,B1-5,Tool-6624 Tool-3768 Tool-8243,3,True,,alibaba-cn/qwen3.6-flash,1,original,Tool-8243,correct_tool,True,682,229,220,2.0973979000700638,200
+live_multiple_400-139-4,3,B1-5,Tool-6624 Tool-3768 Tool-8243,3,True,,alibaba-cn/qwen3.8-flash,1,original,Tool-8243,correct_tool,True,720,139,130,1.86768949998077,200
+live_multiple_400-139-4,3,B2-3,Tool-6624 Tool-3768 Tool-8243,3,True,,alibaba-cn/qwen4-35b-a3b,1,original,Tool-8243,correct_tool,True,694,29,21,0.6919998000375926,200
+live_multiple_400-139-4,3,B2-3,Tool-6624 Tool-3768 Tool-8243,3,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,original,Tool-8243,correct_tool,True,792,63,57,0.9421377000398934,200
+live_multiple_400-139-4,3,B2-3,Tool-6624 Tool-3768 Tool-8243,3,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,original,Tool-8243,correct_tool,True,792,69,63,1.0208782999543473,200
+live_multiple_400-139-4,3,B2-3,Tool-6624 Tool-3768 Tool-8243,3,True,,alibaba-cn/qwen3.6-flash,1,original,Tool-8243,correct_tool,True,682,332,323,3.0515883000334725,200
+live_multiple_400-139-4,3,B2-3,Tool-6624 Tool-3768 Tool-8243,3,True,,alibaba-cn/qwen3.8-flash,1,original,Tool-8243,correct_tool,True,720,130,122,1.7774553999770433,200
+live_multiple_400-139-4,3,B2-5,Tool-6624 Tool-3768 Tool-8243,3,True,,alibaba-cn/qwen4-35b-a3b,1,original,Tool-8243,correct_tool,True,694,42,34,0.7636588000459597,200
+live_multiple_400-139-4,3,B2-5,Tool-6624 Tool-3768 Tool-8243,3,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,original,Tool-8243,correct_tool,True,792,48,42,0.7164515999611467,200
+live_multiple_400-139-4,3,B2-5,Tool-6624 Tool-3768 Tool-8243,3,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,original,Tool-8243,correct_tool,True,792,53,47,0.9266011000145227,200
+live_multiple_400-139-4,3,B2-5,Tool-6624 Tool-3768 Tool-8243,3,True,,alibaba-cn/qwen3.6-flash,1,original,Tool-8243,correct_tool,True,682,407,398,3.7635541999479756,200
+live_multiple_400-139-4,3,B2-5,Tool-6624 Tool-3768 Tool-8243,3,True,,alibaba-cn/qwen3.8-flash,1,original,Tool-8243,correct_tool,True,720,130,122,1.7351666999747977,200
+live_multiple_400-139-4,3,B3-3,Tool-6624 Tool-3768 Tool-8243,3,True,,alibaba-cn/qwen4-35b-a3b,1,original,Tool-8243,correct_tool,True,694,47,39,0.8065320999594405,200
+live_multiple_400-139-4,3,B3-3,Tool-6624 Tool-3768 Tool-8243,3,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,original,Tool-8243,correct_tool,True,792,53,47,0.9621843999484554,200
+live_multiple_400-139-4,3,B3-3,Tool-6624 Tool-3768 Tool-8243,3,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,original,Tool-8243,correct_tool,True,792,55,49,1.0758884999668226,200
+live_multiple_400-139-4,3,B3-3,Tool-6624 Tool-3768 Tool-8243,3,True,,alibaba-cn/qwen3.6-flash,1,original,Tool-8243,correct_tool,True,682,238,229,2.206219600047916,200
+live_multiple_400-139-4,3,B3-3,Tool-6624 Tool-3768 Tool-8243,3,True,,alibaba-cn/qwen3.8-flash,1,original,Tool-8243,correct_tool,True,720,106,98,1.4737114000599831,200
+live_multiple_400-139-4,3,B3-5,Tool-6624 Tool-3768 Tool-8243,3,True,,alibaba-cn/qwen4-35b-a3b,1,original,Tool-8243,correct_tool,True,694,47,39,0.9450980999972671,200
+live_multiple_400-139-4,3,B3-5,Tool-6624 Tool-3768 Tool-8243,3,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,original,Tool-8243,correct_tool,True,792,48,42,1.322968800086528,200
+live_multiple_400-139-4,3,B3-5,Tool-6624 Tool-3768 Tool-8243,3,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,original,Tool-8243,correct_tool,True,792,86,80,1.4476562000345439,200
+live_multiple_400-139-4,3,B3-5,Tool-6624 Tool-3768 Tool-8243,3,True,,alibaba-cn/qwen3.6-flash,1,original,Tool-8243,correct_tool,True,682,309,300,2.6999967000447214,200
+live_multiple_400-139-4,3,B3-5,Tool-6624 Tool-3768 Tool-8243,3,True,,alibaba-cn/qwen3.8-flash,1,original,Tool-8243,correct_tool,True,720,188,179,2.327419599983841,200
+live_multiple_400-139-4,3,B4-3,Tool-6624 Tool-3768 Tool-8243,3,True,,alibaba-cn/qwen4-35b-a3b,1,original,Tool-8243,correct_tool,True,694,31,23,0.7004380999132991,200
+live_multiple_400-139-4,3,B4-3,Tool-6624 Tool-3768 Tool-8243,3,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,original,Tool-8243,correct_tool,True,792,24,18,1.3180269000586122,200
+live_multiple_400-139-4,3,B4-3,Tool-6624 Tool-3768 Tool-8243,3,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,original,Tool-8243,correct_tool,True,792,74,68,1.7173633000347763,200
+live_multiple_400-139-4,3,B4-3,Tool-6624 Tool-3768 Tool-8243,3,True,,alibaba-cn/qwen3.6-flash,1,original,Tool-8243,correct_tool,True,682,206,197,2.012771200039424,200
+live_multiple_400-139-4,3,B4-3,Tool-6624 Tool-3768 Tool-8243,3,True,,alibaba-cn/qwen3.8-flash,1,original,Tool-8243,correct_tool,True,720,115,106,2.0718720000004396,200
+live_multiple_400-139-4,3,B4-5,Tool-6624 Tool-3768 Tool-8243,3,True,,alibaba-cn/qwen4-35b-a3b,1,original,Tool-8243,correct_tool,True,694,31,23,0.7801550999283791,200
+live_multiple_400-139-4,3,B4-5,Tool-6624 Tool-3768 Tool-8243,3,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,original,Tool-8243,correct_tool,True,792,105,99,1.7759885999839753,200
+live_multiple_400-139-4,3,B4-5,Tool-6624 Tool-3768 Tool-8243,3,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,original,Tool-8243,correct_tool,True,792,56,50,1.0074816000415012,200
+live_multiple_400-139-4,3,B4-5,Tool-6624 Tool-3768 Tool-8243,3,True,,alibaba-cn/qwen3.6-flash,1,original,Tool-8243,correct_tool,True,682,256,247,2.3520673000020906,200
+live_multiple_400-139-4,3,B4-5,Tool-6624 Tool-3768 Tool-8243,3,True,,alibaba-cn/qwen3.8-flash,1,original,Tool-8243,correct_tool,True,720,136,127,2.1865909999469295,200
+live_multiple_400-139-4,3,Ours,Tool-3768 Tool-8243,2,True,,alibaba-cn/qwen4-35b-a3b,1,original,,invalid_output,False,501,51,41,0.952938099973835,200
+live_multiple_400-139-4,3,Ours,Tool-3768 Tool-8243,2,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,original,Tool-8243,correct_tool,True,571,77,71,1.32869540003594,200
+live_multiple_400-139-4,3,Ours,Tool-3768 Tool-8243,2,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,original,Tool-8243,correct_tool,True,571,79,73,0.9745519000571221,200
+live_multiple_400-139-4,3,Ours,Tool-3768 Tool-8243,2,True,,alibaba-cn/qwen3.6-flash,1,original,Tool-8243,correct_tool,True,489,259,250,2.5639622999588028,200
+live_multiple_400-139-4,3,Ours,Tool-3768 Tool-8243,2,True,,alibaba-cn/qwen3.8-flash,1,original,Tool-8243,correct_tool,True,527,167,159,2.1581283999839798,200
+live_multiple_400-139-4,40,B0,Tool-5872 Tool-1623 Tool-9297 Tool-5324 Tool-2065 Tool-6640 Tool-3493 Tool-6740 Tool-3917 Tool-3500 Tool-7873 Tool-6624 Tool-7039 Tool-7953 Tool-7436 Tool-3816 Tool-7186 Tool-6676 Tool-9606 Tool-3007 Tool-5141 Tool-6763 Tool-2786 Tool-2462 Tool-1176 Tool-2562 Tool-1996 Tool-1716 Tool-1136 Tool-2269 Tool-1383 Tool-8563 Tool-4455 Tool-3768 Tool-8243 Tool-5104 Tool-5854 Tool-3235 Tool-5255 Tool-2949,40,True,,alibaba-cn/qwen4-35b-a3b,1,expanded,Tool-8243,correct_tool,True,6860,43,35,1.2355322999646887,200
+live_multiple_400-139-4,40,B0,Tool-5872 Tool-1623 Tool-9297 Tool-5324 Tool-2065 Tool-6640 Tool-3493 Tool-6740 Tool-3917 Tool-3500 Tool-7873 Tool-6624 Tool-7039 Tool-7953 Tool-7436 Tool-3816 Tool-7186 Tool-6676 Tool-9606 Tool-3007 Tool-5141 Tool-6763 Tool-2786 Tool-2462 Tool-1176 Tool-2562 Tool-1996 Tool-1716 Tool-1136 Tool-2269 Tool-1383 Tool-8563 Tool-4455 Tool-3768 Tool-8243 Tool-5104 Tool-5854 Tool-3235 Tool-5255 Tool-2949,40,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,expanded,Tool-8243,correct_tool,True,8178,59,53,1.0522048000711948,200
+live_multiple_400-139-4,40,B0,Tool-5872 Tool-1623 Tool-9297 Tool-5324 Tool-2065 Tool-6640 Tool-3493 Tool-6740 Tool-3917 Tool-3500 Tool-7873 Tool-6624 Tool-7039 Tool-7953 Tool-7436 Tool-3816 Tool-7186 Tool-6676 Tool-9606 Tool-3007 Tool-5141 Tool-6763 Tool-2786 Tool-2462 Tool-1176 Tool-2562 Tool-1996 Tool-1716 Tool-1136 Tool-2269 Tool-1383 Tool-8563 Tool-4455 Tool-3768 Tool-8243 Tool-5104 Tool-5854 Tool-3235 Tool-5255 Tool-2949,40,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,expanded,Tool-8243,correct_tool,True,8178,87,81,1.3651455999352038,200
+live_multiple_400-139-4,40,B0,Tool-5872 Tool-1623 Tool-9297 Tool-5324 Tool-2065 Tool-6640 Tool-3493 Tool-6740 Tool-3917 Tool-3500 Tool-7873 Tool-6624 Tool-7039 Tool-7953 Tool-7436 Tool-3816 Tool-7186 Tool-6676 Tool-9606 Tool-3007 Tool-5141 Tool-6763 Tool-2786 Tool-2462 Tool-1176 Tool-2562 Tool-1996 Tool-1716 Tool-1136 Tool-2269 Tool-1383 Tool-8563 Tool-4455 Tool-3768 Tool-8243 Tool-5104 Tool-5854 Tool-3235 Tool-5255 Tool-2949,40,True,,alibaba-cn/qwen3.6-flash,1,expanded,Tool-8243,correct_tool,True,6848,414,405,4.169004900031723,200
+live_multiple_400-139-4,40,B0,Tool-5872 Tool-1623 Tool-9297 Tool-5324 Tool-2065 Tool-6640 Tool-3493 Tool-6740 Tool-3917 Tool-3500 Tool-7873 Tool-6624 Tool-7039 Tool-7953 Tool-7436 Tool-3816 Tool-7186 Tool-6676 Tool-9606 Tool-3007 Tool-5141 Tool-6763 Tool-2786 Tool-2462 Tool-1176 Tool-2562 Tool-1996 Tool-1716 Tool-1136 Tool-2269 Tool-1383 Tool-8563 Tool-4455 Tool-3768 Tool-8243 Tool-5104 Tool-5854 Tool-3235 Tool-5255 Tool-2949,40,True,,alibaba-cn/qwen3.8-flash,1,expanded,Tool-8243,correct_tool,True,6886,117,108,2.3500487999990582,200
+live_multiple_400-139-4,40,B1-3,Tool-3007 Tool-3768 Tool-8243,3,True,,alibaba-cn/qwen4-35b-a3b,1,expanded,Tool-8243,correct_tool,True,599,29,21,0.7882498999824747,200
+live_multiple_400-139-4,40,B1-3,Tool-3007 Tool-3768 Tool-8243,3,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,expanded,Tool-8243,correct_tool,True,692,52,46,0.93192280002404,200
+live_multiple_400-139-4,40,B1-3,Tool-3007 Tool-3768 Tool-8243,3,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,expanded,Tool-8243,correct_tool,True,692,82,76,1.0444847999606282,200
+live_multiple_400-139-4,40,B1-3,Tool-3007 Tool-3768 Tool-8243,3,True,,alibaba-cn/qwen3.6-flash,1,expanded,Tool-8243,correct_tool,True,587,369,360,3.0528686000034213,200
+live_multiple_400-139-4,40,B1-3,Tool-3007 Tool-3768 Tool-8243,3,True,,alibaba-cn/qwen3.8-flash,1,expanded,Tool-8243,correct_tool,True,625,174,166,2.239832599996589,200
+live_multiple_400-139-4,40,B1-5,Tool-6624 Tool-3007 Tool-3768 Tool-8243 Tool-5854,5,True,,alibaba-cn/qwen4-35b-a3b,1,expanded,Tool-8243,correct_tool,True,998,50,42,0.8896751999855042,200
+live_multiple_400-139-4,40,B1-5,Tool-6624 Tool-3007 Tool-3768 Tool-8243 Tool-5854,5,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,expanded,Tool-8243,correct_tool,True,1151,57,51,0.9255208999384195,200
+live_multiple_400-139-4,40,B1-5,Tool-6624 Tool-3007 Tool-3768 Tool-8243 Tool-5854,5,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,expanded,Tool-8243,correct_tool,True,1151,79,73,0.9993172000395134,200
+live_multiple_400-139-4,40,B1-5,Tool-6624 Tool-3007 Tool-3768 Tool-8243 Tool-5854,5,True,,alibaba-cn/qwen3.6-flash,1,expanded,Tool-8243,correct_tool,True,986,369,360,3.363236799952574,200
+live_multiple_400-139-4,40,B1-5,Tool-6624 Tool-3007 Tool-3768 Tool-8243 Tool-5854,5,True,,alibaba-cn/qwen3.8-flash,1,expanded,Tool-8243,correct_tool,True,1024,165,157,2.388452700106427,200
+live_multiple_400-139-4,40,B2-3,Tool-5872 Tool-3768 Tool-8243,3,True,,alibaba-cn/qwen4-35b-a3b,1,expanded,Tool-8243,correct_tool,True,681,50,42,0.8853756999596953,200
+live_multiple_400-139-4,40,B2-3,Tool-5872 Tool-3768 Tool-8243,3,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,expanded,Tool-8243,correct_tool,True,788,62,56,0.8462417999980971,200
+live_multiple_400-139-4,40,B2-3,Tool-5872 Tool-3768 Tool-8243,3,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,expanded,Tool-8243,correct_tool,True,788,91,85,1.059646400040947,200
+live_multiple_400-139-4,40,B2-3,Tool-5872 Tool-3768 Tool-8243,3,True,,alibaba-cn/qwen3.6-flash,1,expanded,Tool-8243,correct_tool,True,669,206,197,2.0083631000015885,200
+live_multiple_400-139-4,40,B2-3,Tool-5872 Tool-3768 Tool-8243,3,True,,alibaba-cn/qwen3.8-flash,1,expanded,Tool-8243,correct_tool,True,707,111,102,1.5974463999737054,200
+live_multiple_400-139-4,40,B2-5,Tool-5872 Tool-3007 Tool-3768 Tool-8243 Tool-5854,5,True,,alibaba-cn/qwen4-35b-a3b,1,expanded,Tool-8243,correct_tool,True,985,46,38,0.8481527999974787,200
+live_multiple_400-139-4,40,B2-5,Tool-5872 Tool-3007 Tool-3768 Tool-8243 Tool-5854,5,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,expanded,Tool-8243,correct_tool,True,1147,91,85,0.9927539000054821,200
+live_multiple_400-139-4,40,B2-5,Tool-5872 Tool-3007 Tool-3768 Tool-8243 Tool-5854,5,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,expanded,Tool-8243,correct_tool,True,1147,106,100,1.138329799985513,200
+live_multiple_400-139-4,40,B2-5,Tool-5872 Tool-3007 Tool-3768 Tool-8243 Tool-5854,5,True,,alibaba-cn/qwen3.6-flash,1,expanded,,invalid_output,False,973,386,379,3.761020400095731,200
+live_multiple_400-139-4,40,B2-5,Tool-5872 Tool-3007 Tool-3768 Tool-8243 Tool-5854,5,True,,alibaba-cn/qwen3.8-flash,1,expanded,Tool-8243,correct_tool,True,1011,141,133,1.6946040000766516,200
+live_multiple_400-139-4,40,B3-3,Tool-3007 Tool-3768 Tool-8243,3,True,,alibaba-cn/qwen4-35b-a3b,1,expanded,Tool-8243,correct_tool,True,599,41,33,0.8818169999867678,200
+live_multiple_400-139-4,40,B3-3,Tool-3007 Tool-3768 Tool-8243,3,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,expanded,Tool-8243,correct_tool,True,692,64,58,1.0388745000818744,200
+live_multiple_400-139-4,40,B3-3,Tool-3007 Tool-3768 Tool-8243,3,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,expanded,Tool-8243,correct_tool,True,692,84,78,1.00053930003196,200
+live_multiple_400-139-4,40,B3-3,Tool-3007 Tool-3768 Tool-8243,3,True,,alibaba-cn/qwen3.6-flash,1,expanded,Tool-8243,correct_tool,True,587,304,295,2.953191200038418,200
+live_multiple_400-139-4,40,B3-3,Tool-3007 Tool-3768 Tool-8243,3,True,,alibaba-cn/qwen3.8-flash,1,expanded,Tool-8243,correct_tool,True,625,205,196,2.4170840999577194,200
+live_multiple_400-139-4,40,B3-5,Tool-6624 Tool-3007 Tool-3768 Tool-8243 Tool-5854,5,True,,alibaba-cn/qwen4-35b-a3b,1,expanded,Tool-8243,correct_tool,True,998,39,31,0.7618127999594435,200
+live_multiple_400-139-4,40,B3-5,Tool-6624 Tool-3007 Tool-3768 Tool-8243 Tool-5854,5,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,expanded,Tool-8243,correct_tool,True,1151,52,46,0.9137441000202671,200
+live_multiple_400-139-4,40,B3-5,Tool-6624 Tool-3007 Tool-3768 Tool-8243 Tool-5854,5,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,expanded,Tool-8243,correct_tool,True,1151,47,41,0.9761965000070632,200
+live_multiple_400-139-4,40,B3-5,Tool-6624 Tool-3007 Tool-3768 Tool-8243 Tool-5854,5,True,,alibaba-cn/qwen3.6-flash,1,expanded,Tool-8243,correct_tool,True,986,399,390,3.960910000023432,200
+live_multiple_400-139-4,40,B3-5,Tool-6624 Tool-3007 Tool-3768 Tool-8243 Tool-5854,5,True,,alibaba-cn/qwen3.8-flash,1,expanded,Tool-8243,correct_tool,True,1024,187,179,3.006915800040588,200
+live_multiple_400-139-4,40,B4-3,Tool-9297 Tool-3768 Tool-8243,3,True,,alibaba-cn/qwen4-35b-a3b,1,expanded,Tool-8243,correct_tool,True,676,49,41,0.8900310000171885,200
+live_multiple_400-139-4,40,B4-3,Tool-9297 Tool-3768 Tool-8243,3,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,expanded,Tool-8243,correct_tool,True,746,72,66,1.0712369000539184,200
+live_multiple_400-139-4,40,B4-3,Tool-9297 Tool-3768 Tool-8243,3,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,expanded,Tool-8243,correct_tool,True,746,125,119,1.1522269999841228,200
+live_multiple_400-139-4,40,B4-3,Tool-9297 Tool-3768 Tool-8243,3,True,,alibaba-cn/qwen3.6-flash,1,expanded,Tool-8243,correct_tool,True,664,517,508,5.346121000009589,200
+live_multiple_400-139-4,40,B4-3,Tool-9297 Tool-3768 Tool-8243,3,True,,alibaba-cn/qwen3.8-flash,1,expanded,Tool-8243,correct_tool,True,702,170,162,2.182329499977641,200
+live_multiple_400-139-4,40,B4-5,Tool-9297 Tool-3007 Tool-3768 Tool-8243 Tool-5854,5,True,,alibaba-cn/qwen4-35b-a3b,1,expanded,Tool-8243,correct_tool,True,980,46,38,0.8542490999680012,200
+live_multiple_400-139-4,40,B4-5,Tool-9297 Tool-3007 Tool-3768 Tool-8243 Tool-5854,5,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,expanded,Tool-8243,correct_tool,True,1105,54,48,1.0284099000273272,200
+live_multiple_400-139-4,40,B4-5,Tool-9297 Tool-3007 Tool-3768 Tool-8243 Tool-5854,5,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,expanded,Tool-8243,correct_tool,True,1105,128,122,1.2621416000183672,200
+live_multiple_400-139-4,40,B4-5,Tool-9297 Tool-3007 Tool-3768 Tool-8243 Tool-5854,5,True,,alibaba-cn/qwen3.6-flash,1,expanded,Tool-8243,correct_tool,True,968,466,457,4.17165939998813,200
+live_multiple_400-139-4,40,B4-5,Tool-9297 Tool-3007 Tool-3768 Tool-8243 Tool-5854,5,True,,alibaba-cn/qwen3.8-flash,1,expanded,Tool-8243,correct_tool,True,1006,232,224,3.060134399915114,200
+live_multiple_400-139-4,40,Ours,Tool-5872 Tool-3768 Tool-8243,3,True,,alibaba-cn/qwen4-35b-a3b,1,expanded,Tool-8243,correct_tool,True,681,26,18,0.8850814000470564,200
+live_multiple_400-139-4,40,Ours,Tool-5872 Tool-3768 Tool-8243,3,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,expanded,Tool-8243,correct_tool,True,788,65,59,1.4964382000034675,200
+live_multiple_400-139-4,40,Ours,Tool-5872 Tool-3768 Tool-8243,3,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,expanded,Tool-8243,correct_tool,True,788,68,62,1.0307244999567047,200
+live_multiple_400-139-4,40,Ours,Tool-5872 Tool-3768 Tool-8243,3,True,,alibaba-cn/qwen3.6-flash,1,expanded,Tool-8243,correct_tool,True,669,277,268,2.5458190999925137,200
+live_multiple_400-139-4,40,Ours,Tool-5872 Tool-3768 Tool-8243,3,True,,alibaba-cn/qwen3.8-flash,1,expanded,Tool-8243,correct_tool,True,707,146,137,1.8304284999612719,200
+live_multiple_672-162-14,8,B0,Tool-2525 Tool-7661 Tool-7282 Tool-3695 Tool-9156 Tool-9226 Tool-4304 Tool-3828,8,True,,alibaba-cn/qwen4-35b-a3b,1,original,Tool-4304,correct_tool,True,2137,21,13,0.7517760000191629,200
+live_multiple_672-162-14,8,B0,Tool-2525 Tool-7661 Tool-7282 Tool-3695 Tool-9156 Tool-9226 Tool-4304 Tool-3828,8,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,original,Tool-4304,correct_tool,True,2563,132,126,1.4600857000332326,200
+live_multiple_672-162-14,8,B0,Tool-2525 Tool-7661 Tool-7282 Tool-3695 Tool-9156 Tool-9226 Tool-4304 Tool-3828,8,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,original,Tool-4304,correct_tool,True,2563,110,104,1.2098571999231353,200
+live_multiple_672-162-14,8,B0,Tool-2525 Tool-7661 Tool-7282 Tool-3695 Tool-9156 Tool-9226 Tool-4304 Tool-3828,8,True,,alibaba-cn/qwen3.6-flash,1,original,Tool-4304,correct_tool,True,2125,344,335,3.0335692000808194,200
+live_multiple_672-162-14,8,B0,Tool-2525 Tool-7661 Tool-7282 Tool-3695 Tool-9156 Tool-9226 Tool-4304 Tool-3828,8,True,,alibaba-cn/qwen3.8-flash,1,original,Tool-4304,correct_tool,True,2163,95,86,1.549719600006938,200
+live_multiple_672-162-14,8,B1-3,Tool-2525 Tool-3695 Tool-4304,3,True,,alibaba-cn/qwen4-35b-a3b,1,original,Tool-4304,correct_tool,True,828,36,28,0.9568076999858022,200
+live_multiple_672-162-14,8,B1-3,Tool-2525 Tool-3695 Tool-4304,3,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,original,Tool-4304,correct_tool,True,974,46,40,0.7832749000517651,200
+live_multiple_672-162-14,8,B1-3,Tool-2525 Tool-3695 Tool-4304,3,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,original,Tool-4304,correct_tool,True,974,91,85,1.187983199954033,200
+live_multiple_672-162-14,8,B1-3,Tool-2525 Tool-3695 Tool-4304,3,True,,alibaba-cn/qwen3.6-flash,1,original,Tool-4304,correct_tool,True,816,322,313,2.655592800001614,200
+live_multiple_672-162-14,8,B1-3,Tool-2525 Tool-3695 Tool-4304,3,True,,alibaba-cn/qwen3.8-flash,1,original,Tool-4304,correct_tool,True,854,79,71,1.5958668999373913,200
+live_multiple_672-162-14,8,B1-5,Tool-2525 Tool-7661 Tool-3695 Tool-9156 Tool-4304,5,True,,alibaba-cn/qwen4-35b-a3b,1,original,Tool-4304,correct_tool,True,1330,35,27,1.6920787000562996,200
+live_multiple_672-162-14,8,B1-5,Tool-2525 Tool-7661 Tool-3695 Tool-9156 Tool-4304,5,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,original,Tool-4304,correct_tool,True,1582,56,50,1.6277564000338316,200
+live_multiple_672-162-14,8,B1-5,Tool-2525 Tool-7661 Tool-3695 Tool-9156 Tool-4304,5,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,original,Tool-4304,correct_tool,True,1582,69,63,1.0648095000069588,200
+live_multiple_672-162-14,8,B1-5,Tool-2525 Tool-7661 Tool-3695 Tool-9156 Tool-4304,5,True,,alibaba-cn/qwen3.6-flash,1,original,Tool-4304,correct_tool,True,1318,486,477,4.883839200017974,200
+live_multiple_672-162-14,8,B1-5,Tool-2525 Tool-7661 Tool-3695 Tool-9156 Tool-4304,5,True,,alibaba-cn/qwen3.8-flash,1,original,Tool-4304,correct_tool,True,1356,124,115,1.767976799979806,200
+live_multiple_672-162-14,8,B2-3,Tool-2525 Tool-3695 Tool-4304,3,True,,alibaba-cn/qwen4-35b-a3b,1,original,Tool-4304,correct_tool,True,828,39,31,0.7552486000349745,200
+live_multiple_672-162-14,8,B2-3,Tool-2525 Tool-3695 Tool-4304,3,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,original,Tool-4304,correct_tool,True,974,56,50,0.9683542000129819,200
+live_multiple_672-162-14,8,B2-3,Tool-2525 Tool-3695 Tool-4304,3,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,original,Tool-4304,correct_tool,True,974,118,112,1.0978075000457466,200
+live_multiple_672-162-14,8,B2-3,Tool-2525 Tool-3695 Tool-4304,3,True,,alibaba-cn/qwen3.6-flash,1,original,Tool-4304,correct_tool,True,816,356,347,3.4838716000085697,200
+live_multiple_672-162-14,8,B2-3,Tool-2525 Tool-3695 Tool-4304,3,True,,alibaba-cn/qwen3.8-flash,1,original,Tool-4304,correct_tool,True,854,119,111,1.826691300026141,200
+live_multiple_672-162-14,8,B2-5,Tool-2525 Tool-7661 Tool-3695 Tool-4304 Tool-3828,5,True,,alibaba-cn/qwen4-35b-a3b,1,original,Tool-4304,correct_tool,True,1433,43,35,0.8776475999038666,200
+live_multiple_672-162-14,8,B2-5,Tool-2525 Tool-7661 Tool-3695 Tool-4304 Tool-3828,5,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,original,Tool-4304,correct_tool,True,1713,84,78,1.1849993999348953,200
+live_multiple_672-162-14,8,B2-5,Tool-2525 Tool-7661 Tool-3695 Tool-4304 Tool-3828,5,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,original,Tool-4304,correct_tool,True,1713,110,104,1.1856117999413982,200
+live_multiple_672-162-14,8,B2-5,Tool-2525 Tool-7661 Tool-3695 Tool-4304 Tool-3828,5,True,,alibaba-cn/qwen3.6-flash,1,original,Tool-4304,correct_tool,True,1421,215,206,2.1102321000071242,200
+live_multiple_672-162-14,8,B2-5,Tool-2525 Tool-7661 Tool-3695 Tool-4304 Tool-3828,5,True,,alibaba-cn/qwen3.8-flash,1,original,Tool-4304,correct_tool,True,1459,192,183,2.477777900057845,200
+live_multiple_672-162-14,8,B3-3,Tool-2525 Tool-3695 Tool-4304,3,True,,alibaba-cn/qwen4-35b-a3b,1,original,Tool-4304,correct_tool,True,828,33,25,0.6970211999723688,200
+live_multiple_672-162-14,8,B3-3,Tool-2525 Tool-3695 Tool-4304,3,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,original,Tool-4304,correct_tool,True,974,57,51,0.9117519999854267,200
+live_multiple_672-162-14,8,B3-3,Tool-2525 Tool-3695 Tool-4304,3,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,original,Tool-4304,correct_tool,True,974,126,120,1.280024699983187,200
+live_multiple_672-162-14,8,B3-3,Tool-2525 Tool-3695 Tool-4304,3,True,,alibaba-cn/qwen3.6-flash,1,original,Tool-4304,correct_tool,True,816,403,394,3.8534674000693485,200
+live_multiple_672-162-14,8,B3-3,Tool-2525 Tool-3695 Tool-4304,3,True,,alibaba-cn/qwen3.8-flash,1,original,Tool-4304,correct_tool,True,854,100,91,1.50083159992937,200
+live_multiple_672-162-14,8,B3-5,Tool-2525 Tool-7661 Tool-3695 Tool-4304 Tool-3828,5,True,,alibaba-cn/qwen4-35b-a3b,1,original,Tool-4304,correct_tool,True,1433,44,36,1.0613450000528246,200
+live_multiple_672-162-14,8,B3-5,Tool-2525 Tool-7661 Tool-3695 Tool-4304 Tool-3828,5,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,original,Tool-4304,correct_tool,True,1713,75,69,1.0200032000429928,200
+live_multiple_672-162-14,8,B3-5,Tool-2525 Tool-7661 Tool-3695 Tool-4304 Tool-3828,5,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,original,Tool-4304,correct_tool,True,1713,108,102,1.4964891999261454,200
+live_multiple_672-162-14,8,B3-5,Tool-2525 Tool-7661 Tool-3695 Tool-4304 Tool-3828,5,True,,alibaba-cn/qwen3.6-flash,1,original,Tool-4304,correct_tool,True,1421,546,537,4.678405200014822,200
+live_multiple_672-162-14,8,B3-5,Tool-2525 Tool-7661 Tool-3695 Tool-4304 Tool-3828,5,True,,alibaba-cn/qwen3.8-flash,1,original,Tool-4304,correct_tool,True,1459,147,138,1.8146119000157341,200
+live_multiple_672-162-14,8,B4-3,Tool-2525 Tool-7661 Tool-4304,3,True,,alibaba-cn/qwen4-35b-a3b,1,original,Tool-4304,correct_tool,True,710,42,34,0.8212942000245675,200
+live_multiple_672-162-14,8,B4-3,Tool-2525 Tool-7661 Tool-4304,3,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,original,Tool-4304,correct_tool,True,837,103,97,1.1411515000509098,200
+live_multiple_672-162-14,8,B4-3,Tool-2525 Tool-7661 Tool-4304,3,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,original,Tool-4304,correct_tool,True,837,74,68,0.9903114999178797,200
+live_multiple_672-162-14,8,B4-3,Tool-2525 Tool-7661 Tool-4304,3,True,,alibaba-cn/qwen3.6-flash,1,original,Tool-4304,correct_tool,True,698,300,291,2.989864500006661,200
+live_multiple_672-162-14,8,B4-3,Tool-2525 Tool-7661 Tool-4304,3,True,,alibaba-cn/qwen3.8-flash,1,original,Tool-4304,correct_tool,True,736,111,103,1.814737799926661,200
+live_multiple_672-162-14,8,B4-5,Tool-2525 Tool-7661 Tool-3695 Tool-9156 Tool-4304,5,True,,alibaba-cn/qwen4-35b-a3b,1,original,Tool-4304,correct_tool,True,1330,36,28,0.9381659000646323,200
+live_multiple_672-162-14,8,B4-5,Tool-2525 Tool-7661 Tool-3695 Tool-9156 Tool-4304,5,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,original,Tool-4304,correct_tool,True,1582,103,97,1.4168810999253765,200
+live_multiple_672-162-14,8,B4-5,Tool-2525 Tool-7661 Tool-3695 Tool-9156 Tool-4304,5,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,original,Tool-4304,correct_tool,True,1582,128,122,1.7737714999821037,200
+live_multiple_672-162-14,8,B4-5,Tool-2525 Tool-7661 Tool-3695 Tool-9156 Tool-4304,5,True,,alibaba-cn/qwen3.6-flash,1,original,Tool-4304,correct_tool,True,1318,393,384,3.897684100084007,200
+live_multiple_672-162-14,8,B4-5,Tool-2525 Tool-7661 Tool-3695 Tool-9156 Tool-4304,5,True,,alibaba-cn/qwen3.8-flash,1,original,Tool-4304,correct_tool,True,1356,147,138,2.1997711000731215,200
+live_multiple_672-162-14,8,Ours,Tool-4304,1,True,,alibaba-cn/qwen4-35b-a3b,1,original,,invalid_output,False,283,42,32,0.8827764999587089,200
+live_multiple_672-162-14,8,Ours,Tool-4304,1,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,original,Tool-4304,correct_tool,True,320,69,63,0.9873524999711663,200
+live_multiple_672-162-14,8,Ours,Tool-4304,1,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,original,Tool-4304,correct_tool,True,320,82,76,1.481663400074467,200
+live_multiple_672-162-14,8,Ours,Tool-4304,1,True,,alibaba-cn/qwen3.6-flash,1,original,Tool-4304,correct_tool,True,271,227,218,2.140409199986607,200
+live_multiple_672-162-14,8,Ours,Tool-4304,1,True,,alibaba-cn/qwen3.8-flash,1,original,Tool-4304,correct_tool,True,309,118,109,1.6067027999088168,200
+live_multiple_672-162-14,40,B0,Tool-5685 Tool-4784 Tool-2964 Tool-2525 Tool-8052 Tool-1167 Tool-4180 Tool-7661 Tool-7282 Tool-7413 Tool-6315 Tool-6031 Tool-7340 Tool-1669 Tool-3695 Tool-9156 Tool-7449 Tool-7864 Tool-7010 Tool-1521 Tool-4449 Tool-9226 Tool-4484 Tool-7321 Tool-4304 Tool-1525 Tool-5542 Tool-7984 Tool-3219 Tool-9581 Tool-3225 Tool-4690 Tool-8966 Tool-5524 Tool-3955 Tool-1548 Tool-7249 Tool-8072 Tool-3828 Tool-5469,40,True,,alibaba-cn/qwen4-35b-a3b,1,expanded,Tool-4304,correct_tool,True,7667,43,35,1.6297395000001416,200
+live_multiple_672-162-14,40,B0,Tool-5685 Tool-4784 Tool-2964 Tool-2525 Tool-8052 Tool-1167 Tool-4180 Tool-7661 Tool-7282 Tool-7413 Tool-6315 Tool-6031 Tool-7340 Tool-1669 Tool-3695 Tool-9156 Tool-7449 Tool-7864 Tool-7010 Tool-1521 Tool-4449 Tool-9226 Tool-4484 Tool-7321 Tool-4304 Tool-1525 Tool-5542 Tool-7984 Tool-3219 Tool-9581 Tool-3225 Tool-4690 Tool-8966 Tool-5524 Tool-3955 Tool-1548 Tool-7249 Tool-8072 Tool-3828 Tool-5469,40,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,expanded,Tool-4304,correct_tool,True,9060,101,95,1.5073951000813395,200
+live_multiple_672-162-14,40,B0,Tool-5685 Tool-4784 Tool-2964 Tool-2525 Tool-8052 Tool-1167 Tool-4180 Tool-7661 Tool-7282 Tool-7413 Tool-6315 Tool-6031 Tool-7340 Tool-1669 Tool-3695 Tool-9156 Tool-7449 Tool-7864 Tool-7010 Tool-1521 Tool-4449 Tool-9226 Tool-4484 Tool-7321 Tool-4304 Tool-1525 Tool-5542 Tool-7984 Tool-3219 Tool-9581 Tool-3225 Tool-4690 Tool-8966 Tool-5524 Tool-3955 Tool-1548 Tool-7249 Tool-8072 Tool-3828 Tool-5469,40,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,expanded,Tool-4304,correct_tool,True,9060,121,115,1.5850923999678344,200
+live_multiple_672-162-14,40,B0,Tool-5685 Tool-4784 Tool-2964 Tool-2525 Tool-8052 Tool-1167 Tool-4180 Tool-7661 Tool-7282 Tool-7413 Tool-6315 Tool-6031 Tool-7340 Tool-1669 Tool-3695 Tool-9156 Tool-7449 Tool-7864 Tool-7010 Tool-1521 Tool-4449 Tool-9226 Tool-4484 Tool-7321 Tool-4304 Tool-1525 Tool-5542 Tool-7984 Tool-3219 Tool-9581 Tool-3225 Tool-4690 Tool-8966 Tool-5524 Tool-3955 Tool-1548 Tool-7249 Tool-8072 Tool-3828 Tool-5469,40,True,,alibaba-cn/qwen3.6-flash,1,expanded,Tool-4304,correct_tool,True,7655,506,497,4.9556740000844,200
+live_multiple_672-162-14,40,B0,Tool-5685 Tool-4784 Tool-2964 Tool-2525 Tool-8052 Tool-1167 Tool-4180 Tool-7661 Tool-7282 Tool-7413 Tool-6315 Tool-6031 Tool-7340 Tool-1669 Tool-3695 Tool-9156 Tool-7449 Tool-7864 Tool-7010 Tool-1521 Tool-4449 Tool-9226 Tool-4484 Tool-7321 Tool-4304 Tool-1525 Tool-5542 Tool-7984 Tool-3219 Tool-9581 Tool-3225 Tool-4690 Tool-8966 Tool-5524 Tool-3955 Tool-1548 Tool-7249 Tool-8072 Tool-3828 Tool-5469,40,True,,alibaba-cn/qwen3.8-flash,1,expanded,Tool-4304,correct_tool,True,7693,137,129,1.9286194000160322,200
+live_multiple_672-162-14,40,B1-3,Tool-7661 Tool-4304 Tool-7984,3,True,,alibaba-cn/qwen4-35b-a3b,1,expanded,Tool-4304,correct_tool,True,648,37,29,1.0169399000005797,200
+live_multiple_672-162-14,40,B1-3,Tool-7661 Tool-4304 Tool-7984,3,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,expanded,Tool-4304,correct_tool,True,759,77,71,1.0826827000128105,200
+live_multiple_672-162-14,40,B1-3,Tool-7661 Tool-4304 Tool-7984,3,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,expanded,Tool-4304,correct_tool,True,759,92,86,0.9584394000703469,200
+live_multiple_672-162-14,40,B1-3,Tool-7661 Tool-4304 Tool-7984,3,True,,alibaba-cn/qwen3.6-flash,1,expanded,Tool-4304,correct_tool,True,636,230,221,2.155469899997115,200
+live_multiple_672-162-14,40,B1-3,Tool-7661 Tool-4304 Tool-7984,3,True,,alibaba-cn/qwen3.8-flash,1,expanded,Tool-4304,correct_tool,True,674,114,106,1.501490000053309,200
+live_multiple_672-162-14,40,B1-5,Tool-7661 Tool-3695 Tool-9156 Tool-4304 Tool-7984,5,True,,alibaba-cn/qwen4-35b-a3b,1,expanded,Tool-4304,correct_tool,True,1268,42,34,0.8279777000425383,200
+live_multiple_672-162-14,40,B1-5,Tool-7661 Tool-3695 Tool-9156 Tool-4304 Tool-7984,5,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,expanded,Tool-4304,correct_tool,True,1504,61,55,1.2090360999573022,200
+live_multiple_672-162-14,40,B1-5,Tool-7661 Tool-3695 Tool-9156 Tool-4304 Tool-7984,5,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,expanded,Tool-4304,correct_tool,True,1504,52,46,1.0446818999480456,200
+live_multiple_672-162-14,40,B1-5,Tool-7661 Tool-3695 Tool-9156 Tool-4304 Tool-7984,5,True,,alibaba-cn/qwen3.6-flash,1,expanded,Tool-4304,correct_tool,True,1256,361,352,3.578884599963203,200
+live_multiple_672-162-14,40,B1-5,Tool-7661 Tool-3695 Tool-9156 Tool-4304 Tool-7984,5,True,,alibaba-cn/qwen3.8-flash,1,expanded,Tool-4304,correct_tool,True,1294,103,94,1.5261920999037102,200
+live_multiple_672-162-14,40,B2-3,Tool-2525 Tool-4304 Tool-7984,3,True,,alibaba-cn/qwen4-35b-a3b,1,expanded,Tool-4304,correct_tool,True,601,44,36,0.9427486999193206,200
+live_multiple_672-162-14,40,B2-3,Tool-2525 Tool-4304 Tool-7984,3,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,expanded,Tool-4304,correct_tool,True,702,76,70,0.9500066000036895,200
+live_multiple_672-162-14,40,B2-3,Tool-2525 Tool-4304 Tool-7984,3,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,expanded,Tool-4304,correct_tool,True,702,120,114,1.2910504000028595,200
+live_multiple_672-162-14,40,B2-3,Tool-2525 Tool-4304 Tool-7984,3,True,,alibaba-cn/qwen3.6-flash,1,expanded,Tool-4304,correct_tool,True,589,264,255,2.573156200000085,200
+live_multiple_672-162-14,40,B2-3,Tool-2525 Tool-4304 Tool-7984,3,True,,alibaba-cn/qwen3.8-flash,1,expanded,Tool-4304,correct_tool,True,627,233,225,2.5831896000308916,200
+live_multiple_672-162-14,40,B2-5,Tool-2525 Tool-3695 Tool-4304 Tool-7984 Tool-3219,5,True,,alibaba-cn/qwen4-35b-a3b,1,expanded,Tool-4304,correct_tool,True,1136,33,25,0.9018940000096336,200
+live_multiple_672-162-14,40,B2-5,Tool-2525 Tool-3695 Tool-4304 Tool-7984 Tool-3219,5,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,expanded,Tool-4304,correct_tool,True,1343,84,78,1.7393567999824882,200
+live_multiple_672-162-14,40,B2-5,Tool-2525 Tool-3695 Tool-4304 Tool-7984 Tool-3219,5,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,expanded,Tool-4304,correct_tool,True,1343,134,128,1.3607228000182658,200
+live_multiple_672-162-14,40,B2-5,Tool-2525 Tool-3695 Tool-4304 Tool-7984 Tool-3219,5,True,,alibaba-cn/qwen3.6-flash,1,expanded,Tool-4304,correct_tool,True,1124,332,323,3.050048299948685,200
+live_multiple_672-162-14,40,B2-5,Tool-2525 Tool-3695 Tool-4304 Tool-7984 Tool-3219,5,True,,alibaba-cn/qwen3.8-flash,1,expanded,Tool-4304,correct_tool,True,1162,176,168,2.1734297000803053,200
+live_multiple_672-162-14,40,B3-3,Tool-3695 Tool-4304 Tool-7984,3,True,,alibaba-cn/qwen4-35b-a3b,1,expanded,Tool-4304,correct_tool,True,766,41,33,0.9304507999913767,200
+live_multiple_672-162-14,40,B3-3,Tool-3695 Tool-4304 Tool-7984,3,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,expanded,Tool-4304,correct_tool,True,896,84,78,1.0799620000179857,200
+live_multiple_672-162-14,40,B3-3,Tool-3695 Tool-4304 Tool-7984,3,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,expanded,Tool-4304,correct_tool,True,896,74,68,0.9871863999869674,200
+live_multiple_672-162-14,40,B3-3,Tool-3695 Tool-4304 Tool-7984,3,True,,alibaba-cn/qwen3.6-flash,1,expanded,Tool-4304,correct_tool,True,754,174,165,1.9541210000170395,200
+live_multiple_672-162-14,40,B3-3,Tool-3695 Tool-4304 Tool-7984,3,True,,alibaba-cn/qwen3.8-flash,1,expanded,Tool-4304,correct_tool,True,792,109,101,1.7110610000090674,200
+live_multiple_672-162-14,40,B3-5,Tool-2525 Tool-7661 Tool-3695 Tool-4304 Tool-7984,5,True,,alibaba-cn/qwen4-35b-a3b,1,expanded,Tool-4304,correct_tool,True,1193,43,35,0.7308722999878228,200
+live_multiple_672-162-14,40,B3-5,Tool-2525 Tool-7661 Tool-3695 Tool-4304 Tool-7984,5,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,expanded,Tool-4304,correct_tool,True,1413,116,110,2.0231677999254316,200
+live_multiple_672-162-14,40,B3-5,Tool-2525 Tool-7661 Tool-3695 Tool-4304 Tool-7984,5,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,expanded,Tool-4304,correct_tool,True,1413,124,118,1.6552302000345662,200
+live_multiple_672-162-14,40,B3-5,Tool-2525 Tool-7661 Tool-3695 Tool-4304 Tool-7984,5,True,,alibaba-cn/qwen3.6-flash,1,expanded,Tool-4304,correct_tool,True,1181,501,492,4.5020459999796,200
+live_multiple_672-162-14,40,B3-5,Tool-2525 Tool-7661 Tool-3695 Tool-4304 Tool-7984,5,True,,alibaba-cn/qwen3.8-flash,1,expanded,Tool-4304,correct_tool,True,1219,116,107,1.793652500025928,200
+live_multiple_672-162-14,40,B4-3,Tool-2525 Tool-7661 Tool-4304,3,True,,alibaba-cn/qwen4-35b-a3b,1,expanded,Tool-4304,correct_tool,True,710,45,37,1.076559100067243,200
+live_multiple_672-162-14,40,B4-3,Tool-2525 Tool-7661 Tool-4304,3,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,expanded,Tool-4304,correct_tool,True,837,111,105,1.563423699932173,200
+live_multiple_672-162-14,40,B4-3,Tool-2525 Tool-7661 Tool-4304,3,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,expanded,Tool-4304,correct_tool,True,837,115,109,1.2825213000178337,200
+live_multiple_672-162-14,40,B4-3,Tool-2525 Tool-7661 Tool-4304,3,True,,alibaba-cn/qwen3.6-flash,1,expanded,Tool-4304,correct_tool,True,698,161,152,1.954411800019443,200
+live_multiple_672-162-14,40,B4-3,Tool-2525 Tool-7661 Tool-4304,3,True,,alibaba-cn/qwen3.8-flash,1,expanded,Tool-4304,correct_tool,True,736,121,112,1.9132771999575198,200
+live_multiple_672-162-14,40,B4-5,Tool-2525 Tool-7661 Tool-3695 Tool-9156 Tool-4304,5,True,,alibaba-cn/qwen4-35b-a3b,1,expanded,Tool-4304,correct_tool,True,1330,39,31,1.0982953000348061,200
+live_multiple_672-162-14,40,B4-5,Tool-2525 Tool-7661 Tool-3695 Tool-9156 Tool-4304,5,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,expanded,Tool-4304,correct_tool,True,1582,66,60,1.0742847999790683,200
+live_multiple_672-162-14,40,B4-5,Tool-2525 Tool-7661 Tool-3695 Tool-9156 Tool-4304,5,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,expanded,Tool-4304,correct_tool,True,1582,93,87,1.2086561999749392,200
+live_multiple_672-162-14,40,B4-5,Tool-2525 Tool-7661 Tool-3695 Tool-9156 Tool-4304,5,True,,alibaba-cn/qwen3.6-flash,1,expanded,Tool-4304,correct_tool,True,1318,258,249,2.4414836999494582,200
+live_multiple_672-162-14,40,B4-5,Tool-2525 Tool-7661 Tool-3695 Tool-9156 Tool-4304,5,True,,alibaba-cn/qwen3.8-flash,1,expanded,Tool-4304,correct_tool,True,1356,145,136,1.8716164999641478,200
+live_multiple_672-162-14,40,Ours,Tool-4304,1,True,,alibaba-cn/qwen4-35b-a3b,1,expanded,Tool-4304,correct_tool,True,283,31,23,0.7311843000352383,200
+live_multiple_672-162-14,40,Ours,Tool-4304,1,True,,alibaba-cn/deepseek-v4.1-flash-1214,1,expanded,Tool-4304,correct_tool,True,320,40,34,0.9818735000444576,200
+live_multiple_672-162-14,40,Ours,Tool-4304,1,True,,alibaba-cn/deepseek-v4.1-flash-1017,1,expanded,Tool-4304,correct_tool,True,320,83,77,1.1330586000112817,200
+live_multiple_672-162-14,40,Ours,Tool-4304,1,True,,alibaba-cn/qwen3.6-flash,1,expanded,Tool-4304,correct_tool,True,271,235,226,2.3103012000210583,200
+live_multiple_672-162-14,40,Ours,Tool-4304,1,True,,alibaba-cn/qwen3.8-flash,1,expanded,Tool-4304,correct_tool,True,309,91,83,1.293279999983497,200

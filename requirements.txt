@@ -1,0 +1,5 @@
+matplotlib>=3.8,<4
+numpy>=1.26,<3
+pyarrow==20.0.0
+sentence-transformers==5.1.2
+huggingface-hub>=0.34,<1
